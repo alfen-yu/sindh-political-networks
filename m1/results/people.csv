@@ -1,0 +1,170 @@
+"name","role","party","degree","betweenness","family","family_size","community"
+"Nisar Khuhro","current member","PPP",7,21,38,8,38
+"Makhdoom Mehboob Zaman","current member","PPP",6,15,8,7,8
+"Sanjay Perwani","former member",NA,6,15,20,7,20
+"Mir Nadir Ali Khan Magsi","current member","PPP",5,10,22,6,22
+"Seema Khurram","current member","PPP",4,6,6,5,6
+"Mir Mehboob Ali Khan Bijarani","current member","PPP",4,6,41,5,41
+"Ali Nawaz Khan Mahar","current member","SIC",3,5,7,5,7
+"Syed Farukh Ahmed Shah","current member","PPP",3,3,13,4,13
+"Faryal Talpur","current member","PPP",3,3,18,4,18
+"Dr. Sajeela Laghari","former member",NA,3,3,24,4,24
+"Ghulam Abid Khan","current member","PPP",3,3,27,4,27
+"Rana Hamir Singh","current member","PPP",3,3,37,4,37
+"Abdul Aziz Junejo","former member",NA,3,2,1,4,1
+"Arbab Lutfullah","current member","PPP",3,2,11,4,11
+"Nawab Ghaibi Sardar Khan Chandio","current member","PPP",2,6,19,6,19
+"Nawab Shabbir A.K Chandio","relative with office",NA,2,6,19,6,19
+"Burhan Chandio","current member","PPP",2,4,19,6,19
+"Mir Nawab Sardar Khan Chandio","former member",NA,2,4,19,6,19
+"Manzoor Hussain Wassan","relative with office",NA,2,4,29,5,29
+"Ali Gohar Khan Mahar","former member",NA,2,3,7,5,7
+"Hallar Wassan","current member","PPP",2,3,29,5,29
+"Munawar Ali Wassan","former member",NA,2,3,29,5,29
+"Adil Altaf Unnar","current member","PPP",2,1,5,3,5
+"Shah Hussain Shah Sheerazi","current member","PPP",2,1,9,3,9
+"Mukesh Kumar Chawla","current member","PPP",2,1,17,3,17
+"Jam Awais Bijar Khan Jokhio","former member",NA,2,1,33,3,33
+"Malik Sikandar Khan","current member","PPP",2,1,39,3,39
+"Murad Ali Shah","current member","PPP",2,1,45,3,45
+"Nawab Muhammad Taimur Talpur","current member","PPP",2,1,48,3,48
+"Qazi Shams Din","former member",NA,2,1,49,3,49
+"Zubair Ahmed Junejo","current member","PPP",2,0,1,4,1
+"Sardar Arbab Ameer Amanullah Khan","current member","PPP",2,0,11,4,11
+"Muhammad Arif Khan Mahar","current member","PPP",2,0,26,3,26
+"Muhammad Shaharyar Khan Mahar","former member",NA,2,0,26,3,26
+"Haji Ameer Bux Junejo","relative with office",NA,2,0,1,4,1
+"Arbab Ghulam Rahim","relative",NA,2,0,11,4,11
+"Ghous Bux Khan Mahar","relative with office",NA,2,0,26,3,26
+"Abdul Bari Pitafi","former member",NA,1,0,2,2,2
+"Khurram Karim Soomro","current member","PPP",1,0,3,2,3
+"Shahid Abdul Salam Thahim","current member","PPP",1,0,4,2,4
+"Aneel Kumar","current member","MQM-P",1,0,10,2,10
+"Asfandyar Khan Kharal","current member","PPP",1,0,12,2,12
+"Azra Fazal Pechuho","current member","PPP",1,0,14,2,14
+"Bahadur Khan Dahri","current member","PPP",1,0,15,2,15
+"Muhammad Halepoto","current member","PPP",1,0,16,2,16
+"Giyanoo Mal (Giyanchand Essrani)","former member",NA,1,0,21,2,21
+"Dost Muhammad Rahimoon","current member","PPP",1,0,23,2,23
+"Faraz Dero","former member",NA,1,0,25,2,25
+"Muhammad Ali Malkani","current member","PPP",1,0,28,2,28
+"Hina Dastagir","current member","PPP",1,0,30,2,30
+"Iftikhar Alam","current member","MQM-P",1,0,31,2,31
+"Ikramullah Khan Dharejo","current member","PPP",1,0,32,2,32
+"Jam Khan Shoro","current member","PPP",1,0,34,2,34
+"Jam Mehtab Hussain Dahar","current member","PPP",1,0,35,2,35
+"Rehana Laghari","former member",NA,1,0,36,2,36
+"Tariq Ali","former member",NA,1,0,40,2,40
+"Muhammad Yousuf Murtaza Baloch","current member","PPP",1,0,42,2,42
+"Muhammad Rashid Khilji","former member",NA,1,0,43,2,43
+"Muhammad Farooq Awan","current member","PPP",1,0,44,2,44
+"Syed Qaim Ali Shah","current member","PPP",1,0,46,2,46
+"Nasir Hussain Shah","current member","PPP",1,0,47,2,47
+"Nida Khuhro","current member","PPP",1,0,38,8,38
+"Qurat Ul Ain Khan","relative",NA,1,0,50,2,50
+"Sajid Ali Banbhan","current member","PPP",1,0,51,2,51
+"Sohrab Khan Sarki","current member","PPP",1,0,52,2,52
+"Sardar Nadir Akmal Khan Leghari","current member","MQM-P",1,0,53,2,53
+"Syed Ameer Ali Shah","current member","PPP",1,0,54,2,54
+"Syeda Marvi Faseeh","current member","PPP",1,0,55,2,55
+"Perveen Aziz Junejo","relative with office",NA,1,0,1,4,1
+"Sardar Ahmed Ali Khan Pitafi","relative with office",NA,1,0,2,2,2
+"Abdul Karim Soomro","former member",NA,1,0,3,2,3
+"Abdul Salam Thahim","relative with office",NA,1,0,4,2,4
+"Altaf Hussain Unar","relative with office",NA,1,0,5,3,5
+"Ghulam Hussain Unar","relative with office",NA,1,0,5,3,5
+"Aftab Shahban Mirani","relative with office",NA,1,0,6,5,6
+"Ali Muhammad Khan","relative with office",NA,1,0,7,5,7
+"Ali Mohammad Mahar","relative",NA,1,0,7,5,7
+"Ali Muhammad Khan Mahar","relative with office",NA,1,0,7,5,7
+"Ameen Faheem","relative",NA,1,0,8,7,8
+"Ameer Hyder Shah","relative with office",NA,1,0,9,3,9
+"Dr. Ashok Kumar","relative with office",NA,1,0,10,2,10
+"Arbab Amir Hassan","relative",NA,1,0,11,4,11
+"Naeem Ahmed Kharal","former member",NA,1,0,12,2,12
+"Awais Qadir Shah","current member","PPP",1,0,13,4,13
+"Dr. Fazlullah Pechuho","relative",NA,1,0,14,2,14
+"Sardar Raza Muhammad Dahri","relative with office",NA,1,0,15,2,15
+"Bashir Ahmed Halepoto","relative with office",NA,1,0,16,2,16
+"Begum Sharfunissa Shahban","relative with office",NA,1,0,6,5,6
+"Bhagwandas Chawla","relative with office",NA,1,0,17,3,17
+"Bilquis Sultana","relative",NA,1,0,18,4,18
+"Nawab Shabbir Ahmed Khan Chandio","relative with office",NA,1,0,19,6,19
+"Chimandas Perwani","relative with office",NA,1,0,20,7,20
+"Daya Ram","relative with office",NA,1,0,21,2,21
+"Dina Rohinton Patel","relative",NA,1,0,22,6,22
+"Inayatullah Rahimoon","relative with office",NA,1,0,23,2,23
+"Dr. Manzoor Laghari","relative with office",NA,1,0,24,4,24
+"Imran Zafar Laghari","relative with office",NA,1,0,24,4,24
+"Irfan Zafar Laghari","relative with office",NA,1,0,24,4,24
+"Naveed Dero","relative with office",NA,1,0,25,2,25
+"Hakim Ali Zardari","relative",NA,1,0,18,4,18
+"Mir Munawar Ali Talpur","relative",NA,1,0,18,4,18
+"Mir Hakim Ali Sundrani","relative with office",NA,1,0,27,4,27
+"Sardar Mir Sundar Khan Sundrani","relative with office",NA,1,0,27,4,27
+"Sardar Mir Zainuddin Sundrani","relative with office",NA,1,0,27,4,27
+"Haji Rasool Bux","relative with office",NA,1,0,28,2,28
+"Manzoor Wassan","relative",NA,1,0,29,5,29
+"Mukhtiar Ahmed Dhamra","relative with office",NA,1,0,30,2,30
+"Muhammad Sardar Alam","relative",NA,1,0,31,2,31
+"Jam Saifullah Khan Dharejo","relative",NA,1,0,32,2,32
+"Jam Abdul Karim","relative with office",NA,1,0,33,3,33
+"Jam Bijar Khan","relative with office",NA,1,0,33,3,33
+"Kashif Shoro","relative",NA,1,0,34,2,34
+"Jam Mumtaz Hussain Dahar","relative",NA,1,0,35,2,35
+"K.B Allah Bux Soomro","relative with office",NA,1,0,6,5,6
+"K.B Haji Fazal Muhammad Laghari","relative with office",NA,1,0,36,2,36
+"Kanwar Karni Singh","relative",NA,1,0,37,4,37
+"Khalid Husain Magsi","relative",NA,1,0,22,6,22
+"Khurshid Shah","relative",NA,1,0,13,4,13
+"Lachmandas Perwani","relative with office",NA,1,0,20,7,20
+"Maham Khuhro","relative",NA,1,0,38,8,38
+"Makhdoom Fakhar Zaman","current member","PPP",1,0,8,7,8
+"Makhdoom Jameel uz Zaman","relative with office",NA,1,0,8,7,8
+"Makhdoom Jamil Zaman","relative with office",NA,1,0,8,7,8
+"Makhdoom Muhammad Zaman Talibul Moula","relative",NA,1,0,8,7,8
+"Makhdoom Rafiq Zaman","former member",NA,1,0,8,7,8
+"Malik Asad Sikander","former member",NA,1,0,39,3,39
+"Malik Sikandar Khan Hamlani","relative",NA,1,0,39,3,39
+"Mir Amer Ali Khan Magsi","relative",NA,1,0,22,6,22
+"Mir Haji Hayat Khan Talpur","relative with office",NA,1,0,40,2,40
+"Mir Hazar Khan Bijarani","relative with office",NA,1,0,41,5,41
+"Mir Shabbir Ali Bijarani","former member",NA,1,0,41,5,41
+"Sardar Noor Muhammad Khan","relative with office",NA,1,0,41,5,41
+"Sardar Sher Muhammad Khan","relative with office",NA,1,0,41,5,41
+"Nawabzada Tariq Magsi","relative",NA,1,0,22,6,22
+"Zulfiqar Ali Khan Magsi","relative",NA,1,0,22,6,22
+"Nawabzada Burhan Khan","relative with office",NA,1,0,19,6,19
+"Moosa Khuhro","relative",NA,1,0,38,8,38
+"Mrs. Lilavati Perwani","relative with office",NA,1,0,20,7,20
+"Muhammad Anwer","relative",NA,1,0,42,2,42
+"Muhammad Arif","relative with office",NA,1,0,43,2,43
+"Shahadat Awan","relative with office",NA,1,0,44,2,44
+"Muhammad Nawaz Khuhro","relative",NA,1,0,38,8,38
+"Ratina Chawla","relative with office",NA,1,0,17,3,17
+"Nawab Wassan","relative with office",NA,1,0,29,5,29
+"Noor Muhammad Shah","relative with office",NA,1,0,45,3,45
+"Syed Abdullah Ali Shah Lakyari","relative",NA,1,0,45,3,45
+"Nafisa Shah","relative",NA,1,0,46,2,46
+"Syed Ghulam Shabir Shah","relative with office",NA,1,0,47,2,47
+"Nawab Yousuf Talpur","relative",NA,1,0,48,3,48
+"Saba Talpur","relative",NA,1,0,48,3,48
+"Preha Khuhro","relative",NA,1,0,38,8,38
+"Sehar Aman Khuhro","relative",NA,1,0,38,8,38
+"Sheherazade Khuhro","relative",NA,1,0,38,8,38
+"Qazi Abdul Qadus","relative with office",NA,1,0,49,3,49
+"Qazi Faiz Muhammad","relative with office",NA,1,0,49,3,49
+"Rabia Khatoon","former member",NA,1,0,50,2,50
+"Rahim Bux Soomro","relative with office",NA,1,0,6,5,6
+"Rana Arjun Singh","relative",NA,1,0,37,4,37
+"Rana Chandra Singh","relative with office",NA,1,0,37,4,37
+"Rattan Perwani","relative with office",NA,1,0,20,7,20
+"Zahid Ali Bhabhan","relative with office",NA,1,0,51,2,51
+"Seth Menghumal Perumal","relative with office",NA,1,0,20,7,20
+"Seth Sitaldas Perumal","relative with office",NA,1,0,20,7,20
+"Sardar Haji Wahid Bux Sarki","relative",NA,1,0,52,2,52
+"Sayeeda Leghari","relative",NA,1,0,53,2,53
+"Syed Ayaz Ali Shah","relative with office",NA,1,0,9,3,9
+"Syed Ali Mardan Shah","relative with office",NA,1,0,54,2,54
+"Syed Khurshed Ahmed Shah","relative with office",NA,1,0,13,4,13
+"Syed Faseeh Ahmed Shah","relative with office",NA,1,0,55,2,55

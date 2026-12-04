@@ -1,0 +1,76 @@
+"name","party","seat_type","constituency","district","area","is_member"
+"Sohrab Khan Sarki","PPP","general","PS-2 Jacobabad-II","Jacobabad","Jacobabad",TRUE
+"Faryal Talpur","PPP","general","PS-10 Larkana-I","Larkana","Larkana",TRUE
+"Adil Altaf Unnar","PPP","general","PS-13 Larkana-IV","Larkana","Larkana",TRUE
+"Mir Nadir Ali Khan Magsi","PPP","general","PS-14 Qambar Shahdadkot-I","Qambar Shahdadkot","Qambar Shahdadkot",TRUE
+"Nisar Khuhro","PPP","general","PS-15 Qambar Shahdadkot-II","Qambar Shahdadkot","Qambar Shahdadkot",TRUE
+"Nawab Ghaibi Sardar Khan Chandio","PPP","general","PS-16 Qambar Shahdadkot-III","Qambar Shahdadkot","Qambar Shahdadkot",TRUE
+"Jam Mehtab Hussain Dahar","PPP","general","PS-18 Ghotki-I","Ghotki","Ghotki",TRUE
+"Sardar Nadir Akmal Khan Leghari","MQM-P","general","PS-19 Ghotki-II","Ghotki","Ghotki",TRUE
+"Ali Nawaz Khan Mahar","SIC","general","PS-21 Ghotki-IV","Ghotki","Ghotki",TRUE
+"Ikramullah Khan Dharejo","PPP","general","PS-22 Sukkur-I","Sukkur","Sukkur",TRUE
+"Syed Farukh Ahmed Shah","PPP","general","PS-24 Sukkur-III","Sukkur","Sukkur",TRUE
+"Syed Qaim Ali Shah","PPP","general","PS-26 Khairpur-I","Khairpur","Khairpur",TRUE
+"Hallar Wassan","PPP","general","PS-27 Khairpur-II","Khairpur","Khairpur",TRUE
+"Asfandyar Khan Kharal","PPP","general","PS-30 Khairpur-V","Khairpur","Khairpur",TRUE
+"Azra Fazal Pechuho","PPP","general","PS-36 Shaheed Benazirabad-I","Shaheed Benazirabad","Shaheed Benazirabad",TRUE
+"Shahid Abdul Salam Thahim","PPP","general","PS-44 Sanghar-V","Sanghar","Sanghar",TRUE
+"Nawab Muhammad Taimur Talpur","PPP","general","PS-51 Umerkot-III","Umarkot","Umerkot",TRUE
+"Arbab Lutfullah","PPP","general","PS-55 Tharparkar-IV","Tharparkar","Tharparkar",TRUE
+"Makhdoom Mehboob Zaman","PPP","general","PS-56 Matiari-I","Matiari","Matiari",TRUE
+"Jam Khan Shoro","PPP","general","PS-60 Hyderabad-I","Hyderabad","Hyderabad",TRUE
+"Khurram Karim Soomro","PPP","general","PS-67 Tando Muhammad Khan-II","Tando Muhammad Khan","Tando Muhammad Khan",TRUE
+"Sardar Arbab Ameer Amanullah Khan","PPP","general","PS-70 Badin-III","Badin","Badin",TRUE
+"Murad Ali Shah","PPP","general","PS-77 Jamshoro-I","Jamshoro","Jamshoro",TRUE
+"Malik Sikandar Khan","PPP","general","PS-79 Jamshoro-III","Jamshoro","Jamshoro",TRUE
+"Zubair Ahmed Junejo","PPP","general","PS-80 Dadu-I","Dadu","Dadu",TRUE
+"Muhammad Yousuf Murtaza Baloch","PPP","general","PS-84 Karachi Malir-I","Karachi","Karachi Malir",TRUE
+"Iftikhar Alam","MQM-P","general","PS-126 Karachi Central-V","Karachi","Karachi Central",TRUE
+"Rana Hamir Singh","PPP","reserved minorities","Minorities","Reserved Seats",NA,TRUE
+"Sardar Haji Wahid Bux Sarki",NA,NA,NA,NA,NA,FALSE
+"Mir Munawar Ali Talpur",NA,NA,NA,NA,NA,FALSE
+"Hakim Ali Zardari",NA,NA,NA,NA,NA,FALSE
+"Bilquis Sultana",NA,NA,NA,NA,NA,FALSE
+"Altaf Hussain Unar",NA,NA,NA,NA,NA,FALSE
+"Zulfiqar Ali Khan Magsi",NA,NA,NA,NA,NA,FALSE
+"Khalid Husain Magsi",NA,NA,NA,NA,NA,FALSE
+"Nawabzada Tariq Magsi",NA,NA,NA,NA,NA,FALSE
+"Mir Amer Ali Khan Magsi",NA,NA,NA,NA,NA,FALSE
+"Dina Rohinton Patel",NA,NA,NA,NA,NA,FALSE
+"Nida Khuhro","PPP","reserved women","Women","Reserved Seats",NA,TRUE
+"Sheherazade Khuhro",NA,NA,NA,NA,NA,FALSE
+"Preha Khuhro",NA,NA,NA,NA,NA,FALSE
+"Sehar Aman Khuhro",NA,NA,NA,NA,NA,FALSE
+"Maham Khuhro",NA,NA,NA,NA,NA,FALSE
+"Moosa Khuhro",NA,NA,NA,NA,NA,FALSE
+"Muhammad Nawaz Khuhro",NA,NA,NA,NA,NA,FALSE
+"Burhan Chandio","PPP","general","PS-17 Qambar Shahdadkot-IV","Qambar Shahdadkot","Qambar Shahdadkot",TRUE
+"Jam Mumtaz Hussain Dahar",NA,NA,NA,NA,NA,FALSE
+"Sayeeda Leghari",NA,NA,NA,NA,NA,FALSE
+"Ali Gohar Khan Mahar",NA,NA,NA,NA,NA,FALSE
+"Ali Mohammad Mahar",NA,NA,NA,NA,NA,FALSE
+"Jam Saifullah Khan Dharejo",NA,NA,NA,NA,NA,FALSE
+"Khurshid Shah",NA,NA,NA,NA,NA,FALSE
+"Nafisa Shah",NA,NA,NA,NA,NA,FALSE
+"Manzoor Wassan",NA,NA,NA,NA,NA,FALSE
+"Naeem Ahmed Kharal",NA,NA,NA,NA,NA,FALSE
+"Dr. Fazlullah Pechuho",NA,NA,NA,NA,NA,FALSE
+"Abdul Salam Thahim",NA,NA,NA,NA,NA,FALSE
+"Nawab Yousuf Talpur",NA,NA,NA,NA,NA,FALSE
+"Saba Talpur",NA,NA,NA,NA,NA,FALSE
+"Arbab Ghulam Rahim",NA,NA,NA,NA,NA,FALSE
+"Arbab Amir Hassan",NA,NA,NA,NA,NA,FALSE
+"Makhdoom Jameeluz Zaman",NA,NA,NA,NA,NA,FALSE
+"Ameen Faheem",NA,NA,NA,NA,NA,FALSE
+"Makhdoom Muhammad Zaman Talibul Moula",NA,NA,NA,NA,NA,FALSE
+"Kashif Shoro",NA,NA,NA,NA,NA,FALSE
+"Abdul Karim Soomro",NA,NA,NA,NA,NA,FALSE
+"Syed Abdullah Ali Shah Lakyari",NA,NA,NA,NA,NA,FALSE
+"Malik Sikandar Khan Hamlani",NA,NA,NA,NA,NA,FALSE
+"Asad Sikandar",NA,NA,NA,NA,NA,FALSE
+"Abdul Aziz Junejo",NA,NA,NA,NA,NA,FALSE
+"Muhammad Anwer",NA,NA,NA,NA,NA,FALSE
+"Muhammad Sardar Alam",NA,NA,NA,NA,NA,FALSE
+"Rana Arjun Singh",NA,NA,NA,NA,NA,FALSE
+"Rana Chandra Singh",NA,NA,NA,NA,NA,FALSE
+"Kanwar Karni Singh",NA,NA,NA,NA,NA,FALSE

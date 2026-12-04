@@ -1,0 +1,2073 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<graphml xmlns="http://graphml.graphdrawing.org/xmlns"
+         xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+         xsi:schemaLocation="http://graphml.graphdrawing.org/xmlns
+         http://graphml.graphdrawing.org/xmlns/1.0/graphml.xsd">
+<!-- Created by igraph -->
+  <key id="v_name" for="node" attr.name="name" attr.type="string"/>
+  <key id="v_party" for="node" attr.name="party" attr.type="string"/>
+  <key id="v_seat_type" for="node" attr.name="seat_type" attr.type="string"/>
+  <key id="v_district" for="node" attr.name="district" attr.type="string"/>
+  <key id="v_area" for="node" attr.name="area" attr.type="string"/>
+  <key id="v_role" for="node" attr.name="role" attr.type="string"/>
+  <key id="e_relation" for="edge" attr.name="relation" attr.type="string"/>
+  <key id="e_type" for="edge" attr.name="type" attr.type="string"/>
+  <key id="e_source" for="edge" attr.name="source" attr.type="string"/>
+  <key id="e_office" for="edge" attr.name="office" attr.type="string"/>
+  <graph id="G" edgedefault="undirected">
+    <node id="n0">
+      <data key="v_name">Abdul Aziz Junejo</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n1">
+      <data key="v_name">Zubair Ahmed Junejo</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Dadu</data>
+      <data key="v_area">Dadu</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n2">
+      <data key="v_name">Abdul Bari Pitafi</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n3">
+      <data key="v_name">Khurram Karim Soomro</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Tando Muhammad Khan</data>
+      <data key="v_area">Tando Muhammad Khan</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n4">
+      <data key="v_name">Shahid Abdul Salam Thahim</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Sanghar</data>
+      <data key="v_area">Sanghar</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n5">
+      <data key="v_name">Adil Altaf Unnar</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Larkana</data>
+      <data key="v_area">Larkana</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n6">
+      <data key="v_name">Seema Khurram</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">reserved women</data>
+      <data key="v_district">Reserved Seats</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n7">
+      <data key="v_name">Ali Gohar Khan Mahar</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n8">
+      <data key="v_name">Ali Nawaz Khan Mahar</data>
+      <data key="v_party">SIC</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Ghotki</data>
+      <data key="v_area">Ghotki</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n9">
+      <data key="v_name">Makhdoom Mehboob Zaman</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Matiari</data>
+      <data key="v_area">Matiari</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n10">
+      <data key="v_name">Shah Hussain Shah Sheerazi</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Sujawal</data>
+      <data key="v_area">Sujawal</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n11">
+      <data key="v_name">Aneel Kumar</data>
+      <data key="v_party">MQM-P</data>
+      <data key="v_seat_type">reserved minorities</data>
+      <data key="v_district">Reserved Seats</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n12">
+      <data key="v_name">Arbab Lutfullah</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Tharparkar</data>
+      <data key="v_area">Tharparkar</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n13">
+      <data key="v_name">Sardar Arbab Ameer Amanullah Khan</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Badin</data>
+      <data key="v_area">Badin</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n14">
+      <data key="v_name">Asfandyar Khan Kharal</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Khairpur</data>
+      <data key="v_area">Khairpur</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n15">
+      <data key="v_name">Syed Farukh Ahmed Shah</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Sukkur</data>
+      <data key="v_area">Sukkur</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n16">
+      <data key="v_name">Azra Fazal Pechuho</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Shaheed Benazirabad</data>
+      <data key="v_area">Shaheed Benazirabad</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n17">
+      <data key="v_name">Bahadur Khan Dahri</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Shaheed Benazirabad</data>
+      <data key="v_area">Shaheed Benazirabad</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n18">
+      <data key="v_name">Muhammad Halepoto</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Badin</data>
+      <data key="v_area">Badin</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n19">
+      <data key="v_name">Mukesh Kumar Chawla</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">reserved minorities</data>
+      <data key="v_district">Reserved Seats</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n20">
+      <data key="v_name">Faryal Talpur</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Larkana</data>
+      <data key="v_area">Larkana</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n21">
+      <data key="v_name">Nawab Ghaibi Sardar Khan Chandio</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Qambar Shahdadkot</data>
+      <data key="v_area">Qambar Shahdadkot</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n22">
+      <data key="v_name">Burhan Chandio</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Qambar Shahdadkot</data>
+      <data key="v_area">Qambar Shahdadkot</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n23">
+      <data key="v_name">Sanjay Perwani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n24">
+      <data key="v_name">Giyanoo Mal (Giyanchand Essrani)</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n25">
+      <data key="v_name">Mir Nadir Ali Khan Magsi</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Qambar Shahdadkot</data>
+      <data key="v_area">Qambar Shahdadkot</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n26">
+      <data key="v_name">Dost Muhammad Rahimoon</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Tharparkar</data>
+      <data key="v_area">Tharparkar</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n27">
+      <data key="v_name">Dr. Sajeela Laghari</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n28">
+      <data key="v_name">Faraz Dero</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n29">
+      <data key="v_name">Muhammad Arif Khan Mahar</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Shikarpur</data>
+      <data key="v_area">Shikarpur</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n30">
+      <data key="v_name">Muhammad Shaharyar Khan Mahar</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n31">
+      <data key="v_name">Ghulam Abid Khan</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Kashmore</data>
+      <data key="v_area">Kashmore</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n32">
+      <data key="v_name">Muhammad Ali Malkani</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Sujawal</data>
+      <data key="v_area">Sujawal</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n33">
+      <data key="v_name">Hallar Wassan</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Khairpur</data>
+      <data key="v_area">Khairpur</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n34">
+      <data key="v_name">Hina Dastagir</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">reserved women</data>
+      <data key="v_district">Reserved Seats</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n35">
+      <data key="v_name">Iftikhar Alam</data>
+      <data key="v_party">MQM-P</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Karachi</data>
+      <data key="v_area">Karachi Central</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n36">
+      <data key="v_name">Ikramullah Khan Dharejo</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Sukkur</data>
+      <data key="v_area">Sukkur</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n37">
+      <data key="v_name">Jam Awais Bijar Khan Jokhio</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n38">
+      <data key="v_name">Jam Khan Shoro</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Hyderabad</data>
+      <data key="v_area">Hyderabad</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n39">
+      <data key="v_name">Jam Mehtab Hussain Dahar</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Ghotki</data>
+      <data key="v_area">Ghotki</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n40">
+      <data key="v_name">Rehana Laghari</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n41">
+      <data key="v_name">Rana Hamir Singh</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">reserved minorities</data>
+      <data key="v_district">Reserved Seats</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n42">
+      <data key="v_name">Nisar Khuhro</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Qambar Shahdadkot</data>
+      <data key="v_area">Qambar Shahdadkot</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n43">
+      <data key="v_name">Malik Sikandar Khan</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Jamshoro</data>
+      <data key="v_area">Jamshoro</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n44">
+      <data key="v_name">Munawar Ali Wassan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n45">
+      <data key="v_name">Tariq Ali</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n46">
+      <data key="v_name">Mir Mehboob Ali Khan Bijarani</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Kashmore</data>
+      <data key="v_area">Kashmore</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n47">
+      <data key="v_name">Mir Nawab Sardar Khan Chandio</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n48">
+      <data key="v_name">Muhammad Yousuf Murtaza Baloch</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Karachi</data>
+      <data key="v_area">Karachi Malir</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n49">
+      <data key="v_name">Muhammad Rashid Khilji</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n50">
+      <data key="v_name">Muhammad Farooq Awan</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Karachi</data>
+      <data key="v_area">Karachi Korangi</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n51">
+      <data key="v_name">Murad Ali Shah</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Jamshoro</data>
+      <data key="v_area">Jamshoro</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n52">
+      <data key="v_name">Syed Qaim Ali Shah</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Khairpur</data>
+      <data key="v_area">Khairpur</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n53">
+      <data key="v_name">Nasir Hussain Shah</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Sukkur</data>
+      <data key="v_area">Sukkur</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n54">
+      <data key="v_name">Nawab Muhammad Taimur Talpur</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Umarkot</data>
+      <data key="v_area">Umerkot</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n55">
+      <data key="v_name">Nida Khuhro</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">reserved women</data>
+      <data key="v_district">Reserved Seats</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n56">
+      <data key="v_name">Qazi Shams Din</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n57">
+      <data key="v_name">Qurat Ul Ain Khan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n58">
+      <data key="v_name">Sajid Ali Banbhan</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Khairpur</data>
+      <data key="v_area">Khairpur</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n59">
+      <data key="v_name">Sohrab Khan Sarki</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Jacobabad</data>
+      <data key="v_area">Jacobabad</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n60">
+      <data key="v_name">Sardar Nadir Akmal Khan Leghari</data>
+      <data key="v_party">MQM-P</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Ghotki</data>
+      <data key="v_area">Ghotki</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n61">
+      <data key="v_name">Syed Ameer Ali Shah</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Umarkot</data>
+      <data key="v_area">Umerkot</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n62">
+      <data key="v_name">Syeda Marvi Faseeh</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">reserved women</data>
+      <data key="v_district">Reserved Seats</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n63">
+      <data key="v_name">Haji Ameer Bux Junejo</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n64">
+      <data key="v_name">Perveen Aziz Junejo</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n65">
+      <data key="v_name">Sardar Ahmed Ali Khan Pitafi</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n66">
+      <data key="v_name">Abdul Karim Soomro</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n67">
+      <data key="v_name">Abdul Salam Thahim</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n68">
+      <data key="v_name">Altaf Hussain Unar</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n69">
+      <data key="v_name">Ghulam Hussain Unar</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n70">
+      <data key="v_name">Aftab Shahban Mirani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n71">
+      <data key="v_name">Ali Muhammad Khan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n72">
+      <data key="v_name">Ali Mohammad Mahar</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n73">
+      <data key="v_name">Ali Muhammad Khan Mahar</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n74">
+      <data key="v_name">Ameen Faheem</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n75">
+      <data key="v_name">Ameer Hyder Shah</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n76">
+      <data key="v_name">Dr. Ashok Kumar</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n77">
+      <data key="v_name">Arbab Amir Hassan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n78">
+      <data key="v_name">Arbab Ghulam Rahim</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n79">
+      <data key="v_name">Naeem Ahmed Kharal</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n80">
+      <data key="v_name">Awais Qadir Shah</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Sukkur</data>
+      <data key="v_area">Sukkur</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n81">
+      <data key="v_name">Dr. Fazlullah Pechuho</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n82">
+      <data key="v_name">Sardar Raza Muhammad Dahri</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n83">
+      <data key="v_name">Bashir Ahmed Halepoto</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n84">
+      <data key="v_name">Begum Sharfunissa Shahban</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n85">
+      <data key="v_name">Bhagwandas Chawla</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n86">
+      <data key="v_name">Bilquis Sultana</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n87">
+      <data key="v_name">Nawab Shabbir Ahmed Khan Chandio</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n88">
+      <data key="v_name">Chimandas Perwani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n89">
+      <data key="v_name">Daya Ram</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n90">
+      <data key="v_name">Dina Rohinton Patel</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n91">
+      <data key="v_name">Inayatullah Rahimoon</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n92">
+      <data key="v_name">Dr. Manzoor Laghari</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n93">
+      <data key="v_name">Imran Zafar Laghari</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n94">
+      <data key="v_name">Irfan Zafar Laghari</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n95">
+      <data key="v_name">Naveed Dero</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n96">
+      <data key="v_name">Hakim Ali Zardari</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n97">
+      <data key="v_name">Mir Munawar Ali Talpur</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n98">
+      <data key="v_name">Ghous Bux Khan Mahar</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n99">
+      <data key="v_name">Mir Hakim Ali Sundrani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n100">
+      <data key="v_name">Sardar Mir Sundar Khan Sundrani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n101">
+      <data key="v_name">Sardar Mir Zainuddin Sundrani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n102">
+      <data key="v_name">Haji Rasool Bux</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n103">
+      <data key="v_name">Manzoor Hussain Wassan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n104">
+      <data key="v_name">Manzoor Wassan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n105">
+      <data key="v_name">Mukhtiar Ahmed Dhamra</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n106">
+      <data key="v_name">Muhammad Sardar Alam</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n107">
+      <data key="v_name">Jam Saifullah Khan Dharejo</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n108">
+      <data key="v_name">Jam Abdul Karim</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n109">
+      <data key="v_name">Jam Bijar Khan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n110">
+      <data key="v_name">Kashif Shoro</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n111">
+      <data key="v_name">Jam Mumtaz Hussain Dahar</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n112">
+      <data key="v_name">K.B Allah Bux Soomro</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n113">
+      <data key="v_name">K.B Haji Fazal Muhammad Laghari</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n114">
+      <data key="v_name">Kanwar Karni Singh</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n115">
+      <data key="v_name">Khalid Husain Magsi</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n116">
+      <data key="v_name">Khurshid Shah</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n117">
+      <data key="v_name">Lachmandas Perwani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n118">
+      <data key="v_name">Maham Khuhro</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n119">
+      <data key="v_name">Makhdoom Fakhar Zaman</data>
+      <data key="v_party">PPP</data>
+      <data key="v_seat_type">general</data>
+      <data key="v_district">Matiari</data>
+      <data key="v_area">Matiari</data>
+      <data key="v_role">current member</data>
+    </node>
+    <node id="n120">
+      <data key="v_name">Makhdoom Jameel uz Zaman</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n121">
+      <data key="v_name">Makhdoom Jamil Zaman</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n122">
+      <data key="v_name">Makhdoom Muhammad Zaman Talibul Moula</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n123">
+      <data key="v_name">Makhdoom Rafiq Zaman</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n124">
+      <data key="v_name">Malik Asad Sikander</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n125">
+      <data key="v_name">Malik Sikandar Khan Hamlani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n126">
+      <data key="v_name">Mir Amer Ali Khan Magsi</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n127">
+      <data key="v_name">Mir Haji Hayat Khan Talpur</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n128">
+      <data key="v_name">Mir Hazar Khan Bijarani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n129">
+      <data key="v_name">Mir Shabbir Ali Bijarani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n130">
+      <data key="v_name">Sardar Noor Muhammad Khan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n131">
+      <data key="v_name">Sardar Sher Muhammad Khan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n132">
+      <data key="v_name">Nawabzada Tariq Magsi</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n133">
+      <data key="v_name">Zulfiqar Ali Khan Magsi</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n134">
+      <data key="v_name">Nawab Shabbir A.K Chandio</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n135">
+      <data key="v_name">Nawabzada Burhan Khan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n136">
+      <data key="v_name">Moosa Khuhro</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n137">
+      <data key="v_name">Mrs. Lilavati Perwani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n138">
+      <data key="v_name">Muhammad Anwer</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n139">
+      <data key="v_name">Muhammad Arif</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n140">
+      <data key="v_name">Shahadat Awan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n141">
+      <data key="v_name">Muhammad Nawaz Khuhro</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n142">
+      <data key="v_name">Ratina Chawla</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n143">
+      <data key="v_name">Nawab Wassan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n144">
+      <data key="v_name">Noor Muhammad Shah</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n145">
+      <data key="v_name">Syed Abdullah Ali Shah Lakyari</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n146">
+      <data key="v_name">Nafisa Shah</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n147">
+      <data key="v_name">Syed Ghulam Shabir Shah</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n148">
+      <data key="v_name">Nawab Yousuf Talpur</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n149">
+      <data key="v_name">Saba Talpur</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n150">
+      <data key="v_name">Preha Khuhro</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n151">
+      <data key="v_name">Sehar Aman Khuhro</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n152">
+      <data key="v_name">Sheherazade Khuhro</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n153">
+      <data key="v_name">Qazi Abdul Qadus</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n154">
+      <data key="v_name">Qazi Faiz Muhammad</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n155">
+      <data key="v_name">Rabia Khatoon</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">former member</data>
+    </node>
+    <node id="n156">
+      <data key="v_name">Rahim Bux Soomro</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n157">
+      <data key="v_name">Rana Arjun Singh</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n158">
+      <data key="v_name">Rana Chandra Singh</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n159">
+      <data key="v_name">Rattan Perwani</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n160">
+      <data key="v_name">Zahid Ali Bhabhan</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n161">
+      <data key="v_name">Seth Menghumal Perumal</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n162">
+      <data key="v_name">Seth Sitaldas Perumal</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n163">
+      <data key="v_name">Sardar Haji Wahid Bux Sarki</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n164">
+      <data key="v_name">Sayeeda Leghari</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative</data>
+    </node>
+    <node id="n165">
+      <data key="v_name">Syed Ayaz Ali Shah</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n166">
+      <data key="v_name">Syed Ali Mardan Shah</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n167">
+      <data key="v_name">Syed Khurshed Ahmed Shah</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <node id="n168">
+      <data key="v_name">Syed Faseeh Ahmed Shah</data>
+      <data key="v_party">NA</data>
+      <data key="v_seat_type">NA</data>
+      <data key="v_district">NA</data>
+      <data key="v_area">NA</data>
+      <data key="v_role">relative with office</data>
+    </node>
+    <edge source="n0" target="n63">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n0" target="n64">
+      <data key="e_relation">wife</data>
+      <data key="e_type">spouse</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n0" target="n1">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly + wikipedia</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n2" target="n65">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n3" target="n66">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n4" target="n67">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly + wikipedia</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n5" target="n68">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly + wikipedia</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n5" target="n69">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n6" target="n70">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly; Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n7" target="n71">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n7" target="n8">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly + wikipedia</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n8" target="n72">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n8" target="n73">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n9" target="n74">
+      <data key="e_relation">grandfather</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n10" target="n75">
+      <data key="e_relation">cousin</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n11" target="n76">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Senate</data>
+    </edge>
+    <edge source="n12" target="n77">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n12" target="n78">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n13" target="n78">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n12" target="n13">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly + wikipedia</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n14" target="n79">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly + wikipedia</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n15" target="n80">
+      <data key="e_relation">cousin</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n16" target="n81">
+      <data key="e_relation">spouse</data>
+      <data key="e_type">spouse</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n17" target="n82">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Majlis Shoora; Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n18" target="n83">
+      <data key="e_relation">father in law</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly; Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n6" target="n84">
+      <data key="e_relation">paternal grand mother</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Sindh Legislative Assembly</data>
+    </edge>
+    <edge source="n19" target="n85">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n20" target="n86">
+      <data key="e_relation">parent</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n21" target="n22">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly + wikipedia</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n22" target="n87">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n23" target="n88">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n24" target="n89">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n25" target="n90">
+      <data key="e_relation">relative</data>
+      <data key="e_type">other</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n26" target="n91">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n27" target="n92">
+      <data key="e_relation">husband</data>
+      <data key="e_type">spouse</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n27" target="n93">
+      <data key="e_relation">cousin</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n27" target="n94">
+      <data key="e_relation">cousin</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n28" target="n95">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n20" target="n96">
+      <data key="e_relation">parent</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n20" target="n97">
+      <data key="e_relation">spouse</data>
+      <data key="e_type">spouse</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n29" target="n98">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n30" target="n98">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n31" target="n99">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n31" target="n100">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh; Sindh Legislative Assembly</data>
+    </edge>
+    <edge source="n31" target="n101">
+      <data key="e_relation">grand father</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Sindh Legislative Assembly</data>
+    </edge>
+    <edge source="n1" target="n63">
+      <data key="e_relation">grand father</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n32" target="n102">
+      <data key="e_relation">cousin</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n33" target="n103">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly; Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n33" target="n104">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n34" target="n105">
+      <data key="e_relation">husband</data>
+      <data key="e_type">spouse</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Senate</data>
+    </edge>
+    <edge source="n35" target="n106">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n36" target="n107">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n37" target="n108">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n37" target="n109">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n38" target="n110">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n39" target="n111">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n6" target="n112">
+      <data key="e_relation">maternal grand father</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Sindh Legislative Assembly</data>
+    </edge>
+    <edge source="n40" target="n113">
+      <data key="e_relation">grand father</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh; Sindh Legislative Assembly</data>
+    </edge>
+    <edge source="n41" target="n114">
+      <data key="e_relation">son</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n25" target="n115">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n15" target="n116">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n23" target="n117">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n42" target="n118">
+      <data key="e_relation">children</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n9" target="n119">
+      <data key="e_relation">cousin</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n9" target="n120">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly + wikipedia</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n9" target="n121">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n9" target="n122">
+      <data key="e_relation">great-grandfather</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n9" target="n123">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n43" target="n124">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n43" target="n125">
+      <data key="e_relation">grandfather</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n44" target="n103">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n25" target="n126">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n45" target="n127">
+      <data key="e_relation">grand father</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n46" target="n128">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly; Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n46" target="n129">
+      <data key="e_relation">cousin</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n46" target="n130">
+      <data key="e_relation">grand father</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n46" target="n131">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n25" target="n132">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n25" target="n133">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n47" target="n134">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n47" target="n135">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n42" target="n136">
+      <data key="e_relation">children</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n23" target="n137">
+      <data key="e_relation">aunt</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n48" target="n138">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n49" target="n139">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n29" target="n30">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n50" target="n140">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Senate</data>
+    </edge>
+    <edge source="n42" target="n141">
+      <data key="e_relation">children</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n19" target="n142">
+      <data key="e_relation">sister</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Senate</data>
+    </edge>
+    <edge source="n44" target="n143">
+      <data key="e_relation">cousin</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n51" target="n144">
+      <data key="e_relation">son</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n51" target="n145">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n52" target="n146">
+      <data key="e_relation">daughter</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n53" target="n147">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n21" target="n134">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n54" target="n148">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n54" target="n149">
+      <data key="e_relation">mother</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n42" target="n55">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly + wikipedia</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n42" target="n150">
+      <data key="e_relation">children</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n42" target="n151">
+      <data key="e_relation">children</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n42" target="n152">
+      <data key="e_relation">children</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n56" target="n153">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n56" target="n154">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n57" target="n155">
+      <data key="e_relation">mother</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n6" target="n156">
+      <data key="e_relation">mothers eldest brother</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n41" target="n157">
+      <data key="e_relation">grandfather</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n41" target="n158">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly + wikipedia</data>
+      <data key="e_office">National Assembly; Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n23" target="n159">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n58" target="n160">
+      <data key="e_relation">brother</data>
+      <data key="e_type">sibling</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n23" target="n161">
+      <data key="e_relation">uncle</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Sindh Legislative Assembly</data>
+    </edge>
+    <edge source="n23" target="n162">
+      <data key="e_relation">grand father</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Sindh Legislative Assembly</data>
+    </edge>
+    <edge source="n59" target="n163">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n60" target="n164">
+      <data key="e_relation">spouse</data>
+      <data key="e_type">spouse</data>
+      <data key="e_source">wikipedia</data>
+      <data key="e_office"></data>
+    </edge>
+    <edge source="n10" target="n165">
+      <data key="e_relation">cousin</data>
+      <data key="e_type">extended</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly</data>
+    </edge>
+    <edge source="n61" target="n166">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n15" target="n167">
+      <data key="e_relation">father</data>
+      <data key="e_type">parent-child</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">National Assembly; Provincial Assembly of Sindh</data>
+    </edge>
+    <edge source="n62" target="n168">
+      <data key="e_relation">husband</data>
+      <data key="e_type">spouse</data>
+      <data key="e_source">assembly</data>
+      <data key="e_office">Provincial Assembly of Sindh</data>
+    </edge>
+  </graph>
+</graphml>

@@ -1,0 +1,176 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{float}
+\usepackage[hyphens]{url}
+\setlist{itemsep=2pt, topsep=3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\graphicspath{{figures/}}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Milestone 1: Data Analysis and Visualization}\\[4pt]
+{\large Kinship Networks of Sindh's Legislators}\\[4pt]
+CS/SDP 361/352 Social Network Analysis \\
+Group 10: Muhammad Yousuf Uyghur, Muhammad Ashar Abbasi, Syed Wasay Ali
+\end{center}
+
+\section{Data}
+We study family ties among the legislators of the Sindh Provincial Assembly, as planned in our concept note. Earlier work on political dynasties in Pakistan that we found studies Punjab \cite{cheema,malik}, and dynasties are also studied in economics in general \cite{dalbo}. We look at them as a network \cite{wasserman,newman}. The data is digital trace data \cite{salganik} from two public web sources: Wikipedia \cite{wikilist} and the website of the Provincial Assembly of Sindh \cite{pas}. It was collected between 10 and 15 November 2026 with R \cite{rcore} and the package \texttt{rvest} \cite{rvest}, by reading the public pages, one page every 1 to 1.5 seconds. Table~\ref{tab:files} lists every data file.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}p{3.6cm}p{3.2cm}Xr@{}}
+\toprule
+\textbf{File} & \textbf{Source} & \textbf{Content} & \textbf{Rows} \\
+\midrule
+\texttt{wiki\_members.csv} & Wikipedia, list of members of the 16th Assembly & name, party, seat type, constituency, district, area & 164 \\
+\texttt{wiki\_families.csv} & Wikipedia, infobox of each member & family rows (spouse, parents, relatives) as text & 37 \\
+\texttt{pas\_members.csv} & Assembly website, profile pages & name, father or husband name, constituency, for 2024 and 2018--2023 & 332 \\
+\texttt{pas\_families.csv} & Assembly website, table ``relatives in present or past assemblies'' & relationship, relative, assembly, years & 118 \\
+\texttt{edges.csv}, \texttt{nodes.csv} & cleaned from the four files above & edge list and node list of the kinship network & 117, 169 \\
+\bottomrule
+\end{tabularx}
+\caption{Raw and cleaned data. The 164 members are 130 general seats, 26 reserved seats for women and 8 for minorities. The Assembly table has 62 rows for 30 members of 2018--2023 and 56 rows for 22 members of 2024.}
+\label{tab:files}
+\end{table}
+
+\textbf{Suitability and ethics.} Only public pages about public officials were used, with no login and no private data. We kept names, party, constituency and the father or husband name; no addresses or contact details were stored. Relatives appear only as named by the official site or Wikipedia. We report patterns, not claims about individual people.
+
+\section{Cleaning}
+\begin{itemize}
+\item \textbf{Members.} Three ``seat suspended'' rows were removed. Names and parties were trimmed. There are no missing or repeated names. Wikipedia lists Karachi as one district, so the area was taken from the constituency name (Karachi Central, East, and so on). The area is empty for the 34 reserved seats, by design.
+\item \textbf{Wikipedia family text.} Page code (CSS) and citation marks such as [1] were removed, the text was cut into one person per row with the relation, and non-persons such as ``Zardari family'' were dropped.
+\item \textbf{Assembly data.} No father or husband name is missing (0 of 332). Titles like Mr.\ and Mrs.\ were removed.
+\item \textbf{One name per person.} The same person is spelled differently in different sources (for example Unnar and Unar, or ``Late'' in front of a name). Current members were matched by constituency number, and titles and ``Late'' were ignored when comparing names. Five spelling variants of four people were merged by hand. Matching by similar spelling was tried first and rejected: it merged two different women (Sayeeda and Sajeela Leghari) and created a false tie across parties.
+\item \textbf{Ties.} The two sources gave 171 tie rows. After removing self ties and duplicates (a--b is the same tie as b--a, and a relative listed for several offices counts once) there are 117 ties; 10 of them appear in both sources. Relations were grouped into five types: parent--child, sibling, spouse, extended (uncle, cousin, in-law, grandparent) and other.
+\item \textbf{Missing data.} Relatives who are not members have no party or area; former members (2018--2023) have no party in our data. These cells stay empty and are not guessed.
+\item \textbf{Possible ties, not used.} Father or husband names that match another member (13 rows) were saved in \texttt{matches.csv} for a manual check. The rule finds the known brothers Arbab Lutfullah and Sardar Arbab Ameer Amanullah Khan, but also probable false matches such as the common name ``Meer Hassan''.
+\end{itemize}
+
+\section{Networks}
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}p{3.2cm}XXr@{}}
+\toprule
+\textbf{Network} & \textbf{Nodes} & \textbf{Edges} & \textbf{Size} \\
+\midrule
+Kinship (undirected) & legislators and their relatives: 49 current members, 21 former members (2018--2023), 62 relatives who held an office, 37 other relatives & a documented family tie, with relation, type, source and office & 169 nodes, 117 edges \\
+Party--area (bipartite) & 5 parties and 30 areas & the party won seats in the area, weight = seats & 35 nodes, 45 edges \\
+Area similarity (one-mode) & 30 areas & two areas are linked if the party shares of their seats are similar (cosine similarity at least 0.7), weight = similarity & 30 nodes, 266 edges \\
+\bottomrule
+\end{tabularx}
+\caption{The three networks. Graph files are in \texttt{networks/}.}
+\end{table}
+
+\section{Analysis}
+All measures were computed in R with igraph \cite{igraph}. The definitions of degree, betweenness, density and transitivity follow \cite{wasserman,newman,luke}, and the data was cleaned with the tidyverse \cite{tidyverse}.
+
+\subsection{Kinship network}
+The network is very split up. It has \textbf{55 families} (connected parts): 30 pairs and 25 families of 3 to 8 people, the biggest with 8 people (density 0.008, mean degree 1.38, transitivity 0.075). Louvain community detection \cite{blondel} finds 55 communities (modularity 0.972), which are exactly these families, so here it adds nothing beyond the connected parts.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{@{}lllrr@{}}
+\toprule
+\textbf{Person} & \textbf{Role} & \textbf{Party} & \textbf{Degree} & \textbf{Betweenness} \\
+\midrule
+Nisar Khuhro & current member & PPP & 7 & 21 \\
+Makhdoom Mehboob Zaman & current member & PPP & 6 & 15 \\
+Sanjay Perwani & former member & -- & 6 & 15 \\
+Mir Nadir Ali Khan Magsi & current member & PPP & 5 & 10 \\
+Seema Khurram & current member & PPP & 4 & 6 \\
+Mir Mehboob Ali Khan Bijarani & current member & PPP & 4 & 6 \\
+Ali Nawaz Khan Mahar & current member & SIC & 3 & 5 \\
+Syed Farukh Ahmed Shah & current member & PPP & 3 & 3 \\
+\bottomrule
+\end{tabular}
+\caption{Most connected people. Centrality only compares people inside one family, because the families are not connected to each other.}
+\end{table}
+
+\textbf{Party lines.} Five ties join two current members (Arbab Lutfullah and Sardar Arbab Ameer Amanullah Khan, Nisar and Nida Khuhro, Nawab Ghaibi Sardar Khan Chandio and Burhan Chandio, Makhdoom Mehboob Zaman and Makhdoom Fakhar Zaman, Syed Farukh Ahmed Shah and Awais Qadir Shah). All five are inside the PPP, none crosses a party line.
+
+\textbf{Who has documented relatives.} 49 of the 164 members (30\%) have at least one documented relative. By party: PPP 45 of 111 (41\%), MQM-P 3 of 40, SIC 1 of 10, GDA and JIP none. By region, 39 of the 83 general seats outside Karachi (47\%) against 3 of the 47 Karachi seats (6\%). These shares are a lower bound: the sources document some families much better than others, so the gap says more about coverage than about the real share.
+
+\subsection{Parties and areas}
+PPP won 87 of the 130 general seats and seats in 29 of the 30 areas, MQM-P 30 seats in 8 areas, SIC 10 in 5, GDA 2 in 2 and JIP 1 in 1. In the area similarity network Louvain finds two communities (modularity 0.074): 22 areas dominated by PPP, and 8 mixed areas (the six Karachi areas Keamari, West, East, Central, Korangi and South, plus Hyderabad and Ghotki). The low modularity says the split is weak: Sindh is mostly one PPP bloc with a group of mixed areas.
+
+\section{Visualizations}
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{kinship.png}
+\caption{Families of three or more people. Circles are current members, coloured by party. Blue squares are former members (2018--2023), orange squares are relatives who held an office, grey squares are other relatives. The colour of a line is the type of tie.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\linewidth]{pairs.png}
+\caption{The 30 families of two people, with the same colours.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{families.png}
+\caption{The six biggest families, each around the person with the most documented relatives.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.85\linewidth]{areas.png}
+\caption{Parties and the areas where they win seats. The width of a line is the number of seats and its colour is the party. The colour of an area is its community.}
+\end{figure}
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.48\linewidth]{parties.png}\hfill
+\includegraphics[width=0.48\linewidth]{areas_kin.png}
+\caption{Left: seats of every party in every area. Right: share of the seats with a documented relative, for areas with at least 3 seats (documented ties only).}
+\end{figure}
+
+\section{Limits and next steps}
+\begin{itemize}
+\item The relatives table of the Assembly website is filled in by the members, and Wikipedia only documents well-known families. Our families are therefore a lower bound, and the Karachi versus interior gap is partly a coverage effect.
+\item A ``family'' here is a connected part of documented ties, not a whole clan. Relatives on the wife's side and people with other family names are often missing.
+\item Parties of former members and areas of reserved seats are empty in our data.
+\item We only merged spellings of a name that we could check. A few people may still appear twice under different spellings (for example in the Mahar and Chandio families), which makes some families look slightly bigger.
+\item Next: more ties coded by hand and from the 2013--2018 assembly, a check of the candidate ties in \texttt{matches.csv}, and the district outcomes (MICS and SEMIS) for the third research question, which are not analysed yet.
+\end{itemize}
+
+\section{Files in the zip}
+\begin{itemize}
+\item \texttt{report.tex}: this report, with the figures in \texttt{figures/}.
+\item \texttt{data/}: the four raw files, \texttt{edges.csv} and \texttt{nodes.csv}.
+\item \texttt{networks/}: \texttt{kinship.graphml}, \texttt{areas.graphml}.
+\item \texttt{results/}: \texttt{numbers.csv}, \texttt{people.csv}, \texttt{families.csv}, \texttt{parties.csv}, \texttt{areas.csv}, \texttt{areas\_kin.csv}, \texttt{matches.csv}.
+\item \texttt{figures/}: \texttt{kinship.png}, \texttt{pairs.png}, \texttt{families.png}, \texttt{areas.png}, \texttt{parties.png}, \texttt{areas\_kin.png}.
+\item \texttt{code/}: \texttt{members.R}, \texttt{families.R}, \texttt{pas.R} (collect the data) and \texttt{networks.R} (cleaning, networks, analysis, figures).
+\end{itemize}
+
+\begin{thebibliography}{99}
+\small
+\bibitem{wikilist} Wikipedia contributors. \emph{List of members of the 16th Provincial Assembly of Sindh}, and the Wikipedia articles of its members. Wikipedia, The Free Encyclopedia. \url{https://en.wikipedia.org/wiki/List_of_members_of_the_16th_Provincial_Assembly_of_Sindh}. Accessed 10--15 November 2026.
+\bibitem{pas} Provincial Assembly of Sindh. \emph{Members directory} and member profiles. \url{https://www.pas.gov.pk/assembly-members-directory}. Accessed 15 November 2026.
+\bibitem{cheema} Cheema, A., Naseer, F., and Javid, H. (2014). Dynastic politics in Punjab: facts, myths, and their implications. IDEAS, Lahore. \url{https://ideasdev.org/publications/dynastic-politics-in-punjab-facts-myths-and-their-implications/}.
+\bibitem{malik} Malik, A., Mirza, R., and Platteau, J.-P. (2021). Entrenched political dynasties and development under competitive clientelism: evidence from Pakistan. Working paper. \url{https://edi.opml.co.uk/wpcms/wp-content/uploads/2021/08/Entrenched-Political-Dynasties-and-Development-Under-Competitive-Clientelism-Evidence-from-Pakistan.pdf}.
+\bibitem{dalbo} Dal B\'o, E., Dal B\'o, P., and Snyder, J. (2009). Political dynasties. \emph{Review of Economic Studies}, 76(1), 115--142.
+\bibitem{salganik} Salganik, M. J. (2018). \emph{Bit by Bit: Social Research in the Digital Age}. Princeton University Press.
+\bibitem{wasserman} Wasserman, S., and Faust, K. (1994). \emph{Social Network Analysis: Methods and Applications}. Cambridge University Press.
+\bibitem{newman} Newman, M. E. J. (2010). \emph{Networks: An Introduction}. Oxford University Press.
+\bibitem{luke} Luke, D. A. (2015). \emph{A User's Guide to Network Analysis in R}. Springer.
+\bibitem{blondel} Blondel, V. D., Guillaume, J.-L., Lambiotte, R., and Lefebvre, E. (2008). Fast unfolding of communities in large networks. \emph{Journal of Statistical Mechanics: Theory and Experiment}, 2008(10), P10008.
+\bibitem{igraph} Cs\'ardi, G., and Nepusz, T. (2006). The igraph software package for complex network research. \emph{InterJournal, Complex Systems}, 1695.
+\bibitem{tidyverse} Wickham, H., et al. (2019). Welcome to the tidyverse. \emph{Journal of Open Source Software}, 4(43), 1686.
+\bibitem{rvest} Wickham, H. \emph{rvest: Easily Harvest (Scrape) Web Pages}. R package. \url{https://rvest.tidyverse.org/}.
+\bibitem{rcore} R Core Team. \emph{R: A Language and Environment for Statistical Computing}, version 4.6.1. R Foundation for Statistical Computing, Vienna, Austria. \url{https://www.R-project.org/}.
+\end{thebibliography}
+
+\end{document}

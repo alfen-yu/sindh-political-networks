@@ -1,0 +1,58 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\setlist{itemsep=2pt, topsep=3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Concept Note}\\[4pt]
+{\large Kinship Networks of Sindh's Legislators and District Development}\\[4pt]
+CS/SDP 361/352 Social Network Analysis \\
+Team: Muhammad Yousuf Uyghur, Muhammad Ashar Abbasi, [tentative - sdp]
+\end{center}
+
+\section*{1. Topic Area and Significance for SNA}
+Political dynasties are widely discussed in Pakistan, but the studies we found focus mainly on Punjab or national-level data and measure dynasties as constituency-level indicators. Social network analysis lets us study structure directly: how families cluster, which families act as brokers, whether kinship ties cross party lines, and how concentrated family power is within each district. We focus on Sindh, which also allows a comparison between urban Karachi and rural interior Sindh.
+
+\textbf{Research questions.}
+\begin{enumerate}
+  \item What is the structure of the kinship network among Sindh's legislators? How many dynasty clusters exist, and who is central?
+  \item Do kinship ties cut across party lines?
+  \item Is family concentration at the district level associated with development outcomes (exploratory)?
+\end{enumerate}
+
+\section*{2. Potential Networks}
+\textbf{Network 1: Kinship network (main).}
+\begin{itemize}
+  \item \textbf{Nodes:} members of the 16th Provincial Assembly of Sindh (2024), plus relatives who held or contested office, where documented.
+  \item \textbf{Edges:} undirected kinship ties (spouse, parent--child, sibling, in-law, uncle--nephew, cousin), typed by relation.
+  \item \textbf{Node attributes:} party, constituency, district, sex, vote margin.
+\end{itemize}
+
+\textbf{Network 2: Politician--district bipartite network.}
+\begin{itemize}
+  \item \textbf{Nodes:} politicians and Sindh districts.
+  \item \textbf{Edges:} a politician is linked to the district of the constituency they represent. This is used to measure family concentration by district.
+\end{itemize}
+
+\section*{3. Possible Data Sources}
+\begin{tabularx}{\textwidth}{@{}p{4.2cm}X@{}}
+\toprule
+\textbf{Data needed} & \textbf{Source} \\
+\midrule
+Members, party, constituency & Wikipedia list of members of the 16th Provincial Assembly of Sindh; Sindh Assembly members directory \\
+Election results & Election Commission of Pakistan, General Election Report 2024 (Vol.\ II) \\
+Kinship ties & Wikipedia articles and infoboxes (initial seed), news profiles, and manual coding by the team \\
+District development outcomes & Sindh Bureau of Statistics (Development Statistics of Sindh; School Education Statistics from SEMIS); Sindh MICS 2018--19 \\
+\bottomrule
+\end{tabularx}
+
+\medskip
+\textbf{Note on data.} Wikidata has very sparse family information for Sindh legislators, so most kinship ties will be coded manually from public sources. Only public records on public figures will be used, and we will report structural patterns, not claims about individuals.
+
+\end{document}

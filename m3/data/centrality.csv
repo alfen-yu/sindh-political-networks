@@ -1,0 +1,147 @@
+"name","role","party","family","degree","betweenness","closeness","star_value","same_as_star","component_size"
+"Nisar Khuhro","current member","PPP",15,7,21,1,21,TRUE,8
+"Makhdoom Mehboob Zaman","current member","PPP",53,5,9.33333333333333,0.857,10,FALSE,7
+"Mir Mehboob Ali Khan Bijarani","current member","PPP",6,4,6,1,6,TRUE,5
+"Mir Nadir Ali Khan Magsi","current member","PPP",14,4,6,1,6,TRUE,5
+"Seema Khurram","current member","PPP",139,4,6,1,6,TRUE,5
+"Makhdoom Rafiq Zaman","relative who held office","PPP",53,4,1.33333333333333,0.75,6,FALSE,7
+"Ghulam Abid Khan","current member","PPP",5,3,3,1,3,TRUE,4
+"Nawab Muhammad Taimur Talpur","current member","PPP",48,3,3,1,3,TRUE,4
+"Arbab Lutfullah","current member","PPP",52,3,3,0.8,3,TRUE,5
+"Sajeela Leghari","current member","PPP",138,3,3,1,3,TRUE,4
+"Rana Hamir Singh","current member","PPP",156,3,3,1,3,TRUE,4
+"Arbab Ghulam Rahim","relative who held office","other PML",52,3,3,0.8,3,TRUE,5
+"Late Abdul Aziz Junejo","relative who held office",NA,74,3,2,1,3,FALSE,4
+"Makhdoom Jameel uz Zaman","relative who held office","PPP",53,3,1,0.667,3,FALSE,7
+"Ameen Faheem","relative who held office",NA,53,3,1,0.667,3,FALSE,7
+"Makhdoom Khalil-u-Zaman alias Naimatullah","relative who held office",NA,53,3,0.333333333333333,0.545,3,FALSE,7
+"Ali Nawaz Khan Mahar","current member","PTI/SIC",20,2,2,0.75,1,FALSE,4
+"Manzoor Hussain Wassan","relative who held office","PPP",25,2,2,0.75,1,FALSE,4
+"Ali Gohar Khan Mahar","relative who held office","PML-N",20,2,2,0.75,1,FALSE,4
+"Munawar Ali Wassan","relative who held office","PPP",25,2,2,0.75,1,FALSE,4
+"Adil Altaf Unnar","current member","PPP",13,2,1,1,1,TRUE,3
+"Ikramullah Khan Dharejo","current member","PPP",21,2,1,1,1,TRUE,3
+"Syed Farukh Ahmed Shah","current member","PPP",22,2,1,1,1,TRUE,3
+"Shah Hussain Shah Sheerazi","current member","PPP",68,2,1,1,1,TRUE,3
+"Murad Ali Shah","current member","PPP",31,2,1,1,1,TRUE,3
+"Mukesh Kumar Chawla","current member","PPP",155,2,1,1,1,TRUE,3
+"Syed Faseeh Ahmed Shah","relative who held office",NA,142,2,1,1,1,TRUE,3
+"Muhammad Arif Khan Mahar","current member","PPP",8,2,0,1,1,FALSE,3
+"Nawab Ghaibi Sardar Khan Chandio","current member","PPP",16,2,0,1,1,FALSE,3
+"Burhan Chandio","current member","PPP",16,2,0,1,1,FALSE,3
+"Sardar Arbab Ameer Amanullah Khan","current member","PPP",52,2,0,0.667,1,FALSE,5
+"Zubair Ahmed Junejo","current member","PPP",74,2,0,0.75,1,FALSE,4
+"Nawab Shabbir A.K Chandio","relative who held office",NA,16,2,0,1,1,FALSE,3
+"Ghous Bux Khan Mahar","relative who held office","other PML",8,2,0,1,1,FALSE,3
+"Muhammad Shahryar Khan Mahar","relative who held office","other PML",8,2,0,1,1,FALSE,3
+"Late Haji Ameer Bux Junejo","relative who held office","PML-N",74,2,0,0.75,1,FALSE,4
+"Sohrab Khan Sarki","current member","PPP",2,1,0,1,0,TRUE,2
+"Faryal Talpur","current member","PPP",10,1,0,1,0,TRUE,2
+"Jam Mehtab Hussain Dahar","current member","PPP",17,1,0,1,0,TRUE,2
+"Sardar Nadir Akmal Khan Leghari","current member","MQM",18,1,0,1,0,TRUE,2
+"Awais Qadir Shah","current member","PPP",22,1,0,0.667,0,TRUE,3
+"Nasir Hussain Shah","current member","PPP",23,1,0,1,0,TRUE,2
+"Syed Qaim Ali Shah","current member","PPP",24,1,0,1,0,TRUE,2
+"Hallar Wassan","current member","PPP",25,1,0,0.5,0,TRUE,4
+"Sajid Ali Banbhan","current member","PPP",26,1,0,1,0,TRUE,2
+"Asfandyar Khan Kharal","current member","PPP",28,1,0,1,0,TRUE,2
+"Azra Fazal Pechuho","current member","PPP",34,1,0,1,0,TRUE,2
+"Bahadur Khan Dahri","current member","PPP",37,1,0,1,0,TRUE,2
+"Shahid Abdul Salam Thahim","current member","PPP",42,1,0,1,0,TRUE,2
+"Syed Sardar Ali Shah","current member","PPP",47,1,0,1,0,TRUE,2
+"Syed Ameer Ali Shah","current member","PPP",47,1,0,1,0,TRUE,2
+"Dost Muhammad Rahimoon","current member","PPP",49,1,0,1,0,TRUE,2
+"Makhdoom Fakhar Zaman","current member","PPP",53,1,0,0.5,0,TRUE,7
+"Jam Khan Shoro","current member","PPP",56,1,0,1,0,TRUE,2
+"Khurram Karim Soomro","current member","PPP",63,1,0,1,0,TRUE,2
+"Muhammad Halepoto","current member","PPP",64,1,0,1,0,TRUE,2
+"Muhammad Ali Malkani","current member","PPP",69,1,0,1,0,TRUE,2
+"Malik Sikandar Khan","current member","PPP",73,1,0,1,0,TRUE,2
+"Fayaz Ali Butt","current member","PPP",75,1,0,1,0,TRUE,2
+"Pir Mujeeb ul Haq","current member","PPP",76,1,0,1,0,TRUE,2
+"Muhammad Yousuf Murtaza Baloch","current member","PPP",78,1,0,1,0,TRUE,2
+"Muhammad Farooq Awan","current member","PPP",89,1,0,1,0,TRUE,2
+"Iftikhar Alam","current member","MQM",120,1,0,1,0,TRUE,2
+"Hina Dastagir","current member","PPP",129,1,0,1,0,TRUE,2
+"Nida Khuhro","current member","PPP",15,1,0,0.538,0,TRUE,8
+"Rehana Leghari","current member","PPP",133,1,0,1,0,TRUE,2
+"Syeda Marvi Faseeh","current member","PPP",142,1,0,0.667,0,TRUE,3
+"Qurratulain Khan","current member","MQM",148,1,0,1,0,TRUE,2
+"Aneel Kumar","current member","MQM",150,1,0,1,0,TRUE,2
+"Giyanoo Mal","current member","PPP",153,1,0,1,0,TRUE,2
+"Altaf Hussain Unar","relative who held office","PPP",13,1,0,0.667,0,TRUE,3
+"Ghulam Hussain Unar","relative who held office","PPP",13,1,0,0.667,0,TRUE,3
+"Dr. Ashok Kumar","relative who held office",NA,150,1,0,1,0,TRUE,2
+"Naeem Ahmed Kharal","relative who held office","PPP",28,1,0,1,0,TRUE,2
+"Sardar Raza Muhammad Dahri","relative who held office","PPP",37,1,0,1,0,TRUE,2
+"Inayatullah Rahimoon","relative who held office","independent",49,1,0,1,0,TRUE,2
+"Mir Hakim Ali Sundrani","relative who held office","PPP",5,1,0,0.6,0,TRUE,4
+"Sardar Mir Sundar Khan Sundrani","relative who held office",NA,5,1,0,0.6,0,TRUE,4
+"Sardar Mir Zainuddin Sundrani","relative who held office",NA,5,1,0,0.6,0,TRUE,4
+"Mir Hazar Khan Bijarani","relative who held office","PPP",6,1,0,0.571,0,TRUE,5
+"Mir Shabbir Ali Bijarani","relative who held office",NA,6,1,0,0.571,0,TRUE,5
+"Sardar Noor Muhammad Khan","relative who held office",NA,6,1,0,0.571,0,TRUE,5
+"Sardar Sher Muhammad Khan Bijarani","relative who held office","independent",6,1,0,0.571,0,TRUE,5
+"Haji Rasool Bux","relative who held office",NA,69,1,0,1,0,TRUE,2
+"Shahadat Awan","relative who held office",NA,89,1,0,1,0,TRUE,2
+"Bashir Ahmed Halepoto","relative who held office","PPP",64,1,0,1,0,TRUE,2
+"Bhagwandas Chawla","relative who held office",NA,155,1,0,0.667,0,TRUE,3
+"Ratina Chawla","relative who held office",NA,155,1,0,0.667,0,TRUE,3
+"Rabia Khatoon","relative who held office",NA,148,1,0,1,0,TRUE,2
+"Rana Chandar Singh","relative who held office",NA,156,1,0,0.6,0,TRUE,4
+"Aftab Shahban Mirani","relative who held office",NA,139,1,0,0.571,0,TRUE,5
+"Rahim Bux Soomro","relative who held office",NA,139,1,0,0.571,0,TRUE,5
+"Begum Sharfunissa Shahban","relative who held office",NA,139,1,0,0.571,0,TRUE,5
+"K.B Allah Bux Soomro","relative who held office",NA,139,1,0,0.571,0,TRUE,5
+"Sardar Haji Wahid Bux Sarki","relative",NA,2,1,0,1,0,TRUE,2
+"Mir Munawar Ali Talpur","relative",NA,10,1,0,1,0,TRUE,2
+"Zulfiqar Ali Khan Magsi","relative",NA,14,1,0,0.571,0,TRUE,5
+"Nawabzada Tariq Magsi","relative",NA,14,1,0,0.571,0,TRUE,5
+"Khalid Hussain Magsi","relative",NA,14,1,0,0.571,0,TRUE,5
+"Mir Aamir Ali Khan Magsi","relative",NA,14,1,0,0.571,0,TRUE,5
+"Sheherazade Khuhro","relative",NA,15,1,0,0.538,0,TRUE,8
+"Preha Khuhro","relative",NA,15,1,0,0.538,0,TRUE,8
+"Sehar Aman Khuhro","relative",NA,15,1,0,0.538,0,TRUE,8
+"Maham Khuhro","relative",NA,15,1,0,0.538,0,TRUE,8
+"Moosa Khuhro","relative",NA,15,1,0,0.538,0,TRUE,8
+"Muhammad Nawaz Khuhro","relative",NA,15,1,0,0.538,0,TRUE,8
+"Jam Mumtaz Hussain Dahar","relative who held office","PPP",17,1,0,1,0,TRUE,2
+"Sayeeda Leghari","relative",NA,18,1,0,1,0,TRUE,2
+"Ali Mohammad Mahar","relative who held office","independent",20,1,0,0.5,0,TRUE,4
+"Jam Saifullah Khan Dharejo","relative who held office","PPP",21,1,0,0.667,0,TRUE,3
+"Syed Khurshed Ahmed Shah","relative",NA,22,1,0,0.667,0,TRUE,3
+"Nafisa Shah","relative",NA,24,1,0,1,0,TRUE,2
+"Dr. Fazlullah Pechuho","relative",NA,34,1,0,1,0,TRUE,2
+"Nawab Yousuf Talpur","relative who held office",NA,48,1,0,0.6,0,TRUE,4
+"Saba Talpur","relative",NA,48,1,0,0.6,0,TRUE,4
+"Arbab Amir Hassan","relative",NA,52,1,0,0.5,0,TRUE,5
+"Makhdoom Muhammad Zaman Talibul Moula","relative",NA,53,1,0,0.5,0,TRUE,7
+"Kashif Shoro","relative",NA,56,1,0,1,0,TRUE,2
+"Abdul Karim Soomro","relative who held office","PPP",63,1,0,1,0,TRUE,2
+"Syed Abdullah Ali Shah Lakyari","relative",NA,31,1,0,0.667,0,TRUE,3
+"Asad Sikandar","relative who held office","PPP",73,1,0,1,0,TRUE,2
+"Muhammad Anwer","relative",NA,78,1,0,1,0,TRUE,2
+"Muhammad Sardar Alam","relative",NA,120,1,0,1,0,TRUE,2
+"Rana Arjun Singh","relative",NA,156,1,0,0.6,0,TRUE,4
+"Kanwar Karni Singh","relative",NA,156,1,0,0.6,0,TRUE,4
+"Perveen Aziz Junejo","relative who held office",NA,74,1,0,0.6,0,TRUE,4
+"Ali Muhammad Khan","relative who held office",NA,20,1,0,0.5,0,TRUE,4
+"Daya Ram","relative who held office",NA,153,1,0,1,0,TRUE,2
+"Mukhtiar Ahmed Dhamra","relative who held office",NA,129,1,0,1,0,TRUE,2
+"Syed Ghulam Shabir Shah","relative who held office",NA,23,1,0,1,0,TRUE,2
+"K.B Haji Fazal Muhammad Laghari","relative who held office",NA,133,1,0,1,0,TRUE,2
+"Imran Zafar Laghari","relative who held office",NA,138,1,0,0.6,0,TRUE,4
+"Irfan Zafar Laghari","relative who held office",NA,138,1,0,0.6,0,TRUE,4
+"Dr. Manzoor Laghari","relative who held office",NA,138,1,0,0.6,0,TRUE,4
+"Zahid Ali Bhabhan","relative who held office",NA,26,1,0,1,0,TRUE,2
+"Syed Ayaz Ali Shah","relative who held office",NA,68,1,0,0.667,0,TRUE,3
+"Ameer Hyder Shah","relative who held office",NA,68,1,0,0.667,0,TRUE,3
+"Noor Muhammad Shah","relative who held office","other PML",31,1,0,0.667,0,TRUE,3
+"Munawar Ali Butt","relative who held office","PPP",75,1,0,1,0,TRUE,2
+"Pir Mujeeb-ur-Rehman","relative who held office",NA,21,1,0,0.667,0,TRUE,3
+"Jam Ikramullah","relative who held office",NA,76,1,0,1,0,TRUE,2
+"Arbab Zulfiqar Ali","relative who held office","other PML",52,1,0,0.5,0,TRUE,5
+"Muhammad Bachal Shah","relative who held office",NA,42,1,0,1,0,TRUE,2
+"Nawab Ghani Talpur","relative who held office",NA,48,1,0,0.6,0,TRUE,4
+"Nawab Wassan","relative who held office",NA,25,1,0,0.5,0,TRUE,4
+"Syed Ali Ahmed Shah","relative who held office",NA,142,1,0,0.667,0,TRUE,3

@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Kinship Networks and Political Dynasties in the Sindh Provincial Assembly</title>
+<style>
+@page { size: 841mm 594mm; margin: 0; }
+* { box-sizing: border-box; margin: 0; padding: 0; }
+:root { --purple: #4b1d6b; --gold: #c9a96a; --light: #f4f1f7; --ink: #1d1d1d; }
+html, body { width: 841mm; height: 594mm; }
+body { font-family: Arial, Helvetica, sans-serif; color: var(--ink); background: #ffffff; font-size: 27px; line-height: 1.28; overflow: hidden; position: relative; }
+
+header { height: 2.9in; background: var(--purple); color: #fff; display: flex; align-items: center; padding: 0 0.6in; gap: 0.6in; border-bottom: 0.12in solid var(--gold); }
+header .logo { width: 2.1in; height: 2.1in; background: #fff; border-radius: 50%; display: flex; align-items: center; justify-content: center; flex: none; }
+header .logo img { width: 1.9in; height: 1.9in; }
+header h1 { font-size: 90px; line-height: 1.04; font-weight: 700; letter-spacing: -1px; }
+header .by { margin-top: 0.12in; font-size: 33px; color: #e8dff0; }
+header .by b { color: #fff; }
+
+main { display: flex; gap: 0.5in; padding: 0.38in 0.6in 0 0.6in; height: calc(594mm - 2.9in - 0.12in - 0.65in); }
+.col { display: flex; flex-direction: column; gap: 0.28in; }
+.left { width: 7.2in; }
+.mid { width: 13.9in; }
+.right { width: 9.8in; }
+
+.box { background: var(--light); border-top: 0.07in solid var(--purple); padding: 0.2in 0.28in 0.24in 0.28in; }
+.box h2 { font-size: 46px; color: var(--purple); line-height: 1.1; margin-bottom: 0.1in; }
+.box ul { padding-left: 0.3in; }
+.box li { margin-bottom: 0.07in; }
+.box p { margin-bottom: 0.07in; }
+.sub { font-size: 25px; color: #555; }
+img { display: block; }
+
+.netbox { background: #fff; padding: 0; }
+.nethead { padding: 0.18in 0.3in 0.08in 0.3in; background: #fff; }
+.nethead h2 { font-size: 52px; margin: 0; }
+.stats { display: flex; gap: 0.16in; padding: 0.08in 0 0.1in 0; }
+.stat { flex: 1; background: var(--purple); color: #fff; text-align: center; padding: 0.08in 0.05in; }
+.stat b { display: block; font-size: 58px; line-height: 1; color: var(--gold); }
+.stat span { font-size: 23px; }
+.netwrap { position: relative; width: 13.9in; }
+.legend { position: absolute; right: 0; bottom: 0; width: 3.9in; height: 2.3in; background: #fff; border-top: 0.03in solid #ddd; border-left: 0.03in solid #ddd; padding: 0.08in 0.16in; font-size: 20px; line-height: 1.2; }
+.legend .row { display: flex; align-items: center; flex-wrap: wrap; gap: 0 0.2in; margin-bottom: 0.05in; }
+.legend b { color: var(--purple); margin-right: 0.08in; }
+.dot { display: inline-block; width: 0.22in; height: 0.22in; border-radius: 50%; border: 0.02in solid #222; vertical-align: middle; margin-right: 0.06in; }
+.sq { display: inline-block; width: 0.2in; height: 0.2in; border: 0.025in solid #222; vertical-align: middle; margin-right: 0.06in; background: #fff; }
+.ln { display: inline-block; width: 0.4in; height: 0.07in; vertical-align: middle; margin-right: 0.06in; }
+
+.right .box { padding-bottom: 0.14in; }
+.cap { font-size: 25px; color: #333; line-height: 1.25; }
+.tiles { display: flex; gap: 0.2in; margin: 0.06in 0 0.04in 0; }
+.tile { flex: 1; border: 0.04in solid var(--purple); background: #fff; padding: 0.1in 0.12in; text-align: center; }
+.tile .big { font-size: 56px; font-weight: 700; color: var(--purple); line-height: 1.1; }
+.tile .big i { font-style: normal; color: #999; font-weight: 400; font-size: 38px; }
+.tile .lab { font-size: 25px; color: #333; line-height: 1.2; }
+
+footer { position: absolute; bottom: 0; left: 0; right: 0; height: 0.65in; background: var(--purple); color: #d9cde6; font-size: 20px; line-height: 1.25; padding: 0.06in 0.6in; display: flex; align-items: center; }
+footer b { color: #fff; }
+</style>
+</head>
+<body>
+
+<header>
+  <div class="logo"><img src="logo.png" alt="Habib University"></div>
+  <div>
+    <h1>Kinship Networks and Political Dynasties<br>in the Sindh Provincial Assembly</h1>
+    <div class="by"><b>Muhammad Yousuf Uyghur, Muhammad Ashar Abbasi, Syed Wasay Ali</b> &nbsp;|&nbsp; Group 10 &nbsp;|&nbsp; CS/SDP 361/352 Social Network Analysis, Habib University, Fall 2026</div>
+  </div>
+</header>
+
+<main>
+  <!-- left -->
+  <div class="col left">
+    <div class="box">
+      <h2>Goals</h2>
+      <p>Office should not depend on who your relatives are. We map the families of the 168 members of the 16th Assembly (2024).</p>
+      <ul>
+        <li><b>Q1</b> How are the families connected as a network?</li>
+        <li><b>Q2</b> How many members are dynastic, and where?</li>
+        <li><b>Q3</b> Are dynastic members more entrenched?</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2>Data and method</h2>
+      <ul>
+        <li><b>Network:</b> kinship network. A node is a person, an edge is a documented blood or marriage tie.</li>
+        <li><b>Data:</b> Wikipedia, the Assembly website (five assemblies, 2002 to 2024) and election results 1988 to 2018.</li>
+        <li><b>Dynastic:</b> a close blood relative held elected office before, or at the same time.</li>
+      </ul>
+    </div>
+
+    <div class="box">
+      <h2>Key terms</h2>
+      <p><b>Component:</b> people joined by ties (one family). <b>Degree:</b> number of relatives.</p>
+      <p><b>Betweenness:</b> how often a person lies on the shortest path between two others. In a star with <i>d</i> relatives it is <i>d</i>(<i>d</i> &minus; 1)/2.</p>
+      <p><b>Assortativity:</b> do ties join similar nodes? 1 = always, 0 = no pattern.</p>
+      <p><b>Louvain:</b> finds groups; modularity near 1 means clear groups.</p>
+    </div>
+
+    <div class="box" style="flex:1">
+      <h2>Conclusions</h2>
+      <ul>
+        <li>No single ruling network: <b>50 separate families</b>, the largest has 8 people.</li>
+        <li><b>1 in 4</b> members with a constituency has a close relative who held office before; <b>2 in 5</b> in interior Sindh.</li>
+        <li>Families are tied to <b>places, not parties</b>.</li>
+        <li>Dynastic members <b>return more often</b>.</li>
+      </ul>
+      <p class="sub" style="margin-top:0.06in">A lower bound from public data: relatives who never held office are missing, and Karachi (0 of 47) is a data gap. An association, not a cause.</p>
+    </div>
+  </div>
+
+  <!-- middle -->
+  <div class="col mid">
+    <div class="box netbox">
+      <div class="nethead">
+        <h2>The family network</h2>
+        <div class="stats">
+          <div class="stat"><b>146</b><span>people</span></div>
+          <div class="stat"><b>104</b><span>ties</span></div>
+          <div class="stat"><b>50</b><span>families</span></div>
+          <div class="stat"><b>8</b><span>largest family</span></div>
+          <div class="stat"><b>0.01</b><span>density</span></div>
+          <div class="stat"><b>0.23</b><span>transitivity</span></div>
+        </div>
+        <div class="sub">The 22 families of 3 or more people. Each shaded box is one family; the other 28 are pairs (not drawn).</div>
+      </div>
+      <div class="netwrap">
+        <img src="img/poster_network.png" style="width:13.9in" alt="kinship network">
+        <div class="legend">
+          <div class="row"><b>Party</b>
+            <span><i class="dot" style="background:#2f9e57"></i>PPP</span>
+            <span><i class="dot" style="background:#c0392b"></i>PTI/SIC</span>
+            <span><i class="dot" style="background:#8e6bbf"></i>other PML</span>
+            <span><i class="dot" style="background:#3a7ca5"></i>PML-N</span>
+            <span><i class="dot" style="background:#8c8c8c"></i>independent</span>
+            <span><i class="dot" style="background:#d9d9d9"></i>not known</span></div>
+          <div class="row"><b>Person</b><span><i class="sq"></i>member of the 16th Assembly</span><span><i class="dot" style="background:#fff"></i>relative</span></div>
+          <div class="row"><b>Tie</b><span><i class="ln" style="background:#555"></i>blood</span><span><i class="ln" style="background:#d62728"></i>marriage</span></div>
+          <div class="row"><b>Size</b> number of relatives (degree)</div>
+        </div>
+      </div>
+    </div>
+    <div class="box" style="flex:1">
+      <h2 style="margin-bottom:0.02in">Families keep seats for decades</h2>
+      <div class="sub" style="margin-bottom:0.04in">The 10 families with the most years in the Sindh Assembly. A bar is one term of a family member; darker = several members at once.</div>
+      <img src="img/poster_timeline.png" style="width:13.3in" alt="timeline">
+    </div>
+  </div>
+
+  <!-- right -->
+  <div class="col right">
+    <div class="box">
+      <h2>Q2. Dynasties by region</h2>
+      <img src="img/poster_regions.png" style="width:9.8in; margin-left:-0.1in" alt="dynastic share by region">
+      <div class="cap"><b>35</b> of 168 members are dynastic (<b>40</b> counting ties inferred from a father's name).</div>
+    </div>
+
+    <div class="box">
+      <h2>Q1. Betweenness repeats degree</h2>
+      <img src="img/poster_betweenness.png" style="width:9.8in; margin-left:-0.1in" alt="betweenness against degree">
+      <div class="cap">87% of people sit on the star line. Nisar Khuhro is the most connected.</div>
+    </div>
+
+    <div class="box">
+      <h2>Regional blocs of families</h2>
+      <img src="img/poster_blocs.png" style="width:9.8in; margin-left:-0.1in" alt="communities">
+      <div class="cap">Louvain finds 11 blocs (modularity 0.84). Region assortativity <b>0.90</b>, party <b>0.26</b>.</div>
+    </div>
+
+    <div class="box" style="flex:1">
+      <h2>Q3. Entrenchment</h2>
+      <div class="tiles">
+        <div class="tile"><div class="big">56% <i>vs</i> 32%</div><div class="lab">won an election before 2024<br>dynastic vs not (p = 0.02)</div></div>
+        <div class="tile"><div class="big">1.0 <i>vs</i> 0.6</div><div class="lab">earlier wins on average<br>(p = 0.01)</div></div>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div><b>Sources:</b> Wikipedia, List of members of the 16th Provincial Assembly of Sindh and member pages; Provincial Assembly of Sindh, members directory (pas.gov.pk); Pakistani Election, Sindh Assembly results 1988 to 2018 (electionpakistani.com). Related work: Cheema et al. (2014), Malik et al. (2021), Dal B&oacute; et al. (2009). Network type: kinship network from public web data.</div>
+</footer>
+
+</body>
+</html>

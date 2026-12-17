@@ -1,0 +1,265 @@
+"id","name","is_member","family","gen","first_year","last_year","terms","held_office"
+1,"Sher Muhammad Khan Mugheri",TRUE,1,NA,2024,2026,1,TRUE
+2,"Sohrab Khan Sarki",TRUE,2,0,1993,2024,5,TRUE
+3,"Mumtaz Hussain Khan",TRUE,3,NA,2013,2024,4,TRUE
+4,"Abdul Rauf Khoso",TRUE,4,NA,2013,2024,3,TRUE
+5,"Ghulam Abid Khan",TRUE,5,0,2013,2024,3,TRUE
+6,"Mir Mehboob Ali Khan Bijarani",TRUE,6,0,2008,2026,2,TRUE
+7,"Imtiaz Ahmed Shaikh",TRUE,7,NA,2002,2024,4,TRUE
+8,"Muhammad Arif Khan Mahar",TRUE,8,0,2024,2026,1,TRUE
+9,"Agha Shahbaz Ali Durrani",TRUE,9,0,2024,2024,NA,TRUE
+10,"Faryal Talpur",TRUE,10,0,2008,2024,4,TRUE
+11,"Jameel Ahmed Soomro",TRUE,11,NA,2024,2026,1,TRUE
+12,"Sohail Anwar Siyal",TRUE,12,NA,2008,2024,3,TRUE
+13,"Adil Altaf Unnar",TRUE,13,0,2024,2026,1,TRUE
+14,"Mir Nadir Ali Khan Magsi",TRUE,14,0,1988,2024,9,TRUE
+15,"Nisar Khuhro",TRUE,15,0,1988,2026,8,TRUE
+16,"Nawab Ghaibi Sardar Khan Chandio",TRUE,16,0,2013,2024,4,TRUE
+17,"Burhan Chandio",TRUE,16,0,2018,2024,3,TRUE
+18,"Jam Mehtab Hussain Dahar",TRUE,17,0,2002,2024,5,TRUE
+19,"Sardar Nadir Akmal Khan Leghari",TRUE,18,0,2002,2024,2,TRUE
+20,"Sardar Muhammad Bakhsh Khan Mahar",TRUE,19,NA,2013,2024,3,TRUE
+21,"Ali Nawaz Khan Mahar",TRUE,20,0,2002,2024,6,TRUE
+22,"Ikramullah Khan Dharejo",TRUE,21,0,2008,2024,6,TRUE
+23,"Awais Qadir Shah",TRUE,22,0,2013,2024,4,TRUE
+24,"Syed Farukh Ahmed Shah",TRUE,22,0,2018,2024,2,TRUE
+25,"Nasir Hussain Shah",TRUE,23,0,1997,2024,4,TRUE
+26,"Syed Qaim Ali Shah",TRUE,24,0,1972,2024,14,TRUE
+27,"Hallar Wassan",TRUE,25,0,2024,2026,1,TRUE
+28,"Sajid Ali Banbhan",TRUE,26,0,1993,2024,4,TRUE
+29,"Shiraz Shaukat Rajpar",TRUE,27,NA,2024,2026,1,TRUE
+30,"Asfandyar Khan Kharal",TRUE,28,0,2024,2026,1,TRUE
+31,"Muhammad Rashid Shah",TRUE,29,NA,2013,2024,4,TRUE
+32,"Syed Serfraz Hussain Shah",TRUE,30,NA,2013,2024,2,TRUE
+33,"Syed Hassan Ali Shah",TRUE,31,0,2024,2026,1,TRUE
+34,"Mumtaz Ali Chandio",TRUE,32,NA,2024,2024,NA,TRUE
+35,"Zia Ul Hassan Lanjar",TRUE,33,NA,2013,2024,1,TRUE
+36,"Azra Fazal Pechuho",TRUE,34,0,2002,2024,4,TRUE
+37,"Chaudhary Javed Iqbal Arain",TRUE,35,NA,2024,2026,1,TRUE
+38,"Ghulam Qadir Chandio",TRUE,36,NA,2002,2024,8,TRUE
+39,"Bahadur Khan Dahri",TRUE,37,0,1993,2024,3,TRUE
+40,"Ghulam Dastageer Rajar",TRUE,38,NA,2024,2026,1,TRUE
+41,"Ali Hassan Hingorjo",TRUE,39,NA,2018,2026,2,TRUE
+42,"Jam Shabbir Ali Khan",TRUE,40,NA,2018,2024,1,TRUE
+43,"Sardar Paras Dero",TRUE,41,0,2024,2026,1,TRUE
+44,"Shahid Abdul Salam Thahim",TRUE,42,0,1988,2024,6,TRUE
+45,"Hari Ram",TRUE,43,NA,2018,2024,2,TRUE
+46,"Syed Zulfiqar Ali Shah",TRUE,44,NA,2018,2024,2,TRUE
+47,"Noor Ahmed Bhurgri",TRUE,45,NA,2013,2024,3,TRUE
+48,"Mir Tariq Ali Khan Talpur",TRUE,46,NA,2024,2024,NA,TRUE
+49,"Syed Sardar Ali Shah",TRUE,47,0,1988,2024,10,TRUE
+50,"Syed Ameer Ali Shah",TRUE,47,-1,2018,2026,2,TRUE
+51,"Nawab Muhammad Taimur Talpur",TRUE,48,0,2008,2024,6,TRUE
+52,"Dost Muhammad Rahimoon",TRUE,49,0,2013,2026,3,TRUE
+53,"Muhammad Qasim Soomro",TRUE,50,NA,2018,2024,1,TRUE
+54,"Fakeer Sher Muhammad Bilalani",TRUE,51,NA,2013,2024,2,TRUE
+55,"Arbab Lutfullah",TRUE,52,0,2018,2024,2,TRUE
+56,"Makhdoom Mehboob Zaman",TRUE,53,0,2018,2024,2,TRUE
+57,"Makhdoom Fakhar Zaman",TRUE,53,0,2024,2026,2,TRUE
+58,"Syed Zia Abbas Shah",TRUE,54,0,2013,2024,3,TRUE
+59,"Imdad Ali Pitafi",TRUE,55,NA,2008,2024,5,TRUE
+60,"Jam Khan Shoro",TRUE,56,0,2013,2024,3,TRUE
+61,"Sharjeel  Memon",TRUE,57,NA,2008,2024,3,TRUE
+62,"Sabir Hussain Qaimkhani",TRUE,58,NA,2013,2024,2,TRUE
+63,"Rehan Rajpoot",TRUE,59,NA,2024,2026,1,TRUE
+64,"Muhammad Rashid Khan",TRUE,60,NA,2024,2026,1,TRUE
+65,"Nasir Hussain Qureshi",TRUE,61,NA,2018,2024,2,TRUE
+66,"Syed Aijaz Hussain Shah",TRUE,62,NA,2018,2024,2,TRUE
+67,"Khurram Karim Soomro",TRUE,63,0,2024,2026,1,TRUE
+68,"Muhammad Halepoto",TRUE,64,0,2018,2026,2,TRUE
+69,"Allah Bux Talpur",TRUE,65,NA,1985,2024,6,TRUE
+70,"Sardar Arbab Ameer Amanullah Khan",TRUE,52,0,2024,2026,1,TRUE
+71,"Taj Muhammad Mallah",TRUE,66,NA,2024,2024,NA,TRUE
+72,"Ismail Rahoo",TRUE,67,NA,1990,2024,4,TRUE
+73,"Shah Hussain Shah Sheerazi",TRUE,68,0,2008,2024,5,TRUE
+74,"Muhammad Ali Malkani",TRUE,69,0,1993,2024,8,TRUE
+75,"Riaz Hussain Shah Sheerazi",TRUE,70,0,2008,2024,2,TRUE
+76,"Ali Hassan Zardari",TRUE,71,NA,2024,2024,NA,TRUE
+77,"Murad Ali Shah",TRUE,31,1,1988,2024,10,TRUE
+78,"Sikandar Ali Shoro",TRUE,72,NA,2008,2024,4,TRUE
+79,"Malik Sikandar Khan",TRUE,73,0,2024,2026,1,TRUE
+80,"Zubair Ahmed Junejo",TRUE,74,0,2024,2026,1,TRUE
+81,"Fayaz Ali Butt",TRUE,75,0,2008,2024,5,TRUE
+82,"Pir Mujeeb ul Haq",TRUE,76,0,2013,2024,3,TRUE
+83,"Pir Saleh Shah Jeelani",TRUE,77,NA,2018,2024,1,TRUE
+84,"Muhammad Yousuf Murtaza Baloch",TRUE,78,0,2018,2024,1,TRUE
+85,"Muhammad Sajid Jokhio",TRUE,79,NA,2002,2024,7,TRUE
+86,"Abdul Razak Raja",TRUE,80,NA,2018,2024,1,TRUE
+87,"Mehmood Alam Jamot",TRUE,81,NA,2002,2024,3,TRUE
+88,"Ajaz Khan Swati",TRUE,82,NA,2024,2026,1,TRUE
+89,"Muhammad Saleem Baloch",TRUE,83,NA,2018,2024,1,TRUE
+90,"Syed Shariq Jamal",TRUE,84,NA,2024,2026,1,TRUE
+91,"Muhammad Farooq Farhan",TRUE,85,NA,2024,2026,1,TRUE
+92,"Wajid Hussain Khan",TRUE,86,NA,2024,2026,1,TRUE
+93,"Sajid Hussain Mir",TRUE,87,NA,2024,2026,1,TRUE
+94,"Najam Mirza",TRUE,88,NA,2024,2026,1,TRUE
+95,"Muhammad Farooq Awan",TRUE,89,0,1997,2026,2,TRUE
+96,"Muhammad Owais",TRUE,90,NA,2024,2026,1,TRUE
+97,"Rana Shoukat Ali",TRUE,91,NA,2024,2026,1,TRUE
+98,"Arsalan Perwaiz Siddiqui",TRUE,92,NA,2024,2026,1,TRUE
+99,"Syed Farhan Ansari",TRUE,93,NA,2024,2026,1,TRUE
+100,"Syed Muhammad Usman",TRUE,94,NA,2024,2026,1,TRUE
+101,"Moeed Anwar",TRUE,95,NA,2024,2026,1,TRUE
+102,"Muhammad Aamir Siddiqui",TRUE,96,NA,2024,2026,1,TRUE
+103,"Faisal Rafiq",TRUE,97,NA,2013,2024,1,TRUE
+104,"Muhammad Daniyal",TRUE,98,NA,2024,2026,1,TRUE
+105,"Saeed Ghani",TRUE,99,NA,2013,2024,2,TRUE
+106,"Sajjad Ali Soomro",TRUE,100,NA,2024,2026,1,TRUE
+107,"Muhammad Yousuf Baloch",TRUE,101,NA,2024,2026,1,TRUE
+108,"Muhammad Dilawar",TRUE,102,NA,2013,2024,2,TRUE
+109,"Bilal Hussain Khan Jadoon",TRUE,103,NA,2024,2026,1,TRUE
+110,"Rehan Bandukda",TRUE,104,NA,2024,2026,1,TRUE
+111,"Liaquat Ali Askani",TRUE,105,NA,2018,2024,1,TRUE
+112,"Muhammad Asif",TRUE,106,NA,2024,2024,NA,TRUE
+113,"Faheem Ahmed Patni",TRUE,107,NA,2008,2026,2,TRUE
+114,"Muhammad Shabbir Qureshi",TRUE,108,NA,2024,2024,NA,TRUE
+115,"Muhammad Asif Khan",TRUE,109,NA,2024,2026,1,TRUE
+116,"Ali Ahmed Jan",TRUE,110,NA,2024,2026,1,TRUE
+117,"Sheikh Abdullah",TRUE,111,NA,2013,2024,2,TRUE
+118,"Naseer Ahmed",TRUE,112,NA,2024,2026,1,TRUE
+119,"Ali Khursheedi",TRUE,113,NA,2018,2024,1,TRUE
+120,"Mazahir Amir Khan",TRUE,114,NA,2013,2024,1,TRUE
+121,"Syed Ejaz Ul Haque",TRUE,115,NA,2024,2026,1,TRUE
+122,"Rehan Akram Mirza",TRUE,116,NA,2024,2026,1,TRUE
+123,"Abdul Waseem",TRUE,117,NA,2008,2024,2,TRUE
+124,"Abdul Basit",TRUE,118,NA,2024,2026,1,TRUE
+125,"Syed Adil Askari",TRUE,119,NA,2024,2026,1,TRUE
+126,"Iftikhar Alam",TRUE,120,0,2024,2024,NA,TRUE
+127,"Muhammad Maaz Mehboob",TRUE,121,NA,2024,2026,1,TRUE
+128,"Taha Ahmed Khan",TRUE,122,NA,2024,2026,1,TRUE
+129,"Maaz Mukaddam",TRUE,123,NA,2024,2024,NA,TRUE
+130,"Jamal Ahmed",TRUE,124,NA,2008,2024,2,TRUE
+131,"Arooba Rashid Rabbani",TRUE,125,NA,2024,2026,1,TRUE
+132,"Bibi Yasmeen Shah",TRUE,126,NA,2024,2026,1,TRUE
+133,"Farzana Hanif Baloch",TRUE,127,NA,2008,2026,2,TRUE
+134,"Heer Soho",TRUE,128,NA,2002,2024,4,TRUE
+135,"Hina Dastagir",TRUE,129,0,2018,2024,1,TRUE
+136,"Khairunisa Mughal",TRUE,130,NA,2013,2024,1,TRUE
+137,"Maleeha Manzoor",TRUE,131,NA,2024,2024,NA,TRUE
+138,"Nida Khuhro",TRUE,15,-1,2018,2024,1,TRUE
+139,"Nuzhat Pathan",TRUE,132,NA,2002,2024,2,TRUE
+140,"Rehana Leghari",TRUE,133,0,2013,2024,2,TRUE
+141,"Rooma Mushtaq Matto",TRUE,134,NA,2024,2024,NA,TRUE
+142,"Rukhsana Perveen",TRUE,135,NA,2024,2024,NA,TRUE
+143,"Sadia Javed",TRUE,136,NA,2018,2024,1,TRUE
+144,"Saima Agha",TRUE,137,NA,2024,2026,1,TRUE
+145,"Sajeela Leghari",TRUE,138,0,2002,2024,4,TRUE
+146,"Seema Khurram",TRUE,139,0,2024,2026,1,TRUE
+147,"Shaheena Sher Ali",TRUE,140,NA,2013,2024,1,TRUE
+148,"Shazia Umar",TRUE,141,NA,2018,2024,1,TRUE
+149,"Syeda Marvi Faseeh",TRUE,142,0,2018,2024,1,TRUE
+150,"Tanzeela Qambrani",TRUE,143,NA,2018,2024,1,TRUE
+151,"Bilqees Mukhtar",TRUE,144,NA,2002,2024,3,TRUE
+152,"Farah Sohail",TRUE,145,NA,2024,2026,1,TRUE
+153,"Fouzia Hameed",TRUE,146,NA,2013,2024,1,TRUE
+154,"Kiran Masood",TRUE,147,NA,2024,2026,1,TRUE
+155,"Qurratulain Khan",TRUE,148,0,2024,2026,1,TRUE
+156,"Sikandar Khatoon",TRUE,149,NA,2024,2026,1,TRUE
+157,"Aneel Kumar",TRUE,150,0,2024,2026,1,TRUE
+158,"Mahesh Kumar Hasija",TRUE,151,NA,2024,2026,1,TRUE
+159,"Anthony Naveed",TRUE,152,NA,2018,2024,1,TRUE
+160,"Giyanoo Mal",TRUE,153,0,2013,2024,2,TRUE
+161,"Khatumal Jeewan",TRUE,154,NA,1990,2024,4,TRUE
+162,"Mukesh Kumar Chawla",TRUE,155,0,2013,2024,2,TRUE
+163,"Rana Hamir Singh",TRUE,156,0,2018,2024,1,TRUE
+164,"Sham Sunder Advani",TRUE,157,NA,2024,2026,1,TRUE
+165,"Musarrat Jabeen",TRUE,158,NA,2024,2024,NA,TRUE
+166,"Sadhumal Surendar Valasai",TRUE,159,NA,2018,2024,1,TRUE
+167,"Sumeta Afzal Syed",TRUE,160,NA,2013,2024,1,TRUE
+168,"Tanzila Umi Habiba",TRUE,161,NA,2018,2024,1,TRUE
+169,"Altaf Hussain Unar",FALSE,13,1,1997,2018,6,TRUE
+170,"Ghulam Hussain Unar",FALSE,13,1,1985,1993,4,TRUE
+171,"Dr. Ashok Kumar",FALSE,150,1,2015,2021,1,TRUE
+172,"Naeem Ahmed Kharal",FALSE,28,1,2002,2024,6,TRUE
+173,"Sardar Raza Muhammad Dahri",FALSE,37,1,1983,1990,4,TRUE
+174,"Inayatullah Rahimoon",FALSE,49,1,1993,1999,3,TRUE
+175,"Mir Hakim Ali Sundrani",FALSE,5,1,1988,1990,2,TRUE
+176,"Sardar Mir Sundar Khan Sundrani",FALSE,5,1,1947,1977,3,TRUE
+177,"Sardar Mir Zainuddin Sundrani",FALSE,5,2,1937,1945,1,TRUE
+178,"Manzoor Hussain Wassan",FALSE,25,1,1988,2018,11,TRUE
+179,"Nawab Shabbir A.K Chandio",FALSE,16,1,1990,1996,3,TRUE
+180,"Mir Hazar Khan Bijarani",FALSE,6,1,1974,2018,7,TRUE
+181,"Mir Shabbir Ali Bijarani",FALSE,6,0,2013,2023,2,TRUE
+182,"Sardar Noor Muhammad Khan",FALSE,6,2,1972,1972,1,TRUE
+183,"Sardar Sher Muhammad Khan Bijarani",FALSE,6,1,1985,1999,7,TRUE
+184,"Makhdoom Jameel uz Zaman",FALSE,53,1,1997,2018,8,TRUE
+185,"Haji Rasool Bux",FALSE,69,0,1988,1990,1,TRUE
+186,"Ghous Bux Khan Mahar",FALSE,8,1,1996,2007,3,TRUE
+187,"Muhammad Shahryar Khan Mahar",FALSE,8,0,2008,2023,6,TRUE
+188,"Shahadat Awan",FALSE,89,0,2021,2026,1,TRUE
+189,"Bashir Ahmed Halepoto",FALSE,64,1,1985,2021,6,TRUE
+190,"Bhagwandas Chawla",FALSE,155,1,1988,1988,1,TRUE
+191,"Ratina Chawla",FALSE,155,0,2008,2008,1,TRUE
+192,"Rabia Khatoon",FALSE,148,1,2018,2023,1,TRUE
+193,"Rana Chandar Singh",FALSE,156,1,1956,1999,8,TRUE
+194,"Aftab Shahban Mirani",FALSE,139,1,1977,2018,6,TRUE
+195,"Rahim Bux Soomro",FALSE,139,1,1972,1972,1,TRUE
+196,"Begum Sharfunissa Shahban",FALSE,139,2,1950,1950,1,TRUE
+197,"K.B Allah Bux Soomro",FALSE,139,2,1938,1941,2,TRUE
+198,"Late Abdul Aziz Junejo",FALSE,74,1,2013,2023,3,TRUE
+199,"Late Haji Ameer Bux Junejo",FALSE,74,2,1970,1999,5,TRUE
+200,"Sardar Haji Wahid Bux Sarki",FALSE,2,1,NA,NA,NA,FALSE
+201,"Mir Munawar Ali Talpur",FALSE,10,0,NA,NA,NA,FALSE
+202,"Zulfiqar Ali Khan Magsi",FALSE,14,0,NA,NA,NA,FALSE
+203,"Nawabzada Tariq Magsi",FALSE,14,0,NA,NA,NA,FALSE
+204,"Khalid Hussain Magsi",FALSE,14,0,NA,NA,NA,FALSE
+205,"Mir Aamir Ali Khan Magsi",FALSE,14,0,NA,NA,NA,FALSE
+206,"Sheherazade Khuhro",FALSE,15,-1,NA,NA,NA,FALSE
+207,"Preha Khuhro",FALSE,15,-1,NA,NA,NA,FALSE
+208,"Sehar Aman Khuhro",FALSE,15,-1,NA,NA,NA,FALSE
+209,"Maham Khuhro",FALSE,15,-1,NA,NA,NA,FALSE
+210,"Moosa Khuhro",FALSE,15,-1,NA,NA,NA,FALSE
+211,"Muhammad Nawaz Khuhro",FALSE,15,-1,NA,NA,NA,FALSE
+212,"Jam Mumtaz Hussain Dahar",FALSE,17,1,1988,1996,3,TRUE
+213,"Sayeeda Leghari",FALSE,18,0,NA,NA,NA,FALSE
+214,"Ali Gohar Khan Mahar",FALSE,20,0,1993,2023,5,TRUE
+215,"Ali Mohammad Mahar",FALSE,20,0,2002,2018,3,TRUE
+216,"Jam Saifullah Khan Dharejo",FALSE,21,0,1988,2013,6,TRUE
+217,"Syed Khurshed Ahmed Shah",FALSE,22,1,NA,NA,NA,FALSE
+218,"Nafisa Shah",FALSE,24,-1,NA,NA,NA,FALSE
+220,"Dr. Fazlullah Pechuho",FALSE,34,0,NA,NA,NA,FALSE
+221,"Nawab Yousuf Talpur",FALSE,48,1,2008,2008,1,TRUE
+222,"Saba Talpur",FALSE,48,1,NA,NA,NA,FALSE
+223,"Arbab Ghulam Rahim",FALSE,52,1,2002,2018,7,TRUE
+224,"Arbab Amir Hassan",FALSE,52,1,NA,NA,NA,FALSE
+225,"Ameen Faheem",FALSE,53,2,2008,2013,2,TRUE
+226,"Makhdoom Muhammad Zaman Talibul Moula",FALSE,53,3,NA,NA,NA,FALSE
+227,"Kashif Shoro",FALSE,56,0,NA,NA,NA,FALSE
+228,"Abdul Karim Soomro",FALSE,63,1,2008,2023,4,TRUE
+229,"Syed Abdullah Ali Shah Lakyari",FALSE,31,2,NA,NA,NA,FALSE
+231,"Asad Sikandar",FALSE,73,1,1997,2023,3,TRUE
+232,"Muhammad Anwer",FALSE,78,1,NA,NA,NA,FALSE
+233,"Muhammad Sardar Alam",FALSE,120,1,NA,NA,NA,FALSE
+234,"Rana Arjun Singh",FALSE,156,2,NA,NA,NA,FALSE
+235,"Kanwar Karni Singh",FALSE,156,-1,NA,NA,NA,FALSE
+236,"Perveen Aziz Junejo",FALSE,74,1,2013,2014,1,TRUE
+237,"Ali Muhammad Khan",FALSE,20,0,2018,2018,1,TRUE
+240,"Daya Ram",FALSE,153,0,2002,2013,2,TRUE
+241,"Mukhtiar Ahmed Dhamra",FALSE,129,0,2018,2018,1,TRUE
+243,"Makhdoom Rafiq Zaman",FALSE,53,1,2013,2023,4,TRUE
+244,"Munawar Ali Wassan",FALSE,25,0,2002,2023,6,TRUE
+245,"Syed Ghulam Shabir Shah",FALSE,23,1,1971,1976,2,TRUE
+246,"K.B Haji Fazal Muhammad Laghari",FALSE,133,2,1946,1953,3,TRUE
+247,"Imran Zafar Laghari",FALSE,138,0,2008,2013,3,TRUE
+248,"Irfan Zafar Laghari",FALSE,138,0,2018,2018,1,TRUE
+249,"Dr. Manzoor Laghari",FALSE,138,0,2002,2006,1,TRUE
+250,"Zahid Ali Bhabhan",FALSE,26,0,2002,2007,1,TRUE
+251,"Syed Ayaz Ali Shah",FALSE,68,0,2002,2018,3,TRUE
+252,"Ameer Hyder Shah",FALSE,68,0,2013,2018,1,TRUE
+253,"Noor Muhammad Shah",FALSE,31,0,2002,2007,3,TRUE
+254,"Syed Faseeh Ahmed Shah",FALSE,142,0,2008,2018,2,TRUE
+255,"Munawar Ali Butt",FALSE,75,1,1993,1996,2,TRUE
+256,"Pir Mujeeb-ur-Rehman",FALSE,21,0,2013,2013,1,TRUE
+257,"Makhdoom Khalil-u-Zaman alias Naimatullah",FALSE,53,1,2013,2018,1,TRUE
+259,"Jam Ikramullah",FALSE,76,0,2013,2013,1,TRUE
+260,"Arbab Zulfiqar Ali",FALSE,52,1,2008,2013,2,TRUE
+261,"Muhammad Bachal Shah",FALSE,42,0,2008,2013,1,TRUE
+262,"Nawab Ghani Talpur",FALSE,48,1,2008,2008,1,TRUE
+263,"Nawab Wassan",FALSE,25,0,2002,2018,2,TRUE
+264,"Syed Ali Ahmed Shah",FALSE,142,1,2002,2007,1,TRUE
+266,"Agha Siraj Khan Durrani",FALSE,9,1,1988,1996,3,TRUE
+267,"Haji Ali Anwar Khan Mahar",FALSE,20,1,1990,1993,1,TRUE
+268,"Fida Hussain Dero",FALSE,41,1,2008,2013,1,TRUE
+269,"Syed Ali Nawaz Shah Rizvi",FALSE,54,1,2002,2013,2,TRUE
+270,"Syed Aijaz Ali Shah Sheerazi",FALSE,70,1,2013,2018,1,TRUE
+271,"Pir Mazhar-ul-Haq",FALSE,76,1,1988,2013,4,TRUE

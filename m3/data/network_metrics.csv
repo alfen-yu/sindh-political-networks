@@ -1,0 +1,15 @@
+"measure","value"
+"people in the network",146
+"ties",104
+"density",0.0098
+"components (families)",50
+"largest component (people)",8
+"largest component (share of people)",0.055
+"components that are pairs",28
+"components that are trees (no cycle)",45
+"mean degree",1.42
+"maximum degree",7
+"transitivity (global)",0.229
+"mean distance, largest component",1.75
+"diameter, largest component",2
+"members without any documented relative",112

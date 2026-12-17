@@ -1,0 +1,270 @@
+\documentclass[11pt]{article}
+\usepackage[margin=1in]{geometry}
+\usepackage{graphicx}
+\usepackage{booktabs}
+\usepackage{tabularx}
+\usepackage{enumitem}
+\usepackage{caption}
+\usepackage{float}
+\usepackage[hyphens]{url}
+\setlist{itemsep=2pt, topsep=3pt}
+\setlength{\parindent}{0pt}
+\setlength{\parskip}{6pt}
+\graphicspath{{figures/}}
+
+\begin{document}
+
+\begin{center}
+{\Large\bfseries Kinship Networks and Political Dynasties in the Sindh Provincial Assembly}\\[4pt]
+{\large Final Paper}\\[4pt]
+CS/SDP 361/352 Social Network Analysis \\
+Group 10: Muhammad Yousuf Uyghur, Muhammad Ashar Abbasi, Syed Wasay Ali
+\end{center}
+
+\begin{abstract}
+\noindent We study family ties among the 168 members of the 16th Provincial Assembly of Sindh (2024) and follow each family back through earlier assemblies and elections (1988--2018). We build a kinship network of 146 people and 104 documented ties and call a member \emph{dynastic} if a close blood relative held elected office before them or at the same time. By this definition 35 of the 168 members are dynastic (40 if we also count ties inferred from a father's name), 25\% of the members with a constituency. The network is split into 50 small families, the largest with 8 people, and family ties stay inside regions (assortativity 0.90) much more than inside parties (0.26). Dynastic members have won more earlier elections than the others (mean 1.0 against 0.6 earlier wins). These are associations from public web data, which is incomplete, and not causal claims.
+\end{abstract}
+
+\section{Introduction}
+Political dynasties are families that pass elected office from one member to the next. They matter because office then depends on who your relatives are and not only on your own record, which raises concerns about equal access to office. Earlier work on Pakistan studies Punjab \cite{cheema,malik}, and dynasties are also studied in economics in general \cite{dalbo}. We study Sindh and treat the families as a network \cite{wasserman,newman}.
+
+Our questions are:
+\begin{enumerate}[label=\textbf{Q\arabic*.}]
+\item How are the families of the legislators connected as a network (size, shape, who is central)?
+\item How many members are dynastic, and in which parties and regions?
+\item Are dynastic members more entrenched in office than the others?
+\end{enumerate}
+Our concept note also planned a fourth question, the link between dynasties and district development (MICS and SEMIS data). We did not collect that data, so it is not analysed here.
+
+\textbf{What changed since Milestone 1.} In Milestone 1 we described the kinship network of the 164 members listed on Wikipedia, using the relatives named on Wikipedia and on the Assembly website for 2018--2023 and 2024. Here we (i) completed the member list to the 168 seats of the Assembly (130 general, 29 women and 9 minority seats), (ii) added the Assembly website pages of the 2002--2007, 2008--2013 and 2013--2018 assemblies and the election results from 1988 to 2018, so that every family can be followed over time, and (iii) defined \emph{dynastic} and measured it.
+
+\section{Data and methods}
+\subsection{Sources}
+All data is public and was collected in December 2026 with R \cite{rcore} and \texttt{rvest} \cite{rvest}, one page every 0.7 to 1.5 seconds. It is digital trace data \cite{salganik}.
+\begin{itemize}
+\item \textbf{Wikipedia} \cite{wikilist}: the list of the 16th Assembly (167 rows: 164 members and 3 suspended seats) and the page of each of the 161 members who have one (infobox rows for relatives, categories such as ``Sindh MPAs 1988--1990'').
+\item \textbf{Assembly website} \cite{pas}: the member profiles with the table of relatives in present or past assemblies, for the assemblies of 2024, 2018--2023, 2013--2018, 2008--2013 and 2002--2007 (668 profiles for the four older ones). Four members of the 16th Assembly are only on this site, which is how we reach 168.
+\item \textbf{Election results} \cite{elections}: every candidate of every Sindh seat in 1988, 1990, 1993, 1997, 2002, 2008, 2013 and 2018 (12\,441 candidacies with party and votes). This is a third-party site that we could not check against the Election Commission of Pakistan, so it is used for names, parties and votes only.
+\end{itemize}
+Table~\ref{tab:files} lists the files.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabularx}{\textwidth}{@{}p{4.2cm}Xr@{}}
+\toprule
+\textbf{File} & \textbf{Content} & \textbf{Rows} \\
+\midrule
+\texttt{members\_raw\_wikipedia} & list of the 16th Assembly & 167 \\
+\texttt{families\_raw\_wikipedia} & page of each member: infobox, categories, text & 161 \\
+\texttt{members\_raw\_pas} & 16th Assembly profiles and relatives & 164 \\
+\texttt{members\_raw\_pas\_older} & profiles of the four older assemblies & 668 \\
+\texttt{results\_raw\_elections} & candidate, party, votes, 8 elections & 12\,441 \\
+\midrule
+\texttt{members}, \texttt{people} & the 168 members; everybody in the network files & 168, 264 \\
+\texttt{relations} & one row per family tie & 111 \\
+\texttt{offices}, \texttt{terms}, \texttt{contests} & seats held; wins in the same region; every candidacy of a person & 432, 152, 421 \\
+\bottomrule
+\end{tabularx}
+\caption{Raw and cleaned data.}
+\label{tab:files}
+\end{table}
+
+\textbf{Ethics.} Only public pages about public officials were used, with no login. The profile pages also show addresses and phone numbers; we did not use or keep them in any analysis file, and the files we share leave them out. Relatives appear only as named by the sources. We report patterns, not claims about individual people.
+
+\subsection{Cleaning and matching}
+\begin{itemize}
+\item \textbf{Members.} The two member lists were matched by constituency number and then by name. Six reserved-seat women and minorities, whose names differ between the sources (for example the Assembly site leaves out middle names), were matched with a looser name rule, and the matches were printed and read one by one.
+\item \textbf{Ties.} Every relative is read from two kinds of text: ``Relation: Name (Chamber, years)'' on the Assembly site and ``Name (relation)'' in the Wikipedia infobox. Relations are grouped as blood (parents, children, siblings, grandparents, uncles, aunts, cousins) or marriage (spouse, in-laws). A tie found in both sources counts once. The Assembly tables of the older assemblies also hold seminar and conference rows, which were removed.
+\item \textbf{Names.} The same person is spelled in many ways (Mahtab and Mehtab, Unar and Unnar). Names are put in a common form (titles removed, a table of hand-checked spellings), and two names are the same person only if all words of the shorter name are in the longer one, the last name is the same, and, for two-word names, both words are the same. Two spellings are merged only inside one family. This is stricter than in Milestone 1. Matching by spelling alone is not safe: in Milestone 1 it merged two different women.
+\item \textbf{Inferred ties.} The Assembly site also gives each member's father or husband. If that name is the name of an election winner in the same region, we add a father tie and mark it \texttt{inferred}. There are 7 such ties (for example Murad Ali Shah and his father Syed Abdullah Shah, the Dahar and Durrani fathers and sons). Every result below uses documented ties only unless it says otherwise.
+\item \textbf{Terms.} A person's seats come from the Assembly tables, the Wikipedia categories, and the election results: a person who won a seat is matched to the candidate list by name, and only if the seat is in the region of their family. Wins in another region are not used, because a common name such as ``Syed Sardar Ali Shah'' matches many different people. This gives 152 wins for 81 people.
+\end{itemize}
+
+\subsection{Definition of dynastic}
+A member is \textbf{dynastic} if at least one \emph{close blood} relative (parent, child, sibling, grandparent, uncle, aunt, cousin) held elected office (Sindh Assembly, National Assembly or Senate) before the member's first term or in the same year. We call this \textbf{strict} when the tie is documented, and \textbf{strict plus inferred} when ties inferred from a father's name are also counted. Marriage ties are recorded but not counted as strict. Time in office is not part of the definition, because we measure entrenchment separately as an outcome (Q3). Counting only members of the 16th Assembly means that we only see families that are still active, which makes dynasties look more common than in all of history.
+
+\subsection{Network measures}
+The kinship network has one node per person and one undirected edge per documented tie. We computed with igraph \cite{igraph} the density, the connected components (each one is a family), degree, betweenness and closeness \cite{wasserman,newman,luke}, global transitivity, and the assortativity by party and by region. Louvain \cite{blondel} was run on a second network: families are linked if they held seats in the same region (a two-mode network of families and regions, projected on the families).
+
+\section{Results}
+\subsection{A very split-up network (Q1)}
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{@{}lr@{\hspace{2cm}}lr@{}}
+\toprule
+\textbf{Measure} & \textbf{Value} & \textbf{Measure} & \textbf{Value} \\
+\midrule
+People & 146 & Mean degree & 1.42 \\
+Ties (blood 93, marriage 11) & 104 & Maximum degree & 7 \\
+Density & 0.0098 & Transitivity & 0.23 \\
+Components (families) & 50 & Mean distance, largest component & 1.75 \\
+Largest component & 8 people (5.5\%) & Diameter, largest component & 2 \\
+Components of 2 people & 28 & Components without a cycle (trees) & 45 \\
+Members with a documented relative & 56 of 168 & People with a single tie & 110 \\
+\bottomrule
+\end{tabular}
+\caption{Global measures of the kinship network. The 146 people are 56 current members, 65 relatives who held an office and 25 other relatives.}
+\label{tab:global}
+\end{table}
+
+The network is sparse and highly disconnected (Table~\ref{tab:global}). Density is 0.0098: of all possible pairs of people only about 1 in 100 is related. This is what we expect, because a family tie is rare, but it also shows that the network is not one elite: there are \textbf{50 separate families}, 28 of them just a pair, and the largest component has only 8 people, 5\% of the network. A few people hold the network together locally: the mean degree is 1.42, 110 of the 146 people have a single tie, and the largest degree is 7. Inside a component distances are very short (mean 1.75, diameter 2), because the components are small and mostly shaped like stars: 45 of the 50 have no cycle. The transitivity of 0.23 comes from the few families with triangles, for example the Makhdoom family of Matiari, the Arbab family of Lutfullah and the Chandio family.
+
+We read this as many independent family lines, each local to one place, and not as one connected ruling network. Two caveats apply. The sources record the relatives of one person at a time, so a family is documented around one person, which makes stars and hides ties between the relatives. And relatives who never held office are mostly not recorded, so the network is a lower bound: only 56 of the 168 members (33\%) have any documented relative.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{network.png}
+\caption{The kinship network (146 people in 50 families; the 28 pairs and the families of 3 or more people are drawn on their own, the biggest first). \textbf{Node colour} is the party (the party of the 16th Assembly for members, the party of most wins for relatives; grey means not known). \textbf{Node shape} is the role: square for a member of the 16th Assembly, circle for a relative. \textbf{Node size} grows with the number of relatives (degree). \textbf{Edge colour} is the type of tie: dark for blood, red for marriage. Names are shown for the members of families of 4 or more people.}
+\label{fig:network}
+\end{figure}
+
+Figure~\ref{fig:network} shows what Table~\ref{tab:global} means. The picture is a row of stars, a few triangles and many pairs, and not one large cluster. Almost all the coloured nodes are green: of the 82 people whose party we know, 67 are PPP. The family with the most people is Nisar Khuhro's (8 people), followed by the Makhdoom family of Matiari (7), which reaches four generations in our data, as does the Rana family. The figure also shows what is missing: the many grey nodes are relatives whose party we do not know, which is why the findings on party must be read with care.
+
+\subsection{Centrality: who is prominent and what does it mean (Q1)}
+Table~\ref{tab:cent} shows the people with 3 or more ties.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{@{}p{6.3cm}p{2.6cm}p{1.6cm}rrrr@{}}
+\toprule
+\textbf{Person} & \textbf{Role} & \textbf{Party} & \textbf{Degree} & \textbf{Betw.} & \textbf{Star} & \textbf{Close.} \\
+\midrule
+Nisar Khuhro & member & PPP & 7 & 21 & 21 & 1.00 \\
+Makhdoom Mehboob Zaman & member & PPP & 5 & 9.3 & 10 & 0.86 \\
+Mir Mehboob Ali Khan Bijarani, Mir Nadir Ali Khan Magsi, Seema Khurram & members & PPP & 4 & 6 & 6 & 1.00 \\
+Makhdoom Rafiq Zaman & relative in office & PPP & 4 & 1.3 & 6 & 0.75 \\
+Ghulam Abid Khan, Nawab Muhammad Taimur Talpur, Sajeela Leghari, Rana Hamir Singh & members & PPP & 3 & 3 & 3 & 1.00 \\
+Arbab Lutfullah & member & PPP & 3 & 3 & 3 & 0.80 \\
+Arbab Ghulam Rahim & relative in office & other PML & 3 & 3 & 3 & 0.80 \\
+Makhdoom Jameel uz Zaman, Ameen Faheem & relatives in office & PPP, -- & 3 & 1 & 3 & 0.67 \\
+\bottomrule
+\end{tabular}
+\caption{People with at least 3 ties. Betw.\ is betweenness; Star is $d(d-1)/2$, the betweenness a person would have in a star with the same degree; Close.\ is closeness inside the component.}
+\label{tab:cent}
+\end{table}
+
+\textbf{Betweenness is almost the same as degree here.} In a star with $d$ leaves, every pair of leaves is joined by exactly one shortest path, which goes through the centre. There are $d(d-1)/2$ such pairs, so the centre has betweenness $d(d-1)/2$ and the leaves have 0. Nisar Khuhro (degree 7) has $7\cdot6/2=21$, and the three members of degree 4 each have $4\cdot3/2=6$. Since 45 of 50 components are trees and most are stars, this is the value of 127 of the 146 people (87\%). In these people betweenness is a function of degree, and it adds no new information. The two columns are consistent because both come from the same final graph.
+
+\textbf{Where betweenness differs from degree.} It differs only for the 19 people in families that are not stars. It is lower than the star value when the relatives of a person are also related to each other: Makhdoom Rafiq Zaman has degree 4 but betweenness 1.3, because several of his relatives are tied to each other and the shortest paths between them do not need him. Makhdoom Mehboob Zaman has 9.3 against 10 for the same reason. It is higher when a person sits in the middle of a chain: in the Wassan family (Manzoor Hussain Wassan, Munawar Ali Wassan and two others in a line) the two middle people have degree 2 but betweenness 2, because all paths between the two ends pass through them. So betweenness adds something only for people in triangles and in chains, and these are a small number; everywhere else degree already tells the same story.
+
+\textbf{Who stands out.} The most prominent person is Nisar Khuhro, with a degree of 7 and a betweenness of 21, well above anyone else; the next person has degree 5. The other prominent people are the heads of their local families: Mehboob Zaman (Matiari, the Makhdoom family of 7 people and four generations), then Bijarani, Magsi and Khurram with 4 relatives each, and Talpur, Leghari, Ghulam Abid Khan, Rana Hamir Singh and Arbab Lutfullah with 3. All of them are members of the 16th Assembly and all are PPP; the only person outside this list with 4 ties is Makhdoom Rafiq Zaman, a relative who held office, whose low betweenness (1.3) shows that his relatives are tied to each other. Prominence in this network does not mean power over other families, because no family is connected to another. It means that the person is the point in the source around which a large family is documented. For Nisar Khuhro this is partly a documentation effect: his Wikipedia page lists many relatives (children and siblings) who never held office. The closeness values are 1.00 for most because every star centre is one step from every member of its family.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.48\linewidth]{degree.png}\hfill
+\includegraphics[width=0.48\linewidth]{betweenness.png}
+\caption{Left: number of people with each degree (110 of 146 have one relative). Right: betweenness against degree. The dashed line is the star value $d(d-1)/2$; almost every person lies on it, and the people off the line are the bridge people and the people in triangles described in the text.}
+\end{figure}
+
+\subsection{Dynasties: how many, where (Q2)}
+Of the 168 members, \textbf{35 are dynastic by the strict definition} (20.8\%) and \textbf{40 with the inferred ties} (23.8\%). For members with a constituency (130 general seats) it is 32 (24.6\%). The reserved seats are different: 4 of 29 women (13.8\%) and 4 of 9 minority members, but these numbers are small. Table~\ref{tab:party} gives the party and the region.
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{@{}lrrr@{\hspace{1.6cm}}lrr@{}}
+\toprule
+\textbf{Party} & \textbf{Members} & \textbf{Dynastic} & \textbf{Share} & \textbf{Region (general seats)} & \textbf{Members} & \textbf{Dynastic} \\
+\midrule
+PPP & 114 & 37 & 32\% & Sukkur & 8 & 5 \\
+MQM-P & 41 & 2 & 5\% & Dadu & 7 & 4 \\
+SIC & 10 & 1 & 10\% & Tharparkar & 7 & 4 \\
+GDA, JIP & 3 & 0 & 0\% & Hyderabad & 12 & 4 \\
+ &  &  &  & Karachi & 47 & 0 \\
+\bottomrule
+\end{tabular}
+\caption{Dynastic members (strict plus inferred) by party (all 168 members) and by region (general seats; selected regions). The share of dynastic members of general seats outside Karachi is 32 of 83 (39\%).}
+\label{tab:party}
+\end{table}
+
+The dynastic members are mostly in the PPP: 37 of the 40. Among the general seats the PPP share is 31 of 87 (36\%), the MQM-P has none of 30 and the SIC 1 of 10. In the interior of Sindh it is 32 of 83 general seats (39\%), highest in Sukkur (5 of 8), Dadu and Tharparkar (4 of 7 each), and none of the 47 seats of Karachi. The Karachi and MQM-P figures are probably too low: Milestone 1 already showed that the sources document the families of the interior much better, and the MQM-P members hardly list any relatives, so this difference is partly a coverage effect and must not be read as ``Karachi has no dynasties''. Figure~\ref{fig:regions} shows the regions.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=0.75\linewidth]{regions.png}
+\caption{Share of the members of general seats with a relative who held office before, by region; the numbers are dynastic members over all members of the region.}
+\label{fig:regions}
+\end{figure}
+
+\textbf{Families over time.} The families are old. Of the 54 families, 40 have two or more generations in our data, 8 have three or more and 2 have four. The median family has held office for 22 years in our data (years with a seat), and the longest for 37. Examples (Figure~\ref{fig:timeline}): the Wassan family of Khairpur from Manzoor Hussain Wassan (1988) to Hallar Wassan (2024); the Dahar family of Ghotki, Jam Mumtaz Hussain Dahar (1988--1996) and his son Jam Mehtab Hussain Dahar (from 2002, the current member); the Makhdoom family of Matiari from 1997; and the Sundrani family of Kashmore, where Sardar Mir Zainuddin Sundrani sat in the legislature of 1937--45 and Ghulam Abid Khan holds a seat in 2024.
+
+\begin{figure}[H]
+\centering
+\includegraphics[width=\linewidth]{timeline.png}
+\caption{The 14 families with the most years in office. A bar is one term of any family member in the Sindh Assembly (1985 onwards); a darker bar means that two members of the family sat at the same time.}
+\label{fig:timeline}
+\end{figure}
+
+\subsection{Party, region and communities (Q1, Q2)}
+\textbf{Homophily.} For the ties in which both people have a known party (35 ties, 82 people), 71\% join people of the same party, which gives an assortativity of 0.26. The 10 ties across parties join a member with an older relative who won for another party or as an independent (in the Mahar, Bijarani, Arbab, Junejo and Shah families, among others); a relative's party is the party of most of their wins, so this fits families that move between parties over the years. By region (34 ties, 71 people) 91\% of ties join people of the same region (assortativity 0.90). Family ties are therefore strongly \emph{local} and only weakly tied to a party, which fits dynasties that hold a seat or a district over time and move between parties.
+
+\textbf{Communities.} Louvain on the kinship network alone returns the 50 components, so it adds nothing, as in Milestone 1. We therefore built a second network, with the 40 families that have a known region linked to the regions where they held seats, and projected it on the families (40 nodes, 61 links). Louvain finds 11 communities (modularity 0.84). They are almost exactly the geography of Sindh: Jacobabad and Kashmore; Larkana; Sukkur and Ghotki; Khairpur; Nawabshah, Dadu and Jamshoro; Tharparkar, Badin and Mirpurkhas; Hyderabad; Thatta; Karachi; Shikarpur; and Sanghar. Dynastic families are thus a set of regional blocs, and two families belong to the same bloc because of where they rule, not because they are related.
+
+\subsection{Are dynastic members more entrenched? (Q3)}
+Among the 130 members of general seats we counted the elections won before 2024 (Table~\ref{tab:entr}).
+
+\begin{table}[H]
+\centering
+\small
+\begin{tabular}{@{}lrrrrr@{}}
+\toprule
+ & \textbf{Members} & \textbf{Mean earlier wins} & \textbf{With an earlier win} & \textbf{3 or more} & \textbf{Elections contested} \\
+\midrule
+Dynastic & 32 & 1.00 & 56\% & 6\% & 1.88 \\
+Not dynastic & 98 & 0.62 & 32\% & 6\% & 1.41 \\
+\bottomrule
+\end{tabular}
+\caption{Earlier wins (1988--2018) of the members of general seats.}
+\label{tab:entr}
+\end{table}
+
+Dynastic members have won more earlier elections (Wilcoxon rank sum test $p=0.013$) and are more likely to have won at least once (56\% against 32\%, Fisher's exact test $p=0.020$). They have also contested more elections (1.88 against 1.41). In 2018 their median winning margin was 20\,602 votes against 10\,531 (15 and 32 members with a 2018 result) and the vote share was similar (48\% against 46\%); with these numbers we do not test it. The share with three or more wins is the same (6\%), so the difference comes from the members with one or two wins, and not from a group of very long careers. This is a statement about association: dynastic members are more often returning members. We do not know whether the family causes it, and age, which we do not have, could explain part of it. The definition does not use tenure, but a member whose relatives are documented is also a member whose office history is likely to be documented, so some of the difference may be a coverage effect.
+
+\section{Discussion}
+\textbf{What the network says.} The family networks of Sindh's legislators are many small, local, old family lines, and not one connected elite. Within a line the ties are a star around the best documented person, which is why degree explains betweenness. The families keep to a place (assortativity 0.90) and are only loosely attached to a party (0.26), so a family keeps a seat or district through changes of party. About a quarter of the members with a constituency have a close relative who held office before or with them, and in the interior of Sindh it is about two in five. Dynastic members are more often returning members.
+
+\textbf{What it does not say.} It does not say that dynasties cause bad outcomes, that members of dynasties are not qualified, or that other members have no relatives: all our numbers are lower bounds, and the Karachi gap is mostly a coverage gap. Relatives who never held office, relatives through the wife, and people with another family name are mostly missing.
+
+\section{Limits}
+\begin{itemize}
+\item \textbf{Coverage.} The Assembly table is filled in by the members, and Wikipedia documents well-known families better. The share of dynastic members is a lower bound, and differences between parties and regions are partly differences in documentation.
+\item \textbf{Starting from the 16th Assembly.} We only see families that are active in 2024, so the share of families that end is not measured. Our counts describe the present Assembly and not dynasties in general.
+\item \textbf{Name matching.} Names are the only link between the sources, and Sindhi names repeat. We used strict rules, limited the matches to a person's own region, flagged the 7 inferred ties and merged spellings only inside a family, but a few false or missing matches remain. The election results come from a third-party site.
+\item \textbf{Documentation effect on the network.} The sources list relatives around one person, so stars are partly an effect of the data, and centrality shows how well a family is documented as much as how connected it is.
+\item \textbf{Party of relatives.} The party of a relative is the party of most of their wins, which can differ from the party of a family today. Parties of relatives without a win are unknown (64 of the 146 people).
+\item \textbf{No development outcomes.} We did not analyse district development.
+\end{itemize}
+
+\section{Conclusion}
+The kinship network of the legislators of Sindh is a set of 50 small family lines, each local to one region, 25\% of the members with a constituency have a close relative who held office before or with them, and these members are more often returning members. The next step is to add the relatives who never held office, to check the election results against the Election Commission, and to link the regional blocs of families to the district development outcomes of our original third question.
+
+\section{Files in the zip}
+\begin{itemize}
+\item \texttt{report.tex}, \texttt{report.pdf}: this paper, with the figures in \texttt{figures/}.
+\item \texttt{poster/}: the A1 poster (\texttt{poster.pdf}, with \texttt{poster.html} and its images).
+\item \texttt{code/}: \texttt{members\_wikipedia.R}, \texttt{families\_wikipedia.R}, \texttt{members\_pas.R}, \texttt{members\_pas\_older.R}, \texttt{results\_elections.R} (collect the data); \texttt{names.R}, \texttt{relations.R}, \texttt{terms.R}, \texttt{families.R} (cleaning and matching); \texttt{network.R}, \texttt{dynasty.R}, \texttt{figures.R}, \texttt{poster.R} (analysis and figures); \texttt{families\_xlsx.R}.
+\item \texttt{data/}: the raw files without the contact details, and the cleaned files \texttt{members}, \texttt{people}, \texttt{relations}, \texttt{offices}, \texttt{terms}, \texttt{contests}, \texttt{families}, \texttt{people\_family}, \texttt{members\_dynasty}, \texttt{members\_entrenchment}, \texttt{network\_metrics}, \texttt{centrality}, \texttt{components}, \texttt{communities}, \texttt{dynasty\_summary}; and \texttt{families.xlsx}.
+\end{itemize}
+
+\begin{thebibliography}{99}
+\small
+\bibitem{wikilist} Wikipedia contributors. \emph{List of members of the 16th Provincial Assembly of Sindh}, and the Wikipedia articles of its members. Wikipedia, The Free Encyclopedia. \url{https://en.wikipedia.org/wiki/List_of_members_of_the_16th_Provincial_Assembly_of_Sindh}. Accessed December 2026.
+\bibitem{pas} Provincial Assembly of Sindh. \emph{Members directory} and member profiles of the assemblies of 2002--2007, 2008--2013, 2013--2018, 2018--2023 and 2024. \url{https://www.pas.gov.pk/assembly-members-directory}. Accessed December 2026.
+\bibitem{elections} Pakistani Election. \emph{Detail election results of the Sindh Assembly seats, general elections 1988--2018}. \url{https://www.electionpakistani.com}. Accessed December 2026.
+\bibitem{cheema} Cheema, A., Naseer, F., and Javid, H. (2014). Dynastic politics in Punjab: facts, myths, and their implications. IDEAS, Lahore. \url{https://ideasdev.org/publications/dynastic-politics-in-punjab-facts-myths-and-their-implications/}.
+\bibitem{malik} Malik, A., Mirza, R., and Platteau, J.-P. (2021). Entrenched political dynasties and development under competitive clientelism: evidence from Pakistan. Working paper. \url{https://edi.opml.co.uk/wpcms/wp-content/uploads/2021/08/Entrenched-Political-Dynasties-and-Development-Under-Competitive-Clientelism-Evidence-from-Pakistan.pdf}.
+\bibitem{dalbo} Dal B\'o, E., Dal B\'o, P., and Snyder, J. (2009). Political dynasties. \emph{Review of Economic Studies}, 76(1), 115--142.
+\bibitem{salganik} Salganik, M. J. (2018). \emph{Bit by Bit: Social Research in the Digital Age}. Princeton University Press.
+\bibitem{wasserman} Wasserman, S., and Faust, K. (1994). \emph{Social Network Analysis: Methods and Applications}. Cambridge University Press.
+\bibitem{newman} Newman, M. E. J. (2010). \emph{Networks: An Introduction}. Oxford University Press.
+\bibitem{luke} Luke, D. A. (2015). \emph{A User's Guide to Network Analysis in R}. Springer.
+\bibitem{blondel} Blondel, V. D., Guillaume, J.-L., Lambiotte, R., and Lefebvre, E. (2008). Fast unfolding of communities in large networks. \emph{Journal of Statistical Mechanics: Theory and Experiment}, 2008(10), P10008.
+\bibitem{igraph} Cs\'ardi, G., and Nepusz, T. (2006). The igraph software package for complex network research. \emph{InterJournal, Complex Systems}, 1695.
+\bibitem{rvest} Wickham, H. \emph{rvest: Easily Harvest (Scrape) Web Pages}. R package. \url{https://rvest.tidyverse.org/}.
+\bibitem{rcore} R Core Team. \emph{R: A Language and Environment for Statistical Computing}, version 4.6.1. R Foundation for Statistical Computing, Vienna, Austria. \url{https://www.R-project.org/}.
+\end{thebibliography}
+
+\end{document}

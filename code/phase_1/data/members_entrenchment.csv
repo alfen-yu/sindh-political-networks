@@ -1,0 +1,131 @@
+"member","party","constituency","region","dynastic","strict","broad","prior_wins","contested","share_2018","margin_2018"
+"Sher Muhammad Khan Mugheri","PPP","PS-1 Jacobabad-I","jacobabad","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Sohrab Khan Sarki","PPP","PS-2 Jacobabad-II","jacobabad","not dynastic",FALSE,FALSE,2,2,0.451,7617
+"Mumtaz Hussain Khan","PPP","PS-3 Jacobabad-III","jacobabad","not dynastic",FALSE,FALSE,2,3,0.478,3528
+"Abdul Rauf Khoso","PPP","PS-4 Kashmore-I","jacobabad","not dynastic",FALSE,FALSE,1,3,0.587,13398
+"Ghulam Abid Khan","PPP","PS-5 Kashmore-II","jacobabad","dynastic",TRUE,TRUE,1,1,NA,NA
+"Mir Mehboob Ali Khan Bijarani","PPP","PS-6 Kashmore-III","jacobabad","dynastic",TRUE,TRUE,0,0,NA,NA
+"Imtiaz Ahmed Shaikh","PPP","PS-7 Shikarpur-I","shikarpur","not dynastic",FALSE,FALSE,1,1,NA,NA
+"Muhammad Arif Khan Mahar","PPP","PS-8 Shikarpur-II","shikarpur","dynastic",TRUE,TRUE,0,1,0.002,10813
+"Agha Shahbaz Ali Durrani","PPP","PS-9 Shikarpur-III","shikarpur","dynastic",FALSE,FALSE,0,0,NA,NA
+"Faryal Talpur","PPP","PS-10 Larkana-I","larkana","not dynastic",FALSE,FALSE,1,1,0.565,15962
+"Jameel Ahmed Soomro","PPP","PS-11 Larkana-II","larkana","not dynastic",FALSE,FALSE,0,2,NA,NA
+"Sohail Anwar Siyal","PPP","PS-12 Larkana-III","larkana","not dynastic",FALSE,FALSE,1,2,0.587,26371
+"Adil Altaf Unnar","PPP","PS-13 Larkana-IV","larkana","dynastic",TRUE,TRUE,0,0,NA,NA
+"Mir Nadir Ali Khan Magsi","PPP","PS-14 Qambar Shahdadkot-I","larkana","not dynastic",FALSE,FALSE,6,6,0.522,22036
+"Nisar Khuhro","PPP","PS-15 Qambar Shahdadkot-II","larkana","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Nawab Ghaibi Sardar Khan Chandio","PPP","PS-16 Qambar Shahdadkot-III","larkana","dynastic",TRUE,TRUE,1,1,NA,NA
+"Burhan Chandio","PPP","PS-17 Qambar Shahdadkot-IV","larkana","dynastic",TRUE,TRUE,1,3,0.681,33007
+"Jam Mehtab Hussain Dahar","PPP","PS-18 Ghotki-I","sukkur","dynastic",TRUE,TRUE,2,4,0.38,10977
+"Sardar Nadir Akmal Khan Leghari","MQM-P","PS-19 Ghotki-II","sukkur","not dynastic",FALSE,FALSE,1,2,NA,NA
+"Sardar Muhammad Bakhsh Khan Mahar","SIC","PS-20 Ghotki-III","sukkur","not dynastic",FALSE,FALSE,1,1,NA,NA
+"Ali Nawaz Khan Mahar","SIC","PS-21 Ghotki-IV","sukkur","dynastic",TRUE,TRUE,2,3,0.378,3658
+"Ikramullah Khan Dharejo","PPP","PS-22 Sukkur-I","sukkur","dynastic",TRUE,TRUE,2,2,NA,NA
+"Awais Qadir Shah","PPP","PS-23 Sukkur-II","sukkur","not dynastic",FALSE,FALSE,2,2,0.501,7141
+"Syed Farukh Ahmed Shah","PPP","PS-24 Sukkur-III","sukkur","dynastic",TRUE,TRUE,1,1,0.439,23784
+"Nasir Hussain Shah","PPP","PS-25 Sukkur-IV","sukkur","dynastic",TRUE,TRUE,2,5,NA,NA
+"Syed Qaim Ali Shah","PPP","PS-26 Khairpur-I","khairpur","not dynastic",FALSE,FALSE,6,7,0.604,20126
+"Hallar Wassan","PPP","PS-27 Khairpur-II","khairpur","dynastic",TRUE,TRUE,0,0,NA,NA
+"Sajid Ali Banbhan","PPP","PS-28 Khairpur-III","khairpur","not dynastic",FALSE,FALSE,3,4,0.516,11218
+"Shiraz Shaukat Rajpar","PPP","PS-29 Khairpur-IV","khairpur","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Asfandyar Khan Kharal","PPP","PS-30 Khairpur-V","khairpur","dynastic",TRUE,TRUE,0,0,NA,NA
+"Muhammad Rashid Shah","GDA","PS-31 Khairpur-VI","khairpur","not dynastic",FALSE,FALSE,2,6,0.498,4085
+"Syed Serfraz Hussain Shah","PPP","PS-32 Naushahro Feroze-I","nawabshah","not dynastic",FALSE,FALSE,0,1,NA,NA
+"Syed Hassan Ali Shah","PPP","PS-33 Naushahro Feroze-II","nawabshah","dynastic",FALSE,FALSE,0,4,NA,NA
+"Mumtaz Ali Chandio","PPP","PS-34 Naushahro Feroze-III","nawabshah","not dynastic",FALSE,FALSE,0,1,0.035,3412
+"Zia Ul Hassan Lanjar","PPP","PS-35 Naushahro Feroze-IV","nawabshah","not dynastic",FALSE,FALSE,0,1,NA,NA
+"Azra Fazal Pechuho","PPP","PS-36 Shaheed Benazirabad-I","nawabshah","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Chaudhary Javed Iqbal Arain","PPP","PS-37 Shaheed Benazirabad-II","nawabshah","not dynastic",FALSE,FALSE,0,1,NA,NA
+"Ghulam Qadir Chandio","PPP","PS-38 Shaheed Benazirabad-III","nawabshah","not dynastic",FALSE,FALSE,4,5,0.583,24503
+"Bahadur Khan Dahri","PPP","PS-39 Shaheed Benazirabad-IV","nawabshah","dynastic",TRUE,TRUE,2,6,0.006,36919
+"Ghulam Dastageer Rajar","GDA","PS-40 Sanghar-I","sanghar","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Ali Hassan Hingorjo","PPP","PS-41 Sanghar-II","sanghar","not dynastic",FALSE,FALSE,0,1,NA,NA
+"Jam Shabbir Ali Khan","PPP","PS-42 Sanghar-III","sanghar","not dynastic",FALSE,FALSE,0,3,0.002,16249
+"Sardar Paras Dero","PPP","PS-43 Sanghar-IV","sanghar","dynastic",FALSE,FALSE,0,1,0.004,40415
+"Shahid Abdul Salam Thahim","PPP","PS-44 Sanghar-V","sanghar","not dynastic",FALSE,FALSE,0,1,NA,NA
+"Hari Ram","PPP","PS-45 Mirpur Khas-I","mirpurkhas","not dynastic",FALSE,FALSE,1,1,0.366,9844
+"Syed Zulfiqar Ali Shah","PPP","PS-46 Mirpur Khas-II","mirpurkhas","not dynastic",FALSE,FALSE,1,7,0.482,1856
+"Noor Ahmed Bhurgri","PPP","PS-47 Mirpur Khas-III","mirpurkhas","not dynastic",FALSE,FALSE,1,1,0.58,20896
+"Mir Tariq Ali Khan Talpur","PPP","PS-48 Mirpur Khas-IV","mirpurkhas","not dynastic",FALSE,FALSE,0,1,NA,NA
+"Syed Sardar Ali Shah","PPP","PS-49 Umerkot-I","tharparkar","not dynastic",FALSE,FALSE,2,6,0.601,27641
+"Syed Ameer Ali Shah","PPP","PS-50 Umerkot-II","tharparkar","dynastic",TRUE,TRUE,0,4,0.001,20160
+"Nawab Muhammad Taimur Talpur","PPP","PS-51 Umerkot-III","tharparkar","dynastic",TRUE,TRUE,3,3,0.599,23532
+"Dost Muhammad Rahimoon","PPP","PS-52 Tharparkar-I","tharparkar","dynastic",TRUE,TRUE,1,2,NA,NA
+"Muhammad Qasim Soomro","PPP","PS-53 Tharparkar-II","tharparkar","not dynastic",FALSE,FALSE,0,1,NA,NA
+"Fakeer Sher Muhammad Bilalani","PPP","PS-54 Tharparkar-III","tharparkar","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Arbab Lutfullah","PPP","PS-55 Tharparkar-IV","tharparkar","dynastic",TRUE,TRUE,1,1,0.556,20346
+"Makhdoom Mehboob Zaman","PPP","PS-56 Matiari-I","hyderabad","dynastic",TRUE,TRUE,1,1,0.598,22169
+"Makhdoom Fakhar Zaman","PPP","PS-57 Matiari-II","hyderabad","dynastic",TRUE,TRUE,0,0,NA,NA
+"Syed Zia Abbas Shah","PPP","PS-58 Tando Allahyar-I","hyderabad","dynastic",FALSE,FALSE,2,4,0.515,16567
+"Imdad Ali Pitafi","PPP","PS-59 Tando Allahyar-II","hyderabad","not dynastic",FALSE,FALSE,2,2,0.521,7414
+"Jam Khan Shoro","PPP","PS-60 Hyderabad-I","hyderabad","not dynastic",FALSE,FALSE,1,2,0.638,21644
+"Sharjeel  Memon","PPP","PS-61 Hyderabad-II","hyderabad","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Sabir Hussain Qaimkhani","MQM-P","PS-62 Hyderabad-III","hyderabad","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Rehan Rajpoot","SIC","PS-63 Hyderabad-IV","hyderabad","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Rashid Khan","MQM-P","PS-64 Hyderabad-V","hyderabad","not dynastic",FALSE,FALSE,0,1,NA,NA
+"Nasir Hussain Qureshi","MQM-P","PS-65 Hyderabad-VI","hyderabad","not dynastic",FALSE,FALSE,1,1,0.345,8843
+"Syed Aijaz Hussain Shah","PPP","PS-66 Tando Muhammad Khan-I","hyderabad","not dynastic",FALSE,FALSE,1,5,0.428,11923
+"Khurram Karim Soomro","PPP","PS-67 Tando Muhammad Khan-II","hyderabad","dynastic",TRUE,TRUE,0,0,NA,NA
+"Muhammad Halepoto","PPP","PS-68 Badin-I","badin","not dynastic",FALSE,TRUE,0,3,NA,NA
+"Allah Bux Talpur","PPP","PS-69 Badin-II","badin","not dynastic",FALSE,FALSE,1,1,NA,NA
+"Sardar Arbab Ameer Amanullah Khan","PPP","PS-70 Badin-III","badin","dynastic",TRUE,TRUE,0,0,NA,NA
+"Taj Muhammad Mallah","PPP","PS-71 Badin-IV","badin","not dynastic",FALSE,FALSE,0,1,NA,NA
+"Ismail Rahoo","PPP","PS-72 Badin-V","badin","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Shah Hussain Shah Sheerazi","PPP","PS-73 Sujawal-I","thatta","dynastic",TRUE,TRUE,2,2,NA,NA
+"Muhammad Ali Malkani","PPP","PS-74 Sujawal-II","thatta","dynastic",TRUE,TRUE,5,5,0.677,32145
+"Riaz Hussain Shah Sheerazi","PPP","PS-75 Thatta-I","thatta","not dynastic",FALSE,FALSE,2,2,NA,NA
+"Ali Hassan Zardari","PPP","PS-76 Thatta-II","thatta","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Murad Ali Shah","PPP","PS-77 Jamshoro-I","dadu","not dynastic",FALSE,FALSE,6,8,0.478,19034
+"Sikandar Ali Shoro","PPP","PS-78 Jamshoro-II","dadu","not dynastic",FALSE,FALSE,2,3,0.441,4590
+"Malik Sikandar Khan","PPP","PS-79 Jamshoro-III","dadu","dynastic",TRUE,TRUE,0,2,NA,NA
+"Zubair Ahmed Junejo","PPP","PS-80 Dadu-I","dadu","dynastic",TRUE,TRUE,0,0,NA,NA
+"Fayaz Ali Butt","PPP","PS-81 Dadu-II","dadu","dynastic",TRUE,TRUE,2,2,0.483,1866
+"Pir Mujeeb ul Haq","PPP","PS-82 Dadu-III","dadu","dynastic",FALSE,TRUE,1,2,0.584,20602
+"Pir Saleh Shah Jeelani","PPP","PS-83 Dadu-IV","dadu","not dynastic",FALSE,FALSE,0,1,NA,NA
+"Muhammad Yousuf Murtaza Baloch","PPP","PS-84 Karachi Malir-I","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Sajid Jokhio","PPP","PS-85 Karachi Malir-II","karachi","not dynastic",FALSE,FALSE,3,3,NA,NA
+"Abdul Razak Raja","PPP","PS-86 Karachi Malir-III","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Mehmood Alam Jamot","PPP","PS-87 Karachi Malir-IV","karachi","not dynastic",FALSE,FALSE,1,1,NA,NA
+"Ajaz Khan Swati","PPP","PS-88 Karachi Malir-V","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Saleem Baloch","PPP","PS-89 Karachi Malir-VI","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Syed Shariq Jamal","MQM-P","PS-90 Karachi Korangi-I","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Farooq Farhan","JIP","PS-91 Karachi Korangi-II","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Wajid Hussain Khan","SIC","PS-92 Karachi Korangi-III","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Sajid Hussain Mir","SIC","PS-93 Karachi Korangi-IV","karachi","not dynastic",FALSE,FALSE,0,2,0.177,901
+"Najam Mirza","MQM-P","PS-94 Karachi Korangi-V","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Farooq Awan","PPP","PS-95 Karachi Korangi-VI","karachi","not dynastic",FALSE,FALSE,1,3,NA,NA
+"Muhammad Owais","SIC","PS-96 Karachi Korangi-VII","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Rana Shoukat Ali","MQM-P","PS-97 Karachi East-I","karachi","not dynastic",FALSE,FALSE,0,2,NA,NA
+"Arsalan Perwaiz Siddiqui","MQM-P","PS-98 Karachi East-II","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Syed Farhan Ansari","MQM-P","PS-99 Karachi East-III","karachi","not dynastic",FALSE,FALSE,0,1,0.054,30609
+"Syed Muhammad Usman","MQM-P","PS-100 Karachi East-IV","karachi","not dynastic",FALSE,FALSE,0,6,0.133,1192
+"Moeed Anwar","MQM-P","PS-101 Karachi East-V","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Aamir Siddiqui","MQM-P","PS-102 Karachi East-VI","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Faisal Rafiq","MQM-P","PS-103 Karachi East-VII","karachi","not dynastic",FALSE,FALSE,0,1,0.231,8598
+"Muhammad Daniyal","MQM-P","PS-104 Karachi East-VIII","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Saeed Ghani","PPP","PS-105 Karachi East-IX","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Sajjad Ali Soomro","SIC","PS-106 Karachi South-I","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Yousuf Baloch","PPP","PS-107 Karachi South-II","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Dilawar","MQM-P","PS-108 Karachi South-III","karachi","not dynastic",FALSE,FALSE,1,4,0.061,5432
+"Bilal Hussain Khan Jadoon","SIC","PS-109 Karachi South-IV","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Rehan Bandukda","SIC","PS-110 Karachi South-V","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Liaquat Ali Askani","PPP","PS-111 Karachi Keamari-I","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Asif","PPP","PS-112 Karachi Keamari-II","karachi","not dynastic",FALSE,FALSE,0,4,0.034,16500
+"Faheem Ahmed Patni","MQM-P","PS-113 Karachi Keamari-III","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Shabbir Qureshi","SIC","PS-114 Karachi Keamari-IV","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Asif Khan","PPP","PS-115 Karachi Keamari-V","karachi","not dynastic",FALSE,FALSE,0,3,0,1192
+"Ali Ahmed Jan","PPP","PS-116 Karachi West-I","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Sheikh Abdullah","MQM-P","PS-117 Karachi West-II","karachi","not dynastic",FALSE,FALSE,1,2,0.069,467
+"Naseer Ahmed","MQM-P","PS-118 Karachi West-III","karachi","not dynastic",FALSE,FALSE,0,2,NA,NA
+"Ali Khursheedi","MQM-P","PS-119 Karachi West-IV","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Mazahir Amir Khan","MQM-P","PS-120 Karachi West-V","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Syed Ejaz Ul Haque","MQM-P","PS-121 Karachi West-VI","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Rehan Akram Mirza","MQM-P","PS-122 Karachi Central-I","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Abdul Waseem","MQM-P","PS-123 Karachi Central-II","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Abdul Basit","MQM-P","PS-124 Karachi Central-III","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Syed Adil Askari","MQM-P","PS-125 Karachi Central-IV","karachi","not dynastic",FALSE,FALSE,0,1,0.127,24832
+"Iftikhar Alam","MQM-P","PS-126 Karachi Central-V","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Muhammad Maaz Mehboob","MQM-P","PS-127 Karachi Central-VI","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Taha Ahmed Khan","MQM-P","PS-128 Karachi Central-VII","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Maaz Mukaddam","MQM-P","PS-129 Karachi Central-VIII","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA
+"Jamal Ahmed","MQM-P","PS-130 Karachi Central-IX","karachi","not dynastic",FALSE,FALSE,0,0,NA,NA

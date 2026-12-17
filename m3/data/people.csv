@@ -1,0 +1,265 @@
+"id","name","is_member"
+1,"Sher Muhammad Khan Mugheri",TRUE
+2,"Sohrab Khan Sarki",TRUE
+3,"Mumtaz Hussain Khan",TRUE
+4,"Abdul Rauf Khoso",TRUE
+5,"Ghulam Abid Khan",TRUE
+6,"Mir Mehboob Ali Khan Bijarani",TRUE
+7,"Imtiaz Ahmed Shaikh",TRUE
+8,"Muhammad Arif Khan Mahar",TRUE
+9,"Agha Shahbaz Ali Durrani",TRUE
+10,"Faryal Talpur",TRUE
+11,"Jameel Ahmed Soomro",TRUE
+12,"Sohail Anwar Siyal",TRUE
+13,"Adil Altaf Unnar",TRUE
+14,"Mir Nadir Ali Khan Magsi",TRUE
+15,"Nisar Khuhro",TRUE
+16,"Nawab Ghaibi Sardar Khan Chandio",TRUE
+17,"Burhan Chandio",TRUE
+18,"Jam Mehtab Hussain Dahar",TRUE
+19,"Sardar Nadir Akmal Khan Leghari",TRUE
+20,"Sardar Muhammad Bakhsh Khan Mahar",TRUE
+21,"Ali Nawaz Khan Mahar",TRUE
+22,"Ikramullah Khan Dharejo",TRUE
+23,"Awais Qadir Shah",TRUE
+24,"Syed Farukh Ahmed Shah",TRUE
+25,"Nasir Hussain Shah",TRUE
+26,"Syed Qaim Ali Shah",TRUE
+27,"Hallar Wassan",TRUE
+28,"Sajid Ali Banbhan",TRUE
+29,"Shiraz Shaukat Rajpar",TRUE
+30,"Asfandyar Khan Kharal",TRUE
+31,"Muhammad Rashid Shah",TRUE
+32,"Syed Serfraz Hussain Shah",TRUE
+33,"Syed Hassan Ali Shah",TRUE
+34,"Mumtaz Ali Chandio",TRUE
+35,"Zia Ul Hassan Lanjar",TRUE
+36,"Azra Fazal Pechuho",TRUE
+37,"Chaudhary Javed Iqbal Arain",TRUE
+38,"Ghulam Qadir Chandio",TRUE
+39,"Bahadur Khan Dahri",TRUE
+40,"Ghulam Dastageer Rajar",TRUE
+41,"Ali Hassan Hingorjo",TRUE
+42,"Jam Shabbir Ali Khan",TRUE
+43,"Sardar Paras Dero",TRUE
+44,"Shahid Abdul Salam Thahim",TRUE
+45,"Hari Ram",TRUE
+46,"Syed Zulfiqar Ali Shah",TRUE
+47,"Noor Ahmed Bhurgri",TRUE
+48,"Mir Tariq Ali Khan Talpur",TRUE
+49,"Syed Sardar Ali Shah",TRUE
+50,"Syed Ameer Ali Shah",TRUE
+51,"Nawab Muhammad Taimur Talpur",TRUE
+52,"Dost Muhammad Rahimoon",TRUE
+53,"Muhammad Qasim Soomro",TRUE
+54,"Fakeer Sher Muhammad Bilalani",TRUE
+55,"Arbab Lutfullah",TRUE
+56,"Makhdoom Mehboob Zaman",TRUE
+57,"Makhdoom Fakhar Zaman",TRUE
+58,"Syed Zia Abbas Shah",TRUE
+59,"Imdad Ali Pitafi",TRUE
+60,"Jam Khan Shoro",TRUE
+61,"Sharjeel  Memon",TRUE
+62,"Sabir Hussain Qaimkhani",TRUE
+63,"Rehan Rajpoot",TRUE
+64,"Muhammad Rashid Khan",TRUE
+65,"Nasir Hussain Qureshi",TRUE
+66,"Syed Aijaz Hussain Shah",TRUE
+67,"Khurram Karim Soomro",TRUE
+68,"Muhammad Halepoto",TRUE
+69,"Allah Bux Talpur",TRUE
+70,"Sardar Arbab Ameer Amanullah Khan",TRUE
+71,"Taj Muhammad Mallah",TRUE
+72,"Ismail Rahoo",TRUE
+73,"Shah Hussain Shah Sheerazi",TRUE
+74,"Muhammad Ali Malkani",TRUE
+75,"Riaz Hussain Shah Sheerazi",TRUE
+76,"Ali Hassan Zardari",TRUE
+77,"Murad Ali Shah",TRUE
+78,"Sikandar Ali Shoro",TRUE
+79,"Malik Sikandar Khan",TRUE
+80,"Zubair Ahmed Junejo",TRUE
+81,"Fayaz Ali Butt",TRUE
+82,"Pir Mujeeb ul Haq",TRUE
+83,"Pir Saleh Shah Jeelani",TRUE
+84,"Muhammad Yousuf Murtaza Baloch",TRUE
+85,"Muhammad Sajid Jokhio",TRUE
+86,"Abdul Razak Raja",TRUE
+87,"Mehmood Alam Jamot",TRUE
+88,"Ajaz Khan Swati",TRUE
+89,"Muhammad Saleem Baloch",TRUE
+90,"Syed Shariq Jamal",TRUE
+91,"Muhammad Farooq Farhan",TRUE
+92,"Wajid Hussain Khan",TRUE
+93,"Sajid Hussain Mir",TRUE
+94,"Najam Mirza",TRUE
+95,"Muhammad Farooq Awan",TRUE
+96,"Muhammad Owais",TRUE
+97,"Rana Shoukat Ali",TRUE
+98,"Arsalan Perwaiz Siddiqui",TRUE
+99,"Syed Farhan Ansari",TRUE
+100,"Syed Muhammad Usman",TRUE
+101,"Moeed Anwar",TRUE
+102,"Muhammad Aamir Siddiqui",TRUE
+103,"Faisal Rafiq",TRUE
+104,"Muhammad Daniyal",TRUE
+105,"Saeed Ghani",TRUE
+106,"Sajjad Ali Soomro",TRUE
+107,"Muhammad Yousuf Baloch",TRUE
+108,"Muhammad Dilawar",TRUE
+109,"Bilal Hussain Khan Jadoon",TRUE
+110,"Rehan Bandukda",TRUE
+111,"Liaquat Ali Askani",TRUE
+112,"Muhammad Asif",TRUE
+113,"Faheem Ahmed Patni",TRUE
+114,"Muhammad Shabbir Qureshi",TRUE
+115,"Muhammad Asif Khan",TRUE
+116,"Ali Ahmed Jan",TRUE
+117,"Sheikh Abdullah",TRUE
+118,"Naseer Ahmed",TRUE
+119,"Ali Khursheedi",TRUE
+120,"Mazahir Amir Khan",TRUE
+121,"Syed Ejaz Ul Haque",TRUE
+122,"Rehan Akram Mirza",TRUE
+123,"Abdul Waseem",TRUE
+124,"Abdul Basit",TRUE
+125,"Syed Adil Askari",TRUE
+126,"Iftikhar Alam",TRUE
+127,"Muhammad Maaz Mehboob",TRUE
+128,"Taha Ahmed Khan",TRUE
+129,"Maaz Mukaddam",TRUE
+130,"Jamal Ahmed",TRUE
+131,"Arooba Rashid Rabbani",TRUE
+132,"Bibi Yasmeen Shah",TRUE
+133,"Farzana Hanif Baloch",TRUE
+134,"Heer Soho",TRUE
+135,"Hina Dastagir",TRUE
+136,"Khairunisa Mughal",TRUE
+137,"Maleeha Manzoor",TRUE
+138,"Nida Khuhro",TRUE
+139,"Nuzhat Pathan",TRUE
+140,"Rehana Leghari",TRUE
+141,"Rooma Mushtaq Matto",TRUE
+142,"Rukhsana Perveen",TRUE
+143,"Sadia Javed",TRUE
+144,"Saima Agha",TRUE
+145,"Sajeela Leghari",TRUE
+146,"Seema Khurram",TRUE
+147,"Shaheena Sher Ali",TRUE
+148,"Shazia Umar",TRUE
+149,"Syeda Marvi Faseeh",TRUE
+150,"Tanzeela Qambrani",TRUE
+151,"Bilqees Mukhtar",TRUE
+152,"Farah Sohail",TRUE
+153,"Fouzia Hameed",TRUE
+154,"Kiran Masood",TRUE
+155,"Qurratulain Khan",TRUE
+156,"Sikandar Khatoon",TRUE
+157,"Aneel Kumar",TRUE
+158,"Mahesh Kumar Hasija",TRUE
+159,"Anthony Naveed",TRUE
+160,"Giyanoo Mal",TRUE
+161,"Khatumal Jeewan",TRUE
+162,"Mukesh Kumar Chawla",TRUE
+163,"Rana Hamir Singh",TRUE
+164,"Sham Sunder Advani",TRUE
+165,"Musarrat Jabeen",TRUE
+166,"Sadhumal Surendar Valasai",TRUE
+167,"Sumeta Afzal Syed",TRUE
+168,"Tanzila Umi Habiba",TRUE
+169,"Altaf Hussain Unar",FALSE
+170,"Ghulam Hussain Unar",FALSE
+171,"Dr. Ashok Kumar",FALSE
+172,"Naeem Ahmed Kharal",FALSE
+173,"Sardar Raza Muhammad Dahri",FALSE
+174,"Inayatullah Rahimoon",FALSE
+175,"Mir Hakim Ali Sundrani",FALSE
+176,"Sardar Mir Sundar Khan Sundrani",FALSE
+177,"Sardar Mir Zainuddin Sundrani",FALSE
+178,"Manzoor Hussain Wassan",FALSE
+179,"Nawab Shabbir A.K Chandio",FALSE
+180,"Mir Hazar Khan Bijarani",FALSE
+181,"Mir Shabbir Ali Bijarani",FALSE
+182,"Sardar Noor Muhammad Khan",FALSE
+183,"Sardar Sher Muhammad Khan Bijarani",FALSE
+184,"Makhdoom Jameel uz Zaman",FALSE
+185,"Haji Rasool Bux",FALSE
+186,"Ghous Bux Khan Mahar",FALSE
+187,"Muhammad Shahryar Khan Mahar",FALSE
+188,"Shahadat Awan",FALSE
+189,"Bashir Ahmed Halepoto",FALSE
+190,"Bhagwandas Chawla",FALSE
+191,"Ratina Chawla",FALSE
+192,"Rabia Khatoon",FALSE
+193,"Rana Chandar Singh",FALSE
+194,"Aftab Shahban Mirani",FALSE
+195,"Rahim Bux Soomro",FALSE
+196,"Begum Sharfunissa Shahban",FALSE
+197,"K.B Allah Bux Soomro",FALSE
+198,"Late Abdul Aziz Junejo",FALSE
+199,"Late Haji Ameer Bux Junejo",FALSE
+200,"Sardar Haji Wahid Bux Sarki",FALSE
+201,"Mir Munawar Ali Talpur",FALSE
+202,"Zulfiqar Ali Khan Magsi",FALSE
+203,"Nawabzada Tariq Magsi",FALSE
+204,"Khalid Hussain Magsi",FALSE
+205,"Mir Aamir Ali Khan Magsi",FALSE
+206,"Sheherazade Khuhro",FALSE
+207,"Preha Khuhro",FALSE
+208,"Sehar Aman Khuhro",FALSE
+209,"Maham Khuhro",FALSE
+210,"Moosa Khuhro",FALSE
+211,"Muhammad Nawaz Khuhro",FALSE
+212,"Jam Mumtaz Hussain Dahar",FALSE
+213,"Sayeeda Leghari",FALSE
+214,"Ali Gohar Khan Mahar",FALSE
+215,"Ali Mohammad Mahar",FALSE
+216,"Jam Saifullah Khan Dharejo",FALSE
+217,"Syed Khurshed Ahmed Shah",FALSE
+218,"Nafisa Shah",FALSE
+220,"Dr. Fazlullah Pechuho",FALSE
+221,"Nawab Yousuf Talpur",FALSE
+222,"Saba Talpur",FALSE
+223,"Arbab Ghulam Rahim",FALSE
+224,"Arbab Amir Hassan",FALSE
+225,"Ameen Faheem",FALSE
+226,"Makhdoom Muhammad Zaman Talibul Moula",FALSE
+227,"Kashif Shoro",FALSE
+228,"Abdul Karim Soomro",FALSE
+229,"Syed Abdullah Ali Shah Lakyari",FALSE
+231,"Asad Sikandar",FALSE
+232,"Muhammad Anwer",FALSE
+233,"Muhammad Sardar Alam",FALSE
+234,"Rana Arjun Singh",FALSE
+235,"Kanwar Karni Singh",FALSE
+236,"Perveen Aziz Junejo",FALSE
+237,"Ali Muhammad Khan",FALSE
+240,"Daya Ram",FALSE
+241,"Mukhtiar Ahmed Dhamra",FALSE
+243,"Makhdoom Rafiq Zaman",FALSE
+244,"Munawar Ali Wassan",FALSE
+245,"Syed Ghulam Shabir Shah",FALSE
+246,"K.B Haji Fazal Muhammad Laghari",FALSE
+247,"Imran Zafar Laghari",FALSE
+248,"Irfan Zafar Laghari",FALSE
+249,"Dr. Manzoor Laghari",FALSE
+250,"Zahid Ali Bhabhan",FALSE
+251,"Syed Ayaz Ali Shah",FALSE
+252,"Ameer Hyder Shah",FALSE
+253,"Noor Muhammad Shah",FALSE
+254,"Syed Faseeh Ahmed Shah",FALSE
+255,"Munawar Ali Butt",FALSE
+256,"Pir Mujeeb-ur-Rehman",FALSE
+257,"Makhdoom Khalil-u-Zaman alias Naimatullah",FALSE
+259,"Jam Ikramullah",FALSE
+260,"Arbab Zulfiqar Ali",FALSE
+261,"Muhammad Bachal Shah",FALSE
+262,"Nawab Ghani Talpur",FALSE
+263,"Nawab Wassan",FALSE
+264,"Syed Ali Ahmed Shah",FALSE
+266,"Agha Siraj Khan Durrani",FALSE
+267,"Haji Ali Anwar Khan Mahar",FALSE
+268,"Fida Hussain Dero",FALSE
+269,"Syed Ali Nawaz Shah Rizvi",FALSE
+270,"Syed Aijaz Ali Shah Sheerazi",FALSE
+271,"Pir Mazhar-ul-Haq",FALSE

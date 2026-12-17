@@ -1,0 +1,153 @@
+"person_id","name","chamber","start","end","period_raw","source","seat","district","party","votes","margin","share"
+2,"Sohrab Khan Sarki","Sindh Assembly",1993,1996,"won PS-12 Jacobabad 1993","election results","PS-12","Jacobabad","Independent",13044,4764,0.377
+2,"Sohrab Khan Sarki","Sindh Assembly",2018,2023,"won PS-2 Jacobabad 2018","election results","PS-2","Jacobabad","PPP",30339,7617,0.451
+3,"Mumtaz Hussain Khan","Sindh Assembly",2013,2018,"won PS-13 Jacobabad Detail 2013","election results","PS-13","Jacobabad Detail","PPP-P",20487,2271,0.388
+3,"Mumtaz Hussain Khan","Sindh Assembly",2018,2023,"won PS-3 Jacobabad 2018","election results","PS-3","Jacobabad","PPP",31662,3528,0.478
+4,"Abdul Rauf Khoso","Sindh Assembly",2018,2023,"won PS-4 Kashmore 2018","election results","PS-4","Kashmore","PPP",36519,13398,0.587
+5,"Ghulam Abid Khan","Sindh Assembly",2013,2018,"won PS-17 Kashomore Detail 2013","election results","PS-17","Kashomore Detail","PPP-P",20530,1680,0.436
+7,"Imtiaz Ahmed Shaikh","Sindh Assembly",2013,2018,"won PS-11 Shikarpur Detail 2013","election results","PS-11","Shikarpur Detail","PML-F",35010,10761,0.542
+10,"Faryal Talpur","Sindh Assembly",2018,2023,"won PS-10 Larkana 2018","election results","PS-10","Larkana","PPP",53627,15962,0.565
+12,"Sohail Anwar Siyal","Sindh Assembly",2018,2023,"won PS-12 Larkana 2018","election results","PS-12","Larkana","PPP",48997,26371,0.587
+14,"Mir Nadir Ali Khan Magsi","Sindh Assembly",1988,1990,"won PS-29 Larkana 1988","election results","PS-29","Larkana","PPP",32389,24434,0.802
+14,"Mir Nadir Ali Khan Magsi","Sindh Assembly",1990,1993,"won PS-29 Larkana 1990","election results","PS-29","Larkana","PDA",30606,23879,0.658
+14,"Mir Nadir Ali Khan Magsi","Sindh Assembly",1997,1999,"won PS-29 Larkana 1997","election results","PS-29","Larkana","PPP",19372,12493,0.547
+14,"Mir Nadir Ali Khan Magsi","Sindh Assembly",2008,2013,"won PS-40 Kamber Shahdadkot Detail 2008","election results","PS-40","Kamber Shahdadkot Detail","PPP",32515,29301,0.854
+14,"Mir Nadir Ali Khan Magsi","Sindh Assembly",2013,2018,"won PS-40 Kamber Shahdadkot Detail 2013","election results","PS-40","Kamber Shahdadkot Detail","PPP-P",36917,22329,0.608
+14,"Mir Nadir Ali Khan Magsi","Sindh Assembly",2018,2023,"won PS-14 Kamber Shahdadkot 2018","election results","PS-14","Kamber Shahdadkot","PPP",32386,22036,0.522
+16,"Nawab Ghaibi Sardar Khan Chandio","Sindh Assembly",2013,2018,"won PS-42 Kamber Shahdadkot Detail 2013","election results","PS-42","Kamber Shahdadkot Detail","PPP-P",47466,45151,0.898
+17,"Burhan Chandio","Sindh Assembly",2018,2023,"won PS-17 Kamber Shahdadkot 2018","election results","PS-17","Kamber Shahdadkot","PPP",40074,33007,0.681
+18,"Jam Mehtab Hussain Dahar","Sindh Assembly",2008,2013,"won PS-5 Ghotki Detail 2008","election results","PS-5","Ghotki Detail","PPP",31606,17452,0.541
+18,"Jam Mehtab Hussain Dahar","Sindh Assembly",2013,2018,"won PS-5 Ghotki Detail 2013","election results","PS-5","Ghotki Detail","PPP-P",34158,6553,0.441
+19,"Sardar Nadir Akmal Khan Leghari","Sindh Assembly",2002,2007,"won PS-7 Ghotki Detail 2002","election results","PS-7","Ghotki Detail",NA,34780,13379,0.58
+20,"Sardar Muhammad Bakhsh Khan Mahar","Sindh Assembly",2013,2018,"won PS-8 Ghotki Detail 2013","election results","PS-8","Ghotki Detail","PPP-P",61714,40564,0.73
+21,"Ali Nawaz Khan Mahar","Sindh Assembly",2013,2018,"won PS-6 Ghotki Detail 2013","election results","PS-6","Ghotki Detail","PPP-P",53989,37809,0.745
+21,"Ali Nawaz Khan Mahar","Sindh Assembly",2018,2023,"won PS-21 Ghotki 2018","election results","PS-21","Ghotki","PPP",32195,3658,0.378
+22,"Ikramullah Khan Dharejo","Sindh Assembly",2008,2013,"won PS-6 Ghotki Detail 2008","election results","PS-6","Ghotki Detail","PPP",29633,4757,0.538
+22,"Ikramullah Khan Dharejo","Sindh Assembly",2013,2018,"won PS-3 Sukkur Detail 2013","election results","PS-3","Sukkur Detail","PPP-P",26348,10994,0.411
+23,"Awais Qadir Shah","Sindh Assembly",2013,2018,"won PS-4 Sukkur Detail 2013","election results","PS-4","Sukkur Detail","PPP-P",45318,15335,0.585
+23,"Awais Qadir Shah","Sindh Assembly",2018,2023,"won PS-23 Sukkur 2018","election results","PS-23","Sukkur","PPP",43721,7141,0.501
+24,"Syed Farukh Ahmed Shah","Sindh Assembly",2018,2023,"won PS-24 Sukkur 2018","election results","PS-24","Sukkur","PPP",34198,23784,0.439
+25,"Nasir Hussain Shah","Sindh Assembly",1997,1999,"won PS-5 Sukkur 1997","election results","PS-5","Sukkur","PPP",19038,9697,0.478
+25,"Nasir Hussain Shah","Sindh Assembly",2013,2018,"won PS-2 Sukkur Detail 2013","election results","PS-2","Sukkur Detail","PPP-P",35387,26270,0.499
+26,"Syed Qaim Ali Shah","Sindh Assembly",1990,1993,"won PS-24 Khairpur 1990","election results","PS-24","Khairpur","PDA",28806,7330,0.52
+26,"Syed Qaim Ali Shah","Sindh Assembly",1993,1996,"won PS-24 Khairpur 1993","election results","PS-24","Khairpur","PPP",29726,6512,0.501
+26,"Syed Qaim Ali Shah","Sindh Assembly",2002,2007,"won PS-29 Khairpur Detail 2002","election results","PS-29","Khairpur Detail","PPP",26987,18174,0.524
+26,"Syed Qaim Ali Shah","Sindh Assembly",2008,2013,"won PS-29 Khairpur Detail 2008","election results","PS-29","Khairpur Detail","PPP",46656,35756,0.708
+26,"Syed Qaim Ali Shah","Sindh Assembly",2013,2018,"won PS-29 Khairpur Detail 2013","election results","PS-29","Khairpur Detail","PPP-P",44362,14409,0.539
+26,"Syed Qaim Ali Shah","Sindh Assembly",2018,2023,"won PS-26 Khairpur 2018","election results","PS-26","Khairpur","PPP",48242,20126,0.604
+28,"Sajid Ali Banbhan","Sindh Assembly",1993,1996,"won PS-28 Khairpur Sukkur 1993","election results","PS-28","Khairpur Sukkur","PML-N",26080,10968,0.517
+28,"Sajid Ali Banbhan","Sindh Assembly",1997,1999,"won PS-28 Khairpur Sukkur 1997","election results","PS-28","Khairpur Sukkur","PPP",16450,1049,0.341
+28,"Sajid Ali Banbhan","Sindh Assembly",2018,2023,"won PS-28 Khairpur 2018","election results","PS-28","Khairpur","PPP",40521,11218,0.516
+31,"Muhammad Rashid Shah","Sindh Assembly",2013,2018,"won PS-30 Khairpur Detail 2013","election results","PS-30","Khairpur Detail","PML-F",48749,25174,0.624
+31,"Muhammad Rashid Shah","Sindh Assembly",2018,2023,"won PS-32 Khairpur 2018","election results","PS-32","Khairpur","GDA",36137,4085,0.498
+38,"Ghulam Qadir Chandio","Sindh Assembly",2002,2007,"won PS-27 Nawabshah Detail 2002","election results","PS-27","Nawabshah Detail","PPP",27663,11262,0.597
+38,"Ghulam Qadir Chandio","Sindh Assembly",2008,2013,"won PS-27 Nawabshah Detail 2008","election results","PS-27","Nawabshah Detail","PPP",40464,29739,0.756
+38,"Ghulam Qadir Chandio","Sindh Assembly",2013,2018,"won PS-27 Nawabshah Detail 2013","election results","PS-27","Nawabshah Detail","PPP-P",41458,9338,0.546
+38,"Ghulam Qadir Chandio","Sindh Assembly",2018,2023,"won PS-39 Shaheed Benazirabad 2018","election results","PS-39","Shaheed Benazirabad","PPP",58060,24503,0.583
+39,"Bahadur Khan Dahri","Sindh Assembly",1993,1996,"won PS-22 Nawabshah 1993","election results","PS-22","Nawabshah","PPP",28762,25391,0.841
+39,"Bahadur Khan Dahri","Sindh Assembly",2013,2018,"won PS-28 Nawabshah Detail 2013","election results","PS-28","Nawabshah Detail","PPP-P",63599,55014,0.864
+45,"Hari Ram","Sindh Assembly",2018,2023,"won PS-47 Mirpurkhas 2018","election results","PS-47","Mirpurkhas","PPP",33544,9844,0.366
+46,"Syed Zulfiqar Ali Shah","Sindh Assembly",2018,2023,"won PS-48 Mirpurkhas 2018","election results","PS-48","Mirpurkhas","PPP",38097,1856,0.482
+47,"Noor Ahmed Bhurgri","Sindh Assembly",2018,2023,"won PS-49 Mirpurkhas 2018","election results","PS-49","Mirpurkhas","PPP",52953,20896,0.58
+49,"Syed Sardar Ali Shah","Sindh Assembly",2013,2018,"won PS-69 Umerkot Detail 2013","election results","PS-69","Umerkot Detail","PPP-P",35069,3661,0.463
+49,"Syed Sardar Ali Shah","Sindh Assembly",2018,2023,"won PS-51 Umerkot 2018","election results","PS-51","Umerkot","PPP",56657,27641,0.601
+51,"Nawab Muhammad Taimur Talpur","Sindh Assembly",2008,2013,"won PS-68 Umerkot Detail 2008","election results","PS-68","Umerkot Detail","PPP",28718,9765,0.595
+51,"Nawab Muhammad Taimur Talpur","Sindh Assembly",2013,2018,"won PS-68 Umerkot Detail 2013","election results","PS-68","Umerkot Detail","PPP-P",41595,15764,0.578
+51,"Nawab Muhammad Taimur Talpur","Sindh Assembly",2018,2023,"won PS-53 Umerkot 2018","election results","PS-53","Umerkot","PPP",55155,23532,0.599
+52,"Dost Muhammad Rahimoon","Sindh Assembly",2013,2018,"won PS-63 Tharparkar Detail 2013","election results","PS-63","Tharparkar Detail","PPP-P",29072,780,0.497
+55,"Arbab Lutfullah","Sindh Assembly",2018,2023,"won PS-57 Tharparkar 2018","election results","PS-57","Tharparkar","PPP",65016,20346,0.556
+56,"Makhdoom Mehboob Zaman","Sindh Assembly",2018,2023,"won PS-58 Matiari 2018","election results","PS-58","Matiari","PPP",56811,22169,0.598
+58,"Syed Zia Abbas Shah","Sindh Assembly",2013,2018,"won PS-51 Tando Allahyar Matiari Detail 2013","election results","PS-51","Tando Allahyar Matiari Detail","PPP-P",46552,19266,0.472
+58,"Syed Zia Abbas Shah","Sindh Assembly",2018,2023,"won PS-60 Tando Allahyar 2018","election results","PS-60","Tando Allahyar","PPP",51293,16567,0.515
+59,"Imdad Ali Pitafi","Sindh Assembly",2013,2018,"won PS-52 Tando Allahyar Matiari Detail 2013","election results","PS-52","Tando Allahyar Matiari Detail","PPP-P",44169,17591,0.514
+59,"Imdad Ali Pitafi","Sindh Assembly",2018,2023,"won PS-61 Tando Allahyar 2018","election results","PS-61","Tando Allahyar","PPP",47383,7414,0.521
+60,"Jam Khan Shoro","Sindh Assembly",2018,2023,"won PS-62 Hyderabad 2018","election results","PS-62","Hyderabad","PPP",35275,21644,0.638
+65,"Nasir Hussain Qureshi","Sindh Assembly",2018,2023,"won PS-67 Hyderabad 2018","election results","PS-67","Hyderabad","MQM",22329,8843,0.345
+66,"Syed Aijaz Hussain Shah","Sindh Assembly",2018,2023,"won PS-68 Tando Muhammad Khan 2018","election results","PS-68","Tando Muhammad Khan","PPP",32659,11923,0.428
+69,"Allah Bux Talpur","Sindh Assembly",2013,2018,"won PS-56 Badin Tando Muhammad Khan Detail 2013","election results","PS-56","Badin Tando Muhammad Khan Detail","PPP-P",35738,13840,0.49
+73,"Shah Hussain Shah Sheerazi","Sindh Assembly",2008,2013,"won PS-86 Thatta Detail 2008","election results","PS-86","Thatta Detail","PML-Q",40918,13028,0.584
+73,"Shah Hussain Shah Sheerazi","Sindh Assembly",2013,2018,"won PS-86 Thatta Detail 2013","election results","PS-86","Thatta Detail","Independent",41675,526,0.464
+74,"Muhammad Ali Malkani","Sindh Assembly",1993,1996,"won PS-72 Thatta 1993","election results","PS-72","Thatta","PPP",18106,1026,0.507
+74,"Muhammad Ali Malkani","Sindh Assembly",1997,1999,"won PS-72 Thatta 1997","election results","PS-72","Thatta","PPP",17347,1595,0.515
+74,"Muhammad Ali Malkani","Sindh Assembly",2008,2013,"won PS-87 Thatta Detail 2008","election results","PS-87","Thatta Detail","PML-Q",33388,1195,0.507
+74,"Muhammad Ali Malkani","Sindh Assembly",2013,2018,"won PS-87 Thatta Detail 2013","election results","PS-87","Thatta Detail","Independent",43783,20981,0.534
+74,"Muhammad Ali Malkani","Sindh Assembly",2018,2023,"won PS-76 Sujawal 2018","election results","PS-76","Sujawal","PPP",49976,32145,0.677
+75,"Riaz Hussain Shah Sheerazi","Sindh Assembly",2008,2013,"won PS-86 Thatta Detail 2008","election results","PS-86","Thatta Detail","PML-Q",40918,13028,0.584
+75,"Riaz Hussain Shah Sheerazi","Sindh Assembly",2013,2018,"won PS-86 Thatta Detail 2013","election results","PS-86","Thatta Detail","Independent",41675,526,0.464
+77,"Murad Ali Shah","Sindh Assembly",1988,1990,"won PS-20 Nawabshah 1988","election results","PS-20","Nawabshah","PPP",37256,25864,0.743
+77,"Murad Ali Shah","Sindh Assembly",1993,1996,"won PS-16 Noushero Feroze 1993","election results","PS-16","Noushero Feroze","PPP",31113,24298,0.783
+77,"Murad Ali Shah","Sindh Assembly",1997,1999,"won PS-16 Noushero Feroze 1997","election results","PS-16","Noushero Feroze","PML-N",17088,4539,0.368
+77,"Murad Ali Shah","Sindh Assembly",2008,2013,"won PS-73 Jamshoro Detail 2008","election results","PS-73","Jamshoro Detail","PPP",67977,52637,0.811
+77,"Murad Ali Shah","Sindh Assembly",2013,2018,"won PS-20 Naushehro Feroze Detail 2013","election results","PS-20","Naushehro Feroze Detail","PPP-P",35190,20673,0.495
+77,"Murad Ali Shah","Sindh Assembly",2018,2023,"won PS-34 Naushahro Feroze 2018","election results","PS-34","Naushahro Feroze","PPP",51419,19034,0.478
+78,"Sikandar Ali Shoro","Sindh Assembly",2008,2013,"won PS-71 Jamshoro Detail 2008","election results","PS-71","Jamshoro Detail","PPP",43450,20740,0.616
+78,"Sikandar Ali Shoro","Sindh Assembly",2013,2018,"won PS-71 Jamshoro Detail 2013","election results","PS-71","Jamshoro Detail","PPP-P",43778,15445,0.536
+81,"Fayaz Ali Butt","Sindh Assembly",2013,2018,"won PS-77 Dadu Detail 2013","election results","PS-77","Dadu Detail","PPP-P",40852,7076,0.537
+81,"Fayaz Ali Butt","Sindh Assembly",2018,2023,"won PS-84 Dadu 2018","election results","PS-84","Dadu","PPP",42218,1866,0.483
+82,"Pir Mujeeb ul Haq","Sindh Assembly",2018,2023,"won PS-85 Dadu 2018","election results","PS-85","Dadu","PPP",47378,20602,0.584
+85,"Muhammad Sajid Jokhio","Sindh Assembly",2002,2007,"won PS-130 Karachi Detail 2002","election results","PS-130","Karachi Detail","PPP",25977,15612,0.558
+85,"Muhammad Sajid Jokhio","Sindh Assembly",2008,2013,"won PS-130 Karachi Detail 2008","election results","PS-130","Karachi Detail","PPP",75971,73148,0.923
+85,"Muhammad Sajid Jokhio","Sindh Assembly",2013,2018,"won PS-130 Karachi Detail 2013","election results","PS-130","Karachi Detail","PPP-P",22452,6326,0.279
+87,"Mehmood Alam Jamot","Sindh Assembly",2002,2007,"won PS-129 Karachi Detail 2002","election results","PS-129","Karachi Detail","Independent",12061,1743,0.259
+95,"Muhammad Farooq Awan","Sindh Assembly",1997,1999,"won PS-86 Karachi South 1997","election results","PS-86","Karachi South","PML-N",7795,438,0.303
+108,"Muhammad Dilawar","Sindh Assembly",2013,2018,"won PS-110 Karachi Detail 2013","election results","PS-110","Karachi Detail","MQM",46663,30008,0.639
+117,"Sheikh Abdullah","Sindh Assembly",2013,2018,"won PS-97 Karachi Detail 2013","election results","PS-97","Karachi Detail","MQM",77964,69409,0.665
+169,"Altaf Hussain Unar","Sindh Assembly",1997,1999,"won PS-34 Larkana 1997","election results","PS-34","Larkana","Independent",25452,13928,0.532
+169,"Altaf Hussain Unar","Sindh Assembly",2002,2007,"won PS-35 Larkana Detail 2002","election results","PS-35","Larkana Detail","PML-Q",24358,5098,0.555
+169,"Altaf Hussain Unar","Sindh Assembly",2013,2018,"won PS-35 Larkana Detail 2013","election results","PS-35","Larkana Detail","PPP-P",23624,2444,0.369
+170,"Ghulam Hussain Unar","Sindh Assembly",1988,1990,"won PS-34 Larkana 1988","election results","PS-34","Larkana","PPP",25468,5585,0.557
+170,"Ghulam Hussain Unar","Sindh Assembly",1990,1993,"won PS-34 Larkana 1990","election results","PS-34","Larkana","PDA",28265,8960,0.588
+172,"Naeem Ahmed Kharal","Sindh Assembly",2018,2023,"won PS-31 Khairpur 2018","election results","PS-31","Khairpur","PPP",36392,7700,0.505
+173,"Sardar Raza Muhammad Dahri","Sindh Assembly",1988,1990,"won PS-22 Nawabshah 1988","election results","PS-22","Nawabshah","PPP",19163,11230,0.587
+174,"Inayatullah Rahimoon","Sindh Assembly",1997,1999,"won PS-56 Tharparkar 1997","election results","PS-56","Tharparkar","Independent",20098,4719,0.553
+175,"Mir Hakim Ali Sundrani","Sindh Assembly",1988,1990,"won PS-11 Jacobabad 1988","election results","PS-11","Jacobabad","PPP",16161,2632,0.47
+178,"Manzoor Hussain Wassan","Sindh Assembly",1988,1990,"won PS-27 Khairpur 1988","election results","PS-27","Khairpur","PPP",43768,35000,0.83
+178,"Manzoor Hussain Wassan","Sindh Assembly",1990,1993,"won PS-27 Khairpur 1990","election results","PS-27","Khairpur","PDA",33012,14915,0.592
+178,"Manzoor Hussain Wassan","Sindh Assembly",1997,1999,"won PS-27 Khairpur Sukkur 1997","election results","PS-27","Khairpur Sukkur","PPP",26450,8732,0.485
+178,"Manzoor Hussain Wassan","Sindh Assembly",2008,2013,"won PS-32 Khairpur Detail 2008","election results","PS-32","Khairpur Detail","PPP",47987,27889,0.698
+180,"Mir Hazar Khan Bijarani","Sindh Assembly",2013,2018,"won PS-16 Jacobabad Detail 2013","election results","PS-16","Jacobabad Detail","PPP-P",25150,10106,0.562
+183,"Sardar Sher Muhammad Khan Bijarani","Sindh Assembly",1990,1993,"won PS-11 Jacobabad 1990","election results","PS-11","Jacobabad","Independent",60386,41335,0.755
+183,"Sardar Sher Muhammad Khan Bijarani","Sindh Assembly",1993,1996,"won PS-11 Jacobabad 1993","election results","PS-11","Jacobabad","Independent",20796,3773,0.539
+183,"Sardar Sher Muhammad Khan Bijarani","Sindh Assembly",1997,1999,"won PS-11 Jacobabad 1997","election results","PS-11","Jacobabad","PPP-SB",17157,7824,0.47
+184,"Makhdoom Jameel uz Zaman","Sindh Assembly",1997,1999,"won PS-35 Hyderabad 1997","election results","PS-35","Hyderabad","PPP",19282,10464,0.605
+184,"Makhdoom Jameel uz Zaman","Sindh Assembly",2002,2007,"won PS-43 Matiari Detail 2002","election results","PS-43","Matiari Detail","PPP",55486,52843,0.955
+184,"Makhdoom Jameel uz Zaman","Sindh Assembly",2008,2013,"won PS-43 Matiari Detail 2008","election results","PS-43","Matiari Detail","PPP",49554,34582,0.755
+186,"Ghous Bux Khan Mahar","Sindh Assembly",2002,2007,"won PS-10 Shikarpur Detail 2002","election results","PS-10","Shikarpur Detail","PML-Q",38321,30694,0.831
+187,"Muhammad Shahryar Khan Mahar","Sindh Assembly",2008,2013,"won PS-10 Shikarpur Detail 2008","election results","PS-10","Shikarpur Detail","PML-Q",71471,61021,0.871
+187,"Muhammad Shahryar Khan Mahar","Sindh Assembly",2013,2018,"won PS-10 Shikarpur Detail 2013","election results","PS-10","Shikarpur Detail","PML-F",47690,37763,0.74
+187,"Muhammad Shahryar Khan Mahar","Sindh Assembly",2018,2023,"won PS-8 Shikarpur 2018","election results","PS-8","Shikarpur","GDA",37706,10813,0.395
+189,"Bashir Ahmed Halepoto","Sindh Assembly",2013,2018,"won PS-55 Badin Tando Muhammad Khan Detail 2013","election results","PS-55","Badin Tando Muhammad Khan Detail","PPP-P",51037,30097,0.662
+199,"Late Haji Ameer Bux Junejo","Sindh Assembly",1997,1999,"won PS-62 Dadu 1997","election results","PS-62","Dadu","PML-N",16694,1618,0.442
+212,"Jam Mumtaz Hussain Dahar","Sindh Assembly",1988,1990,"won PS-1 Sukkur 1988","election results","PS-1","Sukkur","PPP",28837,17957,0.692
+212,"Jam Mumtaz Hussain Dahar","Sindh Assembly",1990,1993,"won PS-1 Sukkur 1990","election results","PS-1","Sukkur","PDA",15160,4498,0.333
+212,"Jam Mumtaz Hussain Dahar","Sindh Assembly",1993,1996,"won PS-1 Ghotki 1993","election results","PS-1","Ghotki","PPP",23729,5332,0.495
+214,"Ali Gohar Khan Mahar","Sindh Assembly",1993,1996,"won PS-3 Ghotki 1993","election results","PS-3","Ghotki","PML-N",26853,7672,0.575
+214,"Ali Gohar Khan Mahar","Sindh Assembly",2018,2023,"won PS-20 Ghotki 2018","election results","PS-20","Ghotki","GDA",41496,28825,0.603
+215,"Ali Mohammad Mahar","Sindh Assembly",2002,2007,"won PS-6 Ghotki Detail 2002","election results","PS-6","Ghotki Detail","Independent",23667,13438,0.537
+216,"Jam Saifullah Khan Dharejo","Sindh Assembly",1988,1990,"won PS-3 Sukkur 1988","election results","PS-3","Sukkur","PPP",25276,7958,0.584
+216,"Jam Saifullah Khan Dharejo","Sindh Assembly",1997,1999,"won PS-4 Sukkur 1997","election results","PS-4","Sukkur","PPP",16373,9941,0.465
+216,"Jam Saifullah Khan Dharejo","Sindh Assembly",2002,2007,"won PS-3 Sukkur Detail 2002","election results","PS-3","Sukkur Detail","PPP",19891,3498,0.424
+216,"Jam Saifullah Khan Dharejo","Sindh Assembly",2008,2013,"won PS-3 Sukkur Detail 2008","election results","PS-3","Sukkur Detail","PPP",40583,24986,0.715
+223,"Arbab Ghulam Rahim","Sindh Assembly",2002,2007,"won PS-60 Tharparkar Detail 2002","election results","PS-60","Tharparkar Detail",NA,52689,40253,0.794
+223,"Arbab Ghulam Rahim","Sindh Assembly",2008,2013,"won PS-60 Tharparkar Detail 2008","election results","PS-60","Tharparkar Detail","PML-Q",78460,68623,0.888
+223,"Arbab Ghulam Rahim","Sindh Assembly",2013,2018,"won PS-60 Tharparkar Detail 2013","election results","PS-60","Tharparkar Detail","PMLP",53437,18641,0.598
+228,"Abdul Karim Soomro","Sindh Assembly",2018,2023,"won PS-69 Tando Muhammad Khan 2018","election results","PS-69","Tando Muhammad Khan","PPP",32105,12621,0.508
+231,"Asad Sikandar","Sindh Assembly",1997,1999,"won PS-58 Dadu 1997","election results","PS-58","Dadu","Independent",22413,9922,0.503
+231,"Asad Sikandar","Sindh Assembly",2018,2023,"won PS-82 Jamshoro 2018","election results","PS-82","Jamshoro","PPP",40602,4590,0.497
+243,"Makhdoom Rafiq Zaman","Sindh Assembly",2018,2023,"won PS-59 Matiari 2018","election results","PS-59","Matiari","PPP",46320,21954,0.55
+244,"Munawar Ali Wassan","Sindh Assembly",2018,2023,"won PS-27 Khairpur 2018","election results","PS-27","Khairpur","PPP",29428,7832,0.454
+253,"Noor Muhammad Shah","Sindh Assembly",2002,2007,"won PS-22 Naushehro Feroze Detail 2002","election results","PS-22","Naushehro Feroze Detail","PML-Q",26066,1778,0.468
+255,"Munawar Ali Butt","Sindh Assembly",1993,1996,"won PS-63 Dadu 1993","election results","PS-63","Dadu","PPP",26203,12779,0.496
+260,"Arbab Zulfiqar Ali","Sindh Assembly",2008,2013,"won PS-61 Tharparkar Detail 2008","election results","PS-61","Tharparkar Detail","PML-Q",56977,37353,0.742
+266,"Agha Siraj Khan Durrani","Sindh Assembly",1988,1990,"won PS-7 Shikarpur 1988","election results","PS-7","Shikarpur","PPP",24028,8854,0.605
+266,"Agha Siraj Khan Durrani","Sindh Assembly",1990,1993,"won PS-7 Shikarpur 1990","election results","PS-7","Shikarpur","PDA",27902,15269,0.6
+266,"Agha Siraj Khan Durrani","Sindh Assembly",1993,1996,"won PS-7 Shikarpur 1993","election results","PS-7","Shikarpur","PPP",25323,13754,0.666
+267,"Haji Ali Anwar Khan Mahar","Sindh Assembly",1990,1993,"won PS-3 Sukkur 1990","election results","PS-3","Sukkur","Independent",28162,6463,0.531
+268,"Fida Hussain Dero","Sindh Assembly",2008,2013,"won PS-82 Sanghar Detail 2008","election results","PS-82","Sanghar Detail","PPP",48547,36456,0.77
+269,"Syed Ali Nawaz Shah Rizvi","Sindh Assembly",2002,2007,"won PS-51 Tando Allahyar Matiari Detail 2002","election results","PS-51","Tando Allahyar Matiari Detail","PPP",31503,22327,0.622
+269,"Syed Ali Nawaz Shah Rizvi","Sindh Assembly",2008,2013,"won PS-51 Tando Allahyar Matiari Detail 2008","election results","PS-51","Tando Allahyar Matiari Detail","PPP",44185,20876,0.645
+270,"Syed Aijaz Ali Shah Sheerazi","Sindh Assembly",2013,2018,"won PS-84 Thatta Detail 2013","election results","PS-84","Thatta Detail","Independent",41805,389,0.452
+271,"Pir Mazhar-ul-Haq","Sindh Assembly",1988,1990,"won PS-60 Dadu 1988","election results","PS-60","Dadu","PPP",47653,46854,0.976
+271,"Pir Mazhar-ul-Haq","Sindh Assembly",1990,1993,"won PS-60 Dadu 1990","election results","PS-60","Dadu","PDA",27864,14128,0.579
+271,"Pir Mazhar-ul-Haq","Sindh Assembly",1993,1996,"won PS-60 Dadu 1993","election results","PS-60","Dadu","PPP",23845,11451,0.524
+271,"Pir Mazhar-ul-Haq","Sindh Assembly",2008,2013,"won PS-74 Dadu Detail 2008","election results","PS-74","Dadu Detail","PPP",41491,31160,0.79
